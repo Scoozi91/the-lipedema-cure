@@ -27,7 +27,7 @@ def fmt(pmid):
     if not r:
         return None
     au = r.get('authors') or []
-    a = ', '.join(au[:3]) + (' et al.' if len(au) > 3 else '')
+    a = ', '.join(au[:3]) + (' et al.' if len(au) > 3 else '.')
     if not a:
         a = '[No author listed]'
     doi = f" doi:{r['doi']}." if r.get('doi') else ""

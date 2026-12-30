@@ -326,6 +326,16 @@ These are worth doing even if all three bets are wrong:
   best-replicated abnormality in the disease.
 - **Replicate the pyruvate biomarker** (AUC 0.9992, never replicated) with controlled pre-analytics.
 - **QST at scale** — cheap, objective, separates lipedema from fibromyalgia by anatomical pattern.
-- **Twenty control women's paired femoral/abdominal biopsies.** Under $400k, and it converts the
-  entire public-data analysis in [analysis/depot-paired](../analysis/depot-paired/README.md) from
-  "present in the diseased depot" to "specific to lipedema."
+- **Always run a control comparison before believing a depot signature.** Not a study — a habit.
+  Public paired-depot data from women without lipedema already exists free in GEO (GSE143448,
+  GSE193812 and five others), which is how our own signature was refuted. `control_comparison_v2.py`
+  in [analysis/depot-paired](../analysis/depot-paired/README.md) is now a mandatory gate.
+  *(An earlier version of this bullet proposed spending "under $400k" recruiting twenty control
+  women. That was wrong — the data was already public and free.)*
+- **Push for earlier diagnosis on the strength of LIPLEG's stage data.** Operating earlier does not
+  make surgery work better, but it leaves patients at 1.8/10 residual pain instead of 3.1 and
+  avoids roughly one liposuction procedure and 4.8 L of aspirate per patient
+  ([analysis/lipleg-stage](../analysis/lipleg-stage/README.md)). Against a 19.9-year diagnostic
+  delay, that is a large avoidable harm and it needs no new biology.
+- **Design future trials on residual pain, not pain reduction.** Reduction is a near-constant 3.7
+  points regardless of stage, so it is blind to precisely the effect we want to detect.

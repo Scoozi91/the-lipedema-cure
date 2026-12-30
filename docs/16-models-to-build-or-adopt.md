@@ -52,9 +52,60 @@ oxidase — **the exact pathway in dispute**.
 | **Depot-specific primary human preadipocytes** | Zen-Bio, Lonza, PromoCell — commercially available, **including subcutaneous vs visceral and some gluteofemoral** | **Lets us run depot-specific experiments without recruiting anyone.** Directly relevant given what the control analysis showed |
 | **HUVEC / HDMEC + transwell or ECIS** | Lonza, PromoCell; ECIS instrument from Applied Biophysics | The hardware for the [endothelial barrier assay](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop) — the one transferable lipedema phenotype. **Off-the-shelf** |
 | **THP-1 / primary monocyte-derived macrophages** | ATCC | For the macrophage co-culture arm |
-| **Adipose-on-chip / vascularised adipose tissue chips** | Published academic systems; commercial platforms (Emulate, Mimetas OrganoPlate, InSphero 3D InSight adipose) | **A vascularised adipose chip is the closest existing thing to a lipedema model.** It already couples adipocytes, endothelium and flow — the three elements of the stromal loop. Adopt, do not build |
+| **WAT-on-a-chip** | Rogal et al. 2022 — fully autologous, human, **immunocompetent** white-adipose-tissue chip, "mix-and-match" SVF components under microfluidic flow | **The closest existing thing to a lipedema model.** Couples adipocytes, endothelium, immune cells and flow — every element of the stromal loop. Named as the leading platform by the 2026 Frontiers review. Adopt, do not build |
+| **Silk-fibroin adipose scaffolds** | Abbott et al. 2016 — all four adipose cell types (mature adipocytes, ASCs, stromal, endothelial), viable and metabolically active **for 3 months** | Silk is bioinert, so unlike collagen it does not inject its own signals. The only published system with a long enough window to watch a slow disease develop |
+| **SVF organoids with immune cells** | Taylor et al. 2020 — scaffold-free, ASCs plus macrophages **and mast cells**, tracks lipidomic shifts under LPS/IL-4 | Chronic low-grade inflammation is a hallmark of lipedema; this is the only platform that already contains the immune compartment |
+| **Other adipose-on-chip platforms** | Commercial: Emulate, Mimetas OrganoPlate, InSphero 3D InSight adipose | Off-the-shelf alternatives if the academic systems are not obtainable |
 | **Human adipose explant culture** | Standard protocol, no vendor needed | Nearest-term substitute for an animal ([14](14-modelling-and-testing-stack.md)) |
 | **ASC/SVF from liposuction aspirate** | The discarded tissue in [15](15-what-i-need-from-you.md) | Free input to all of the above |
+
+### 2d. The review that maps this whole landscape
+
+**Soni K, Abbott RD. "New Frontiers in modeling the lipedema microenvironment in vitro."
+*Front Cell Dev Biol* 2026;14:1816014. doi:10.3389/fcell.2026.1816014. PMID 42093722.
+[Free full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13139339/)** `[L5]`
+
+This is the single most useful document in the field for our purposes: a dedicated review of
+**in vitro lipedema models**, published by a tissue-engineering group rather than a clinical one.
+It did not exist when [07](07-models-and-experimental-systems.md) was written. What it establishes:
+
+- **The entire published 2D lipedema literature is six papers**, all using patient-derived ASCs:
+  Al-Ghadban 2020a/2023/2024, Ishaq 2022, Strohmeier 2022, Wolf 2022. That is the whole corpus.
+- **The entire published 3D lipedema literature is ASC spheroids from one group** (Al-Ghadban
+  2020b, 2024). Nothing else exists in three dimensions.
+- **Dimensionality changes the estrogen result.** In 2D monolayer, estrogen raised proliferation
+  and CD73; in 3D spheroids, ERα and GPER were *markedly reduced* in estrogen-treated lipedema
+  spheroids while ERβ was higher, and estrogen upregulated PPAR-γ2 and ERα in lipedema cells but
+  CYP19A1 and LIPE in healthy ones. **Sensitivities present in 3D are absent or reversed in 2D.**
+  This is a direct warning about [the intracrine-estrogen route](13-three-routes-to-a-cure.md):
+  any 2D screen we design could give the wrong sign.
+- **It corroborates Strohmeier's CDH5 finding independently** — the endothelial-barrier phenotype
+  that [13 Route A](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop)
+  rests on. Lipedema-SVF-conditioned media disrupts CD31/ZO-1 localisation, raises permeability
+  and downregulates CDH5, while the *only* significant secreted-protein difference detected was a
+  **decrease in IL-8** — i.e. the barrier-breaking factor has not been identified.
+- **The senior author's own group built the silk platform above** (Abbott 2016) and is actively
+  looking for lipedema applications. That makes Rebecca Abbott (Rutgers) a named, concrete
+  collaboration target when [outreach resumes](15-what-i-need-from-you.md).
+
+**Action taken:** the systems it names are now in 2b above, and the dimensionality warning is a
+design constraint on any assay we propose.
+
+### 2e. Leads checked and rejected
+
+Claims that came in from an AI-generated tool list, verified one by one. Recording the misses as
+well as the hits, because the hit rate matters:
+
+| Lead | Real? | Verdict |
+|---|---|---|
+| **Frontiers 2026 review of in vitro lipedema models**, doi:10.3389/fcell.2026.1816014 | ✅ Real, free, already in our corpus | **Genuinely valuable** — see 2d |
+| **LipoAssist**, doi:10.3389/fmed.2026.1909592, PMID 42740861 | ✅ Real | **Not a biology simulator at all.** A GPT-4 history-taking workflow scored by three physiatrists on **10 simulated vignettes** — no patients. Scored 1.93/5 on surgical necessity and 2.17/5 on diagnostic recommendations; the authors state it does "not establish clinical validity, diagnostic accuracy, or readiness for routine implementation". Of marginal interest to the [19.9-year diagnostic delay](02-epidemiology.md#24-diagnostic-delay) problem, of none to mechanism |
+| **BioSimulations / BioSimulators** (biosimulations.org) | ✅ Real — *Nucleic Acids Res* 2022, PMID 35524558 | **Real infrastructure, nothing in it for us.** A registry of simulation engines and a repository of published COMBINE/SBML models. It contains **no lipedema or adipose-disease model** — because, per 2c, none exists. Useful later as a place to *deposit* our model so others can run it; useless as a source |
+| **VisualizeBiology** | ❌ **No such research tool found** | Nearest real things are *Visible Biology* (Visible Body — a 3D anatomy teaching product) and biologysimulations.com (a high-school teaching site). Neither is a research platform. Treat as fabricated or badly garbled |
+
+**Hit rate: two of four citations real and one of four useful.** Worth running the check — the
+review is a real find — but the list as given mixed a genuinely important paper with a chatbot
+study, a model registry with nothing relevant in it, and a tool that does not appear to exist.
 
 ### 2c. What does **not** exist, anywhere
 

@@ -45,6 +45,37 @@ liposuction. 36-month follow-up is ongoing.
 | Liposuction | 124/265 (**47%**) | 20/265 (**8%**) |
 | Conservative | 30/145 (21%) | 5/145 (3%) |
 
+**By stage — the part that matters for whether to operate early.** LIPLEG stratified
+randomisation by stage and was powered *within* each of stages I, II and III, which makes it the
+only dataset able to speak to the timing question. Full analysis:
+**[analysis/lipleg-stage](../analysis/lipleg-stage/README.md)**.
+
+| Stage | Liposuction | Conservative | OR (95% CI) | Pain at 12 mo | Needed all 4 procedures |
+|---|---|---|---|---|---|
+| **I** | 61/90 (68%) | 4/42 (10%) | 20.0 (6.5–61.3) | **1.8** | 50/85 (59%) |
+| **II** | 69/95 (73%) | 3/45 (7%) | 37.2 (10.6–130.4) | 2.7 | 51/92 (55%) |
+| **III** | 60/93 (65%) | 3/45 (7%) | 25.5 (7.3–88.5) | **3.1** | **76/88 (86%)** |
+
+Two findings that are usually conflated:
+
+- **The treatment effect does not differ by stage.** Woolf homogeneity test χ² = 0.52, df = 2,
+  **p = 0.770**; response rates 68/73/65%, χ² p = 0.484. The pain *reduction* is a near-constant
+  **−3.7 points at every stage**. Liposuction is **not** more effective in early disease, and the
+  authors are right that it "can be considered in patients at all stages." `[L1]`
+- **But patients operated early end up better off and cost less to treat.** Residual pain 1.8 vs
+  3.1 — most of the trial's own 2-point success unit — because stage I starts at 5.5 and stage III
+  at 6.8. Stage III needed all four liposuctions far more often (**OR 4.4, 95% CI 2.1–9.4,
+  Fisher p = 6.6×10⁻⁵**), with **+4.8 L** more cumulative aspirate (18.7 vs 13.8 L) over a course
+  three weeks longer — and harms scale with procedures and volume.
+
+**This is an arithmetic case for early surgery, not a biological one.** It is exactly what you would
+see if the disease accrues pain on its own schedule and surgery subtracts a fixed amount. Showing
+that early surgery *changes the course* requires randomising **timing**, which LIPLEG did not do —
+only **NCT05284266** ([10](10-clinical-trials.md)) is positioned to. Note also that in stage I
+neither SF-36 mental health (OR 2.1, 0.9–4.9) nor weight (3.1, 0.6–14.9) reached significance,
+probably a floor effect: the early-surgery case should rest on pain and avoided surgical burden,
+not on quality-of-life promises.
+
 **How to read LIPLEG honestly.** It is a genuine, well-conducted, publicly-funded randomised trial
 and it settles the question of whether liposuction relieves lipedema pain. It does. But:
 

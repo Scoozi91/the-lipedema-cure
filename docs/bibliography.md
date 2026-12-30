@@ -5,7 +5,7 @@ generated directly from `data/pubmed_lipedema_corpus.json` — the corrected Pub
 fetch — by `tools/build_bibliography.py`, never typed from memory. The "Cited in"
 column lists the chapters that use each reference.
 
-**151 references** cited across the knowledge base, drawn from a corpus of
+**153 references** cited across the knowledge base, drawn from a corpus of
 810 indexed lipedema papers.
 
 To regenerate after editing any chapter:
@@ -19,17 +19,17 @@ python3 -I tools/build_bibliography.py
 
 ## 2026
 
-- Amato ACM, Amato JLS, Benitti DA Order of resolution and recurrence of inflammatory symptoms in lipedema: a longitudinal study of 1,300 patients. *J Vasc Bras* 2026. doi:10.1590/1677-5449.202600562. PMID 42890093.  
+- Amato ACM, Amato JLS, Benitti DA. Order of resolution and recurrence of inflammatory symptoms in lipedema: a longitudinal study of 1,300 patients. *J Vasc Bras* 2026. doi:10.1590/1677-5449.202600562. PMID 42890093.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
-- Amato ACM, Amato JLS, Benitti DA Peripheral fat distribution, the lipedema-associated phenotype, and lower prevalence of cardiometabolic disease in women: a cross-sectional study (NHANES 2011-2018). *J Vasc Bras* 2026. doi:10.1590/1677-5449.202600752. PMID 43208437.  
+- Amato ACM, Amato JLS, Benitti DA. Peripheral fat distribution, the lipedema-associated phenotype, and lower prevalence of cardiometabolic disease in women: a cross-sectional study (NHANES 2011-2018). *J Vasc Bras* 2026. doi:10.1590/1677-5449.202600752. PMID 43208437.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
 - Atabilen Pınar B, Çelik MN, Altıntaş Başar HB et al. Current Evidence-Based Clinical Nutritional Approaches in Lipedema: A Scoping Review. *Nutr Rev* 2026. doi:10.1093/nutrit/nuaf203. PMID 41288228.  
   <sub>Cited in: 09-treatments</sub>
 - Barros FS, Tavares IR, Frasson PHL et al. Ultrasound criteria for upper extremity lipedema diagnosis. *Phlebology* 2026. doi:10.1177/02683555261475099. PMID 42527880.  
   <sub>Cited in: 01-definition-diagnosis-staging, 08-biomarkers</sub>
-- Bruno A, Saccoccio V Serrapeptase After Liposuction for Lipedema: Limited Evidence for Antifibrotic Efficacy. *Aesthetic Plast Surg* 2026. doi:10.1007/s00266-026-05638-0. PMID 41642311.  
+- Bruno A, Saccoccio V. Serrapeptase After Liposuction for Lipedema: Limited Evidence for Antifibrotic Efficacy. *Aesthetic Plast Surg* 2026. doi:10.1007/s00266-026-05638-0. PMID 41642311.  
   <sub>Cited in: 09-treatments</sub>
-- Cagliyan Turk A, Erden E, Borman P Inflammatory Markers in Lipedema: A Comparative Analysis of Neutrophil-to-Lymphocyte Ratio, Platelet-to-Lymphocyte Ratio, and Mean Platelet Volume. *Lymphat Res Biol* 2026. doi:10.1177/15578585261454779. PMID 42261591.  
+- Cagliyan Turk A, Erden E, Borman P. Inflammatory Markers in Lipedema: A Comparative Analysis of Neutrophil-to-Lymphocyte Ratio, Platelet-to-Lymphocyte Ratio, and Mean Platelet Volume. *Lymphat Res Biol* 2026. doi:10.1177/15578585261454779. PMID 42261591.  
   <sub>Cited in: 03-pathophysiology</sub>
 - Cardoso Oliveira N, Barros FS, Storino J et al. International ultrasound protocol for the diagnostic evaluation of lipedema: anatomical, fascial and microvascular criteria. *Int Angiol* 2026. doi:10.23736/S0392-9590.26.05571-9. PMID 43012743.  
   <sub>Cited in: 01-definition-diagnosis-staging, 08-biomarkers</sub>
@@ -39,9 +39,9 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 09-treatments</sub>
 - Ergin C, Keser I, Kardiyen F et al. The reliability and validity of the Turkish version of the lipedema screening questionnaire. *Phlebology* 2026. doi:10.1177/02683555261504655. PMID 42961804.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
-- Fiengo E, Sbarbati A Comorbidities in lipedema: toward a systemic perspective - a narrative review. *Clin Exp Med* 2026. doi:10.1007/s10238-026-02157-9. PMID 42047836.  
+- Fiengo E, Sbarbati A. Comorbidities in lipedema: toward a systemic perspective - a narrative review. *Clin Exp Med* 2026. doi:10.1007/s10238-026-02157-9. PMID 42047836.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
-- Frederichi de Souza P Lipedema-Related Outcomes During Gestrinone Treatment for Estrogen-Dependent Gynecological Disorders: A Real-World Retrospective Case Series. *Cureus* 2026. doi:10.7759/cureus.116856. PMID 42927387.  
+- Frederichi de Souza P. Lipedema-Related Outcomes During Gestrinone Treatment for Estrogen-Dependent Gynecological Disorders: A Real-World Retrospective Case Series. *Cureus* 2026. doi:10.7759/cureus.116856. PMID 42927387.  
   <sub>Cited in: 05-hormones, 09-treatments</sub>
 - Kempa S, Buechler C, Prantl L et al. Distinct systemic metabolic signatures in premenopausal women with lipedema revealed by composite indices. *Front Endocrinol (Lausanne)* 2026. doi:10.3389/fendo.2026.1857893. PMID 42325630.  
   <sub>Cited in: 03-pathophysiology, 06-comorbidities-and-metabolic-phenotype, 08-biomarkers</sub>
@@ -55,7 +55,7 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Lüchinger JE, Pavicic E, Giachino CL et al. Impact of hormones on lipedema development: a systematic literature review. *Arch Gynecol Obstet* 2026. doi:10.1007/s00404-026-08318-1. PMID 41575573.  
   <sub>Cited in: 05-hormones</sub>
-- Mansız-Kaplan B, Yaman A Validation and reliability of the Turkish version of the lipedema screening questionnaire. *Turk J Phys Med Rehabil* 2026. doi:10.5606/tftrd.2026.17048. PMID 42306004.  
+- Mansız-Kaplan B, Yaman A. Validation and reliability of the Turkish version of the lipedema screening questionnaire. *Turk J Phys Med Rehabil* 2026. doi:10.5606/tftrd.2026.17048. PMID 42306004.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Mohseni Y, Vazirnia A, Minokadeh A et al. Targeting Inflammation and Fibrosis in Lipedema: The Potential Role of Glucagon-like Peptide-1 Receptor Agonist Therapies. *Dermatol Surg* 2026. doi:10.1097/DSS.0000000000005172. PMID 42210892.  
   <sub>Cited in: 09-treatments</sub>
@@ -63,7 +63,7 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 01-definition-diagnosis-staging, 08-biomarkers</sub>
 - Nöll E, Henkel A, Cornely ME et al. Manual lymphatic drainage reduces tissue sodium and self-reported pain in women with lipedema: a quantitative MRI study. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1808579. PMID 42909292.  
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 08-biomarkers, 09-treatments, 11-open-questions-and-gaps, 13-three-routes-to-a-cure</sub>
-- Ozbek IC, Kuculmez O, Dundar Ahi E Prevalence of sarcopenia and its functional correlates in women with lower-extremity lipedema: A cross-sectional observational study. *Phlebology* 2026. doi:10.1177/02683555261451570. PMID 42102393.  
+- Ozbek IC, Kuculmez O, Dundar Ahi E. Prevalence of sarcopenia and its functional correlates in women with lower-extremity lipedema: A cross-sectional observational study. *Phlebology* 2026. doi:10.1177/02683555261451570. PMID 42102393.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
 - Pajaziti Q, Geropoulos G, MacVicar E et al. Lipoedema and Bariatric and Metabolic Surgery: A Systematic Review. *Clin Obes* 2026. doi:10.1111/cob.70062. PMID 41432544.  
   <sub>Cited in: 09-treatments</sub>
@@ -77,36 +77,40 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 05-hormones</sub>
 - Santella B, Salvati A, Papp A et al. Epigenetic alterations of AKT1 orchestrate a metabolic reprogramming in advanced lipedema: translational insights from an integrated multi-omics study. *J Transl Med* 2026. doi:10.1186/s12967-026-07726-w. PMID 41580786.  
   <sub>Cited in: 03-pathophysiology, 04-genetics, 07-models-and-experimental-systems, 11-open-questions-and-gaps, 13-three-routes-to-a-cure</sub>
-- Sierawska O, Dudzińska W Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema. *Curr Issues Mol Biol* 2026. doi:10.3390/cimb48101038. PMID 42939576.  
+- Sierawska O, Dudzińska W. Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema. *Curr Issues Mol Biol* 2026. doi:10.3390/cimb48101038. PMID 42939576.  
   <sub>Cited in: 03-pathophysiology, 08-biomarkers, 11-open-questions-and-gaps</sub>
+- Soni K, Abbott RD. New Frontiers in modeling the lipedema microenvironment in vitro. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1816014. PMID 42093722.  
+  <sub>Cited in: 07-models-and-experimental-systems, 16-models-to-build-or-adopt</sub>
 - Srinivasan A, Kartt J, Daftuar F et al. GLP-1 and GLP-1/GIP receptor agonist medication use and self-reported outcomes in individuals with lipedema: Results from a large online survey. *Obes Pillars* 2026. doi:10.1016/j.obpill.2026.100316. PMID 42656629.  
   <sub>Cited in: 09-treatments</sub>
 - Steiner M, Rinnerthaler M, Mueller A et al. Adipocytes from lipedema adipose tissue show lipoma-associated nuclear atypia. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1804040. PMID 42148303.  
   <sub>Cited in: 03-pathophysiology, 04-genetics, 13-three-routes-to-a-cure</sub>
-- Troyer LRA, Fiorini G Underdiagnosis, Psychosocial Burden, and Treatment Expectations in Lipedema: A Cross-Sectional Observational Study in an Italian Clinical Population. *Lymphat Res Biol* 2026. doi:10.1177/15578585261508682. PMID 43041020.  
+- Troyer LRA, Fiorini G. Underdiagnosis, Psychosocial Burden, and Treatment Expectations in Lipedema: A Cross-Sectional Observational Study in an Italian Clinical Population. *Lymphat Res Biol* 2026. doi:10.1177/15578585261508682. PMID 43041020.  
   <sub>Cited in: 01-definition-diagnosis-staging, 02-epidemiology</sub>
 - Vaquero-Ramiro E, Puentes-Gutiérrez AB, Morandeira-Rivas A et al. Prevalence of comorbidities associated with lipedema. A comparative study with the general population. *Phlebology* 2026. doi:10.1177/02683555261435120. PMID 41886595.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
-- Varghese RT, Varghese DG Lipoedema and Obesity Misclassification: A Phenotype Based Approach to Cardiometabolic Risk Beyond Body Mass Index. *Clin Obes* 2026. doi:10.1111/cob.70115. PMID 42767624.  
+- Varghese RT, Varghese DG. Lipoedema and Obesity Misclassification: A Phenotype Based Approach to Cardiometabolic Risk Beyond Body Mass Index. *Clin Obes* 2026. doi:10.1111/cob.70115. PMID 42767624.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype, 11-open-questions-and-gaps</sub>
 - Vengoechea JAA, Gagliardi RC, Martín MIM et al. Safety and Efficacy of Surgical Techniques in Treating Lipedema: Systematic Review. *Aesthet Surg J Open Forum* 2026. doi:10.1093/asjof/ojag039. PMID 41884178.  
   <sub>Cited in: 09-treatments</sub>
-- Viana DPDC, Invitti AL, Schor E Lipedema as a hormone-sensitive stromal disorder: a four-pathway translational framework. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1903835. PMID 42558412.  
+- Viana DPDC, Invitti AL, Schor E. Lipedema as a hormone-sensitive stromal disorder: a four-pathway translational framework. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1903835. PMID 42558412.  
   <sub>Cited in: 05-hormones</sub>
-- Yaman A, Mansız-Kaplan B Assessment of the elasticity of lipedematous tissue and the examination of the relationship between pain and fibrosis in lipedema. *Int J Obes (Lond)* 2026. doi:10.1038/s41366-026-02049-8. PMID 41832313.  
+- Yaman A, Mansız-Kaplan B. Assessment of the elasticity of lipedematous tissue and the examination of the relationship between pain and fibrosis in lipedema. *Int J Obes (Lond)* 2026. doi:10.1038/s41366-026-02049-8. PMID 41832313.  
   <sub>Cited in: 01-definition-diagnosis-staging, 03-pathophysiology, 08-biomarkers, 14-modelling-and-testing-stack</sub>
+- Yukselmis O, Demirulus S, Gokmen İG et al. LipoAssist: a structured GPT-4-based clinical workflow for preliminary lipedema assessment. *Front Med (Lausanne)* 2026. doi:10.3389/fmed.2026.1909592. PMID 42740861.  
+  <sub>Cited in: 16-models-to-build-or-adopt</sub>
 - Çiftkaya PÖ, Bucak ÖF, Ayan F et al. Assessment of YouTube™ videos on lipoedema: Quality, reliability, and educational gaps in a lymphatic disorder. *Phlebology* 2026. doi:10.1177/02683555261424065. PMID 41636318.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
-- Şahingöz Bakırcı E, Demir Karakılıç G Inflammatory Profile of Lipedema: A Comparative Evaluation with Obese and Normal-Weight Women. *Horm Metab Res* 2026. doi:10.1055/a-2897-4203. PMID 42379186.  
+- Şahingöz Bakırcı E, Demir Karakılıç G. Inflammatory Profile of Lipedema: A Comparative Evaluation with Obese and Normal-Weight Women. *Horm Metab Res* 2026. doi:10.1055/a-2897-4203. PMID 42379186.  
   <sub>Cited in: 03-pathophysiology</sub>
 
 ## 2025
 
 - Alkhalfan F, Sangwan N, Aggarwal A et al. Exploring uric acid as a biomarker in lipedema and lymphedema: A metabolomics study with prospective validation. *Obes Med* 2025. doi:10.1016/j.obmed.2025.100618. PMID 42016523.  
   <sub>Cited in: 08-biomarkers</sub>
-- Amato AC, Amato JL, Benitti D Association Between Hormonal Contraceptive Use and Lipedema: A Cross-Sectional Study With 637 Brazilian Women. *Cureus* 2025. doi:10.7759/cureus.99189. PMID 41542013.  
+- Amato AC, Amato JL, Benitti D. Association Between Hormonal Contraceptive Use and Lipedema: A Cross-Sectional Study With 637 Brazilian Women. *Cureus* 2025. doi:10.7759/cureus.99189. PMID 41542013.  
   <sub>Cited in: 05-hormones, 11-open-questions-and-gaps</sub>
-- Amato AC, Amato JS, Benitti D Lack of Scientific Evidence for the Use of Gestrinone in the Treatment of Lipedema: A Systematic Review. *Cureus* 2025. doi:10.7759/cureus.97213. PMID 41426843.  
+- Amato AC, Amato JS, Benitti D. Lack of Scientific Evidence for the Use of Gestrinone in the Treatment of Lipedema: A Systematic Review. *Cureus* 2025. doi:10.7759/cureus.97213. PMID 41426843.  
   <sub>Cited in: 05-hormones, 09-treatments</sub>
 - Amato ACM, Peclat APRM, Kikuchi R et al. Brazilian Consensus Statement on Lipedema using the Delphi methodology. *J Vasc Bras* 2025. doi:10.1590/1677-5449.202301832. PMID 39949954.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
@@ -116,23 +120,23 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 01-definition-diagnosis-staging, 02-epidemiology</sub>
 - Bolkan Günaydın E, Ünlü Z, Ay S et al. Lipedema awareness in fibromyalgia. *Phlebology* 2025. doi:10.1177/02683555251321042. PMID 39950611.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
-- Bruno A, Cilluffo M Abdominal Lipedema: Clinical Diagnosis and Management Through a Proposed Diagnostic Algorithm. *Aesthetic Plast Surg* 2025. doi:10.1007/s00266-025-05192-1. PMID 40938408.  
+- Bruno A, Cilluffo M. Abdominal Lipedema: Clinical Diagnosis and Management Through a Proposed Diagnostic Algorithm. *Aesthetic Plast Surg* 2025. doi:10.1007/s00266-025-05192-1. PMID 40938408.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
-- Cifarelli V Lipedema: Progress, Challenges, and the Road Ahead. *Obes Rev* 2025. doi:10.1111/obr.13953. PMID 40425048.  
-  <sub>Cited in: 01-definition-diagnosis-staging, 02-epidemiology, 07-models-and-experimental-systems</sub>
 - Cifarelli V, Smith GI, Gonzalez-Nieves S et al. Adipose Tissue Biology and Effect of Weight Loss in Women With Lipedema. *Diabetes* 2025. doi:10.2337/db24-0890. PMID 39652636.  
   <sub>Cited in: 03-pathophysiology, 06-comorbidities-and-metabolic-phenotype, 07-models-and-experimental-systems, 08-biomarkers, 11-open-questions-and-gaps, 15-what-i-need-from-you</sub>
+- Cifarelli V. Lipedema: Progress, Challenges, and the Road Ahead. *Obes Rev* 2025. doi:10.1111/obr.13953. PMID 40425048.  
+  <sub>Cited in: 01-definition-diagnosis-staging, 02-epidemiology, 07-models-and-experimental-systems</sub>
 - Dahlberg J, Österberg M, Hellberg C et al. Lipoedema research priorities: a Swedish priority-setting partnership for future treatment and diagnostic studies. *BMJ Open* 2025. doi:10.1136/bmjopen-2024-086869. PMID 40876880.  
   <sub>Cited in: 02-epidemiology, 11-open-questions-and-gaps</sub>
-- Eason HE, Dylke ES Response to Letter: Keith et al., Proposed Framework for Research Case Definitions of Lipedema, 22, 2: 93-105. *Lymphat Res Biol* 2025. doi:10.1177/15578585251362102. PMID 40763111.  
+- Eason HE, Dylke ES. Response to Letter: Keith et al., Proposed Framework for Research Case Definitions of Lipedema, 22, 2: 93-105. *Lymphat Res Biol* 2025. doi:10.1177/15578585251362102. PMID 40763111.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Erden E, Turk AC, Erden E et al. The ıncidence of neuropathic pain and ıts ımpact on quality of life in patients with lipedema. *Ir J Med Sci* 2025. doi:10.1007/s11845-025-04024-0. PMID 40788448.  
   <sub>Cited in: 03-pathophysiology, 06-comorbidities-and-metabolic-phenotype</sub>
-- Feng Y, Liao D, Zhuang Z Improving Abdominal Lipedema Diagnosis with Lymphatic Imaging Validation and Standard-Based Clinical Implementation. *Aesthetic Plast Surg* 2025. doi:10.1007/s00266-025-05371-0. PMID 41116112.  
+- Feng Y, Liao D, Zhuang Z. Improving Abdominal Lipedema Diagnosis with Lymphatic Imaging Validation and Standard-Based Clinical Implementation. *Aesthetic Plast Surg* 2025. doi:10.1007/s00266-025-05371-0. PMID 41116112.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
-- Fiengo E, Sbarbati A Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study. *J Clin Med* 2025. doi:10.3390/jcm14207195. PMID 41156066.  
+- Fiengo E, Sbarbati A. Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study. *J Clin Med* 2025. doi:10.3390/jcm14207195. PMID 41156066.  
   <sub>Cited in: 04-genetics, 06-comorbidities-and-metabolic-phenotype</sub>
-- Forner-Cordero I, Muñoz-Langa J, Morilla-Bellido L Building evidence for diagnosis of lipedema: using a classification and regression tree (CART) algorithm to differentiate lipedema from lymphedema patients. *Int Angiol* 2025. doi:10.23736/S0392-9590.25.05207-1. PMID 40009424.  
+- Forner-Cordero I, Muñoz-Langa J, Morilla-Bellido L. Building evidence for diagnosis of lipedema: using a classification and regression tree (CART) algorithm to differentiate lipedema from lymphedema patients. *Int Angiol* 2025. doi:10.23736/S0392-9590.25.05207-1. PMID 40009424.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Herbst KL, Zelaya C, Sommerville M et al. An Advanced Pneumatic Compression Therapy System Improves Leg Volume and Fluid, Adipose Tissue Thickness, Symptoms, and Quality of Life and Reduces Risk of Lymphedema in Women with Lipedema. *Life (Basel)* 2025. doi:10.3390/life15050725. PMID 40430153.  
   <sub>Cited in: 09-treatments</sub>
@@ -144,7 +148,7 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 13-three-routes-to-a-cure</sub>
 - Patton L, Reverdito V, Bellucci A et al. A Case Series on the Efficacy of the Pharmacological Treatment of Lipedema: The Italian Experience with Exenatide. *Clin Pract* 2025. doi:10.3390/clinpract15070128. PMID 40710038.  
   <sub>Cited in: 09-treatments</sub>
-- Pinto da Costa Viana D, Caseri Câmara L, Borges Palau R Menopause as a Critical Turning Point in Lipedema: The Estrogen Receptor Imbalance, Intracrine Estrogen, and Adipose Tissue Dysfunction Model. *Int J Mol Sci* 2025. doi:10.3390/ijms26157074. PMID 40806207.  
+- Pinto da Costa Viana D, Caseri Câmara L, Borges Palau R. Menopause as a Critical Turning Point in Lipedema: The Estrogen Receptor Imbalance, Intracrine Estrogen, and Adipose Tissue Dysfunction Model. *Int J Mol Sci* 2025. doi:10.3390/ijms26157074. PMID 40806207.  
   <sub>Cited in: 05-hormones</sub>
 - Simarro JL, Michelini S, Andrés-Gasco M et al. Clinical Signs at Diagnosis and Comorbidities in a Large Cohort of Patients with Lipedema in Spain. *Biomedicines* 2025. doi:10.3390/biomedicines13123049. PMID 41463059.  
   <sub>Cited in: 02-epidemiology</sub>
@@ -152,18 +156,18 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 08-biomarkers, 10-clinical-trials, 11-open-questions-and-gaps, 14-modelling-and-testing-stack, 15-what-i-need-from-you</sub>
 - Uzun Ö, Sezgin Özcan D, Bölük Şenlikçi H et al. Clinical effects of TECAR therapy in the conservative management of Stage 2 lipedema in females: A randomized controlled trial. *Turk J Phys Med Rehabil* 2025. doi:10.5606/tftrd.2025.17157. PMID 41717523.  
   <sub>Cited in: 09-treatments</sub>
-- Viana DPDC, Invitti AL, Schor E Tirzepatide as a Potential Disease-Modifying Therapy in Lipedema: A Narrative Review on Bridging Metabolism, Inflammation, and Fibrosis. *Int J Mol Sci* 2025. doi:10.3390/ijms262110741. PMID 41226777.  
+- Viana DPDC, Invitti AL, Schor E. Tirzepatide as a Potential Disease-Modifying Therapy in Lipedema: A Narrative Review on Bridging Metabolism, Inflammation, and Fibrosis. *Int J Mol Sci* 2025. doi:10.3390/ijms262110741. PMID 41226777.  
   <sub>Cited in: 09-treatments</sub>
 - Zevallos A, Schmidt J, Thaher O et al. Lipedema after Bariatric and Metabolic Surgery: A Scoping Review. *Obes Surg* 2025. doi:10.1007/s11695-025-08021-1. PMID 40588696.  
   <sub>Cited in: 09-treatments</sub>
-- de Oliveira J, de Paula ACP, Guimarães VHD Clinical or cultural? Dietary interventions for lipedema: a systematic review. *Maturitas* 2025. doi:10.1016/j.maturitas.2025.108716. PMID 40939491.  
+- de Oliveira J, de Paula ACP, Guimarães VHD. Clinical or cultural? Dietary interventions for lipedema: a systematic review. *Maturitas* 2025. doi:10.1016/j.maturitas.2025.108716. PMID 40939491.  
   <sub>Cited in: 09-treatments</sub>
 
 ## 2024
 
 - Al-Ghadban S, Isern SU, Herbst KL et al. The Expression of Adipogenic Marker Is Significantly Increased in Estrogen-Treated Lipedema Adipocytes Differentiated from Adipose Stem Cells In Vitro. *Biomedicines* 2024. doi:10.3390/biomedicines12051042. PMID 38791004.  
   <sub>Cited in: 05-hormones, 07-models-and-experimental-systems, 13-three-routes-to-a-cure, 14-modelling-and-testing-stack</sub>
-- Amato ACM, Amato JLS, Benitti DA The Efficacy of Ketogenic Diets (Low Carbohydrate; High Fat) as a Potential Nutritional Intervention for Lipedema: A Systematic Review and Meta-Analysis. *Nutrients* 2024. doi:10.3390/nu16193276. PMID 39408242.  
+- Amato ACM, Amato JLS, Benitti DA. The Efficacy of Ketogenic Diets (Low Carbohydrate; High Fat) as a Potential Nutritional Intervention for Lipedema: A Systematic Review and Meta-Analysis. *Nutrients* 2024. doi:10.3390/nu16193276. PMID 39408242.  
   <sub>Cited in: 09-treatments</sub>
 - Annunziata G, Paoli A, Manzi V et al. The Role of Physical Exercise as a Therapeutic Tool to Improve Lipedema: A Consensus Statement from the Italian Society of Motor and Sports Sciences (Società Italiana di Scienze Motorie e Sportive, SISMeS) and the Italian Society of Phlebology (Società Italiana di Flebologia, SIF). *Curr Obes Rep* 2024. doi:10.1007/s13679-024-00579-8. PMID 38958868.  
   <sub>Cited in: 01-definition-diagnosis-staging, 09-treatments</sub>
@@ -203,7 +207,7 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems</sub>
 - Streubel MK, Baumgartner A, Meier-Vollrath I et al. Transcriptomics of Subcutaneous Tissue of Lipedema Identified Differentially Expressed Genes Involved in Adipogenesis, Inflammation, and Pain. *Plast Reconstr Surg Glob Open* 2024. doi:10.1097/GOX.0000000000006288. PMID 39525887.  
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems</sub>
-- van la Parra RFD, Deconinck C, Krug B Diagnostic imaging in lipedema: A systematic review. *Obes Rev* 2024. doi:10.1111/obr.13648. PMID 37789512.  
+- van la Parra RFD, Deconinck C, Krug B. Diagnostic imaging in lipedema: A systematic review. *Obes Rev* 2024. doi:10.1111/obr.13648. PMID 37789512.  
   <sub>Cited in: 01-definition-diagnosis-staging, 08-biomarkers</sub>
 
 ## 2023
@@ -216,13 +220,13 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 04-genetics</sub>
 - Bonetti G, Michelini S, Donato K et al. Targeting Mast Cells: Sodium Cromoglycate as a Possible Treatment of Lipedema. *Clin Ter* 2023. doi:10.7417/CT.2023.2496. PMID 37994773.  
   <sub>Cited in: 03-pathophysiology, 09-treatments</sub>
-- Cestari M Lipedema: Usefulness of 3D Ultrasound Diagnostics. *Lymphat Res Biol* 2023. doi:10.1089/lrb.2022.0082. PMID 36976792.  
+- Cestari M. Lipedema: Usefulness of 3D Ultrasound Diagnostics. *Lymphat Res Biol* 2023. doi:10.1089/lrb.2022.0082. PMID 36976792.  
   <sub>Cited in: 01-definition-diagnosis-staging, 08-biomarkers</sub>
 - Dancey A, Pacifico M, Kanapathy M et al. Summary document on safety and recommendations on liposuction for lipoedema: Joint British association of aesthetic plastic surgeons (BAAPS)/British association of plastic reconstructive and aesthetic surgeons (BAPRAS) expert liposuction group. *J Plast Reconstr Aesthet Surg* 2023. doi:10.1016/j.bjps.2022.12.004. PMID 36638756.  
   <sub>Cited in: 01-definition-diagnosis-staging, 09-treatments</sub>
 - Ernst AM, Steiner M, Kainz V et al. Lipedema: The Use of Cultured Adipocytes for Identification of Diagnostic Markers. *Plast Reconstr Surg* 2023. doi:10.1097/PRS.0000000000010392. PMID 36912938.  
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 11-open-questions-and-gaps, 15-what-i-need-from-you</sub>
-- Gensior M, Cornely M [Complications and their management in the surgical treatment of lipohyperplasia dolorosa]. *Dermatologie (Heidelb)* 2023. doi:10.1007/s00105-022-05073-7. PMID 36350372.  
+- Gensior M, Cornely M. [Complications and their management in the surgical treatment of lipohyperplasia dolorosa]. *Dermatologie (Heidelb)* 2023. doi:10.1007/s00105-022-05073-7. PMID 36350372.  
   <sub>Cited in: 09-treatments</sub>
 - Jeziorek M, Chachaj A, Sowicz M et al. The Benefits of Low-Carbohydrate, High-Fat (LCHF) Diet on Body Composition, Leg Volume, and Pain in Women with Lipedema. *J Obes* 2023. doi:10.1155/2023/5826630. PMID 38026822.  
   <sub>Cited in: 09-treatments</sub>
@@ -236,11 +240,11 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 04-genetics, 14-modelling-and-testing-stack, 15-what-i-need-from-you</sub>
 - Kruppa P, Gohlke S, Łapiński K et al. Lipedema stage affects adipocyte hypertrophy, subcutaneous adipose tissue inflammation and interstitial fibrosis. *Front Immunol* 2023. doi:10.3389/fimmu.2023.1223264. PMID 37575263.  
   <sub>Cited in: 01-definition-diagnosis-staging, 03-pathophysiology, 11-open-questions-and-gaps, 15-what-i-need-from-you</sub>
-- Tugral A, Bakar Y Diagnostic Comparability of Ratio of Tissue Dielectric Constant (TDC) Between Patients with Lipedema and Those with Lower Limb Lymphedema (LLL): A Prospective Observational Study. *Lymphology* 2023. PMID 39207409.  
+- Tugral A, Bakar Y. Diagnostic Comparability of Ratio of Tissue Dielectric Constant (TDC) Between Patients with Lipedema and Those with Lower Limb Lymphedema (LLL): A Prospective Observational Study. *Lymphology* 2023. PMID 39207409.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Vasella M, Wolf S, Francis EC et al. Involvement of the Macrophage Migration Inhibitory Factor (MIF) in Lipedema. *Metabolites* 2023. doi:10.3390/metabo13101105. PMID 37887430.  
   <sub>Cited in: 03-pathophysiology, 08-biomarkers</sub>
-- Wright T, Scarfino CD, O'Malley EM Effect of pneumatic compression device and stocking use on symptoms and quality of life in women with lipedema: A proof-in-principle randomized trial. *Phlebology* 2023. doi:10.1177/02683555221145779. PMID 36519532.  
+- Wright T, Scarfino CD, O'Malley EM. Effect of pneumatic compression device and stocking use on symptoms and quality of life in women with lipedema: A proof-in-principle randomized trial. *Phlebology* 2023. doi:10.1177/02683555221145779. PMID 36519532.  
   <sub>Cited in: 09-treatments</sub>
 
 ## 2022
@@ -269,14 +273,14 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 02-epidemiology</sub>
 - Wolf S, Rannikko JH, Virtakoivu R et al. A distinct M2 macrophage infiltrate and transcriptomic profile decisively influence adipocyte differentiation in lipedema. *Front Immunol* 2022. doi:10.3389/fimmu.2022.1004609. PMID 36605202.  
   <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 09-treatments, 11-open-questions-and-gaps, 12-cure-strategy, 13-three-routes-to-a-cure</sub>
-- Wright TF, Herbst KL A Case Series of Lymphatic Injuries After Suction Lipectomy in Women with Lipedema. *Am J Case Rep* 2022. doi:10.12659/AJCR.935016. PMID 35811389.  
+- Wright TF, Herbst KL. A Case Series of Lymphatic Injuries After Suction Lipectomy in Women with Lipedema. *Am J Case Rep* 2022. doi:10.12659/AJCR.935016. PMID 35811389.  
   <sub>Cited in: 09-treatments</sub>
 
 ## 2021
 
 - Amato ACM, Saucedo DZ, Santos KDS et al. Ultrasound criteria for lipedema diagnosis. *Phlebology* 2021. doi:10.1177/02683555211002340. PMID 33853452.  
   <sub>Cited in: 01-definition-diagnosis-staging, 08-biomarkers</sub>
-- Atan T, Bahar-Özdemir Y The Effects of Complete Decongestive Therapy or Intermittent Pneumatic Compression Therapy or Exercise Only in the Treatment of Severe Lipedema: A Randomized Controlled Trial. *Lymphat Res Biol* 2021. doi:10.1089/lrb.2020.0019. PMID 33297826.  
+- Atan T, Bahar-Özdemir Y. The Effects of Complete Decongestive Therapy or Intermittent Pneumatic Compression Therapy or Exercise Only in the Treatment of Severe Lipedema: A Randomized Controlled Trial. *Lymphat Res Biol* 2021. doi:10.1089/lrb.2020.0019. PMID 33297826.  
   <sub>Cited in: 09-treatments</sub>
 - Baumgartner A, Hueppe M, Meier-Vollrath I et al. Improvements in patients with lipedema 4, 8 and 12 years after liposuction. *Phlebology* 2021. doi:10.1177/0268355520949775. PMID 32847472.  
   <sub>Cited in: 09-treatments</sub>
@@ -299,7 +303,7 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Amato ACM, Amato FCM, Benitti DA et al. Development of a questionnaire and screening model for lipedema. *J Vasc Bras* 2020. doi:10.1590/1677-5449.200114. PMID 34211528.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
-- Bertsch T, Erbacher G, Elwell R Lipoedema: a paradigm shift and consensus. *J Wound Care* 2020. doi:10.12968/jowc.2020.29.Sup11b.1. PMID 33170068.  
+- Bertsch T, Erbacher G, Elwell R. Lipoedema: a paradigm shift and consensus. *J Wound Care* 2020. doi:10.12968/jowc.2020.29.Sup11b.1. PMID 33170068.  
   <sub>Cited in: 01-definition-diagnosis-staging, 06-comorbidities-and-metabolic-phenotype</sub>
 - Crescenzi R, Donahue PMC, Petersen KJ et al. Upper and Lower Extremity Measurement of Tissue Sodium and Fat Content in Patients with Lipedema. *Obesity (Silver Spring)* 2020. doi:10.1002/oby.22778. PMID 32270924.  
   <sub>Cited in: 01-definition-diagnosis-staging, 03-pathophysiology, 08-biomarkers</sub>
@@ -315,7 +319,7 @@ python3 -I tools/build_bibliography.py
   <sub>Cited in: 04-genetics</sub>
 - Petersen KJ, Garza M, Donahue PMC et al. Neuroimaging of Cerebral Blood Flow and Sodium in Women with Lipedema. *Obesity (Silver Spring)* 2020. doi:10.1002/oby.22837. PMID 32568462.  
   <sub>Cited in: 03-pathophysiology</sub>
-- Pfister C, Dawczynski H, Schingale FJ Selenium Deficiency in Lymphedema and Lipedema-A Retrospective Cross-Sectional Study from a Specialized Clinic. *Nutrients* 2020. doi:10.3390/nu12051211. PMID 32344864.  
+- Pfister C, Dawczynski H, Schingale FJ. Selenium Deficiency in Lymphedema and Lipedema-A Retrospective Cross-Sectional Study from a Specialized Clinic. *Nutrients* 2020. doi:10.3390/nu12051211. PMID 32344864.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype, 09-treatments</sub>
 - Priglinger E, Strohmeier K, Weigl M et al. SVF-derived extracellular vesicles carry characteristic miRNAs in lipedema. *Sci Rep* 2020. doi:10.1038/s41598-020-64215-w. PMID 32350368.  
   <sub>Cited in: 03-pathophysiology, 08-biomarkers, 14-modelling-and-testing-stack</sub>
@@ -338,7 +342,7 @@ python3 -I tools/build_bibliography.py
 
 ## 2017
 
-- Halk AB, Damstra RJ First Dutch guidelines on lipedema using the international classification of functioning, disability and health. *Phlebology* 2017. doi:10.1177/0268355516639421. PMID 27075680.  
+- Halk AB, Damstra RJ. First Dutch guidelines on lipedema using the international classification of functioning, disability and health. *Phlebology* 2017. doi:10.1177/0268355516639421. PMID 27075680.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Reich-Schupke S, Schmeller W, Brauer WJ et al. S1 guidelines: Lipedema. *J Dtsch Dermatol Ges* 2017. doi:10.1111/ddg.13036. PMID 28677175.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
@@ -354,3 +358,14 @@ python3 -I tools/build_bibliography.py
 
 - Zechner U, Kohlschmidt N, Kempf O et al. Familial Sotos syndrome caused by a novel missense mutation, C2175S, in NSD1 and associated with normal intelligence, insulin dependent diabetes, bronchial asthma, and lipedema. *Eur J Med Genet* 2009. doi:10.1016/j.ejmg.2009.06.001. PMID 19545651.  
   <sub>Cited in: 04-genetics</sub>
+
+---
+
+## Cited but not in the PubMed corpus
+
+These are cited in the text but are not present in the 810-record corpus — most
+are preprints, non-indexed journals, or records added to PubMed after the corpus
+was built. Their details in the chapter text come from the source itself and have
+not been machine-verified against PubMed metadata.
+
+- PMID 35524558 — cited in: 16-models-to-build-or-adopt

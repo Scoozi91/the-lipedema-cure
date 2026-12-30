@@ -1,0 +1,68 @@
+# The Lipedema Cure — Research Knowledge Base
+
+A structured, citation-dense synthesis of the scientific literature on lipedema, built as the
+evidence foundation for a cure-directed research effort.
+
+**Built:** 2026-12-30
+**Corpus:** 810 PubMed records (every indexed paper with "lipedema" or "lipoedema" in title/abstract,
+all years) + 93 registered studies from ClinicalTrials.gov.
+**Raw data:** [`data/pubmed_lipedema_corpus.json`](data/pubmed_lipedema_corpus.json),
+[`data/clinicaltrials_lipedema.csv`](data/clinicaltrials_lipedema.csv)
+
+---
+
+## The one-paragraph state of the field
+
+Lipedema is a chronic, female-predominant disorder of subcutaneous adipose tissue (SAT), defined
+**entirely by clinical opinion**: as of the 2026 international Delphi consensus there is still
+**no approved imaging, serological or genetic test** that can confirm or refute the diagnosis
+([Kruppa 2026](docs/01-definition-diagnosis-staging.md)). Prevalence estimates span two orders of
+magnitude (<1% to 12%) because no study has ever applied validated criteria to a random population
+sample. Mechanistically the field has converged on a consistent *descriptive* phenotype — adipocyte
+hypertrophy + hyperplasia, CD163⁺ macrophage enrichment, interstitial fibrosis, capillary fragility
+and endothelial barrier failure, elevated tissue sodium, preserved-to-enhanced insulin sensitivity,
+mitochondrial/metabolic inflexibility — but has **not established a single causal step**, has **no
+animal model**, and has **no validated biomarker**. One disease-modifying therapy now has Level 1
+evidence (liposuction, LIPLEG trial, *Lancet* 2026: 68% vs 8% achieving ≥2-point pain reduction),
+but it is tissue removal, not disease modification; **zero pharmacological agents have been shown
+effective**, and in 86 years only three drug trials have ever been registered for lipedema or its
+close relative Dercum's disease. A cure effort therefore starts from an unusual position: a large,
+well-characterised patient population, a rich descriptive phenotype, and essentially no
+mechanistic or translational infrastructure.
+
+---
+
+## Contents
+
+| Document | Covers |
+|---|---|
+| [00 — Method & corpus](docs/00-method-and-corpus.md) | How this KB was built, search strategy, evidence grading convention |
+| [01 — Definition, diagnosis, staging](docs/01-definition-diagnosis-staging.md) | Delphi consensus, national guidelines, criteria disputes, imaging, questionnaires |
+| [02 — Epidemiology](docs/02-epidemiology.md) | Prevalence, onset, diagnostic delay, sex distribution, male cases |
+| [03 — Pathophysiology](docs/03-pathophysiology.md) | Adipose biology, immune, vascular/lymphatic, ECM/sodium, metabolism, pain |
+| [04 — Genetics](docs/04-genetics.md) | AKR1C1/AKR1C2, gene panels, GWAS loci, family studies, somatic/epigenetic |
+| [05 — Hormones](docs/05-hormones.md) | Estrogen receptor imbalance, intracrine steroidogenesis, puberty/pregnancy/menopause, contraceptives |
+| [06 — Comorbidities & metabolic phenotype](docs/06-comorbidities-and-metabolic-phenotype.md) | The "metabolically favourable obesity" paradox, hypermobility, VTE, thyroid, psychiatric |
+| [07 — Models](docs/07-models-and-experimental-systems.md) | What exists (ASC culture, scRNA-seq, human biopsies) and the absent animal model |
+| [08 — Biomarkers](docs/08-biomarkers.md) | Every candidate biomarker tested, with direction and reproducibility |
+| [09 — Treatments](docs/09-treatments.md) | Conservative, compression, diet, devices, surgery, drugs — with effect sizes |
+| [10 — Clinical trials landscape](docs/10-clinical-trials.md) | All 93 registered studies, analysed |
+| [11 — Open questions & gaps](docs/11-open-questions-and-gaps.md) | **What a cure effort must close** |
+| [12 — Cure strategy](docs/12-cure-strategy.md) | A concrete, staged research programme derived from the gaps |
+| [Bibliography](docs/bibliography.md) | Full citations (authors, title, journal, year, DOI, PMID) |
+
+---
+
+## How to read the evidence markers
+
+Throughout, claims carry an explicit strength tag:
+
+- **[L1]** — randomised controlled trial, or systematic review of RCTs
+- **[L2]** — prospective controlled / cohort study with matched comparators
+- **[L3]** — cross-sectional or retrospective comparative study
+- **[L4]** — case series, single-arm study, uncontrolled before-after
+- **[L5]** — case report, expert opinion, narrative review, mechanistic hypothesis
+- **[ANEC]** — anecdotal, patient-reported survey, or unpublished claim
+- **[CONTESTED]** — two or more studies report opposing directions
+
+A claim with no tag is a definitional or bookkeeping statement.

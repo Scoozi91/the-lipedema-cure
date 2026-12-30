@@ -1,0 +1,240 @@
+# 09 — Treatments
+
+> **The state of therapy in one paragraph.** Exactly one intervention has Level-1 evidence:
+> **lymph-sparing liposuction**, which in the 2026 LIPLEG randomised trial reduced leg pain by
+> ≥2 points in **68%** of patients versus **8%** on conservative therapy (OR 26.2). That 8% figure is
+> the most damning datum in the field — it is the measured benefit of the care pathway that most
+> patients worldwide are offered. Diet reduces pain **independently of weight loss**, which is a real
+> and under-appreciated finding. Bariatric surgery does not help the lipedema component.
+> **No drug has ever been shown to work**, and the Delphi consensus says so explicitly (93.2%
+> agreement). There has never been a randomised placebo-controlled drug trial in lipedema.
+
+---
+
+## 9.1 Liposuction — the only Level-1 evidence
+
+### LIPLEG
+
+**Podda M, Schmidt J, Cornely ME, Steinmetz MI, Rajewski D, Busch KH et al., *Lancet* 2026,
+doi:10.1016/S0140-6736(26)00910-4, PMID 42692034.** Registered **NCT04272827**; protocol published
+(PMID 34717741). Funded by the Federal Joint Committee (G-BA), Germany. **[L1]**
+
+| Design element | Detail |
+|---|---|
+| Centres | 11, Germany |
+| Screened | 1,973 (Jan 2021 – Jun 2022) |
+| Enrolled | 453 |
+| Randomised | **410**, ratio 2:1, after up to 7 months of run-in conservative therapy |
+| Masking | Assessor-masked, **sham patches applied to all legs** |
+| Primary endpoint | ≥2-point reduction in leg pain at 12 months |
+
+**Result:**
+
+| Arm | Responders | Rate |
+|---|---|---|
+| Liposuction | 190 / 278 | **68%** |
+| Conservative therapy | 10 / 132 | **8%** |
+
+**OR 26.2 (95% CI 13.1–52.5), p<0.0001.** Quality-of-life secondary endpoints also favoured
+liposuction. 36-month follow-up is ongoing.
+
+**Harms:**
+
+| | Any AE | Serious AE |
+|---|---|---|
+| Liposuction | 124/265 (**47%**) | 20/265 (**8%**) |
+| Conservative | 30/145 (21%) | 5/145 (3%) |
+
+**How to read LIPLEG honestly.** It is a genuine, well-conducted, publicly-funded randomised trial
+and it settles the question of whether liposuction relieves lipedema pain. It does. But:
+
+- The comparator arm had already failed 7 months of conservative therapy by design, so the 8%
+  response rate is a *post-failure* rate, not conservative therapy's response rate in naive patients.
+- Participants cannot be blinded to having had surgery; assessor masking and sham patches mitigate
+  but do not eliminate this. For a subjective pain endpoint, the placebo/expectation component of a
+  68% response is unquantified and probably large.
+- Nearly one in two patients had an adverse event, and one in twelve a serious one.
+- **It is symptom control, not cure.** It removes the diseased tissue. It does not address why the
+  tissue became diseased, and it does not prevent recurrence in retained tissue.
+
+### Durability and effect size across the wider surgical literature
+
+| Finding | Source | Strength |
+|---|---|---|
+| Sustained improvement at **4, 8 and 12 years** post-operatively | Baumgartner A, Hueppe M, Meier-Vollrath I et al., *Phlebology* 2021, doi:10.1177/0268355520949775, PMID 32847472 | [L4] long-term single-centre follow-up |
+| Pain reduction meta-analysis: **SMD −1.72** at ≤6 months, **−1.96** at >6 months (10 studies, 901 patients) | Halawani IR et al., 2026 | [L3] |
+| Single-arm meta-analysis: pain **5.64 → 1.19** | Coutinho ML et al., *Aesthetic Plast Surg* 2026, doi:10.1007/s00266-025-05507-2, PMID 41392052 | [L3] |
+| Systematic review, n=2,373: mean **3,077 mL aspirated per session**, **6,111 mL per treatment course** | Vengoechea JAA et al., *Aesthet Surg J Open Forum* 2026, doi:10.1093/asjof/ojag039, PMID 41884178 | [L3] |
+| Technique comparison: tumescent (TTL) vs power-assisted (PAL) vs water-assisted (WAL) | Fijany AJ et al., *J Plast Reconstr Aesthet Surg* 2024, doi:10.1016/j.bjps.2024.07.038, PMID 39173577 | [L3] — no clear superiority established |
+| Complication rate **3.07%** across 1,400 Cornely-method cases | PMID 36350372 | [L4] |
+| BAAPS/BAPRAS safety guidance | Dancey A et al., *J Plast Reconstr Aesthet Surg* 2023, doi:10.1016/j.bjps.2022.12.004, PMID 36638756 | Guideline |
+
+---
+
+## 9.2 Harms of liposuction
+
+These deserve their own section because the procedure is now evidence-based and will be done far
+more often.
+
+| Harm | Detail | Source |
+|---|---|---|
+| **Iatrogenic lymphedema** | Case series of lymphedema induced by lipedema liposuction | Wright TF, Herbst KL, *Am J Case Rep* 2022, doi:10.12659/AJCR.935016, PMID 35811389 **[L5]** |
+| **Pre-existing lymphatic abnormality** | Lymphoscintigraphy abnormal in **79.5–87.2% of feet pre-operatively** | van de Pas CB et al., *Phlebology* 2020, doi:10.1177/0268355519885217, PMID 31674863 **[L3]** — i.e. many patients enter surgery with already-compromised lymphatics |
+| **Fatal macroscopic fat embolism** | Autopsy-confirmed death | Edler C et al., *Forensic Sci Med Pathol* 2026, doi:10.1007/s12024-026-01190-0, PMID 41689756 **[L5]** |
+| **Saddle pulmonary embolus** | Case report | corpus **[L5]** |
+| **Persistent gait dysfunction** | Reported post-operatively | PMID 43200342 **[L5]** |
+| **Vitamin D depletion** | 30.1 → **21.91 ng/mL** after liposuction | Flores T et al., *J Clin Med* 2024, doi:10.3390/jcm13102846, PMID 38792387 **[L3]** |
+| **Anaemia, hypokalaemia** | With high-volume aspiration | corpus **[L4]** |
+| **Seroma** | 18.3% | corpus **[L4]** |
+| **VTE background risk** | OR 1.6 in obese lipedema vs obese without lipedema | Khalid MU et al., *Vasc Med* 2024, doi:10.1177/1358863X231219006, PMID 38334096 **[L3]** |
+
+Mean aspirate of 6,111 mL per treatment course, in a population with an elevated baseline VTE odds
+ratio and frequently abnormal pre-operative lymphatic function, is not a trivial exposure. Staged
+volumes, VTE prophylaxis, pre-operative lymphatic assessment and vitamin D monitoring are
+straightforward risk-mitigation steps, and only the first two are consistently in guidelines.
+
+---
+
+## 9.3 Diet and nutrition
+
+### The key randomised result
+
+**Lundanes J, Sandnes F, Gjeilo KH et al., *Obesity* 2024, doi:10.1002/oby.24026, PMID 38627016.**
+RCT, n=70, low-carbohydrate diet vs **isocaloric** control. **[L1 — small, but properly randomised
+and isocaloric, which is what makes it interpretable]**
+
+- Greater weight loss: **−2.8 kg**
+- Greater pain reduction: **−1.1 points, p=0.009**
+- **No association between pain change and weight loss.**
+
+That last point is the finding. **Carbohydrate restriction reduced lipedema pain by a mechanism
+that is not weight loss.** Candidate mechanisms — ketone-mediated analgesia, reduced glycocalyx/
+sodium-binding glycosaminoglycan load, reduced insulin-driven renal sodium retention, altered
+adipocyte osmotic load — are all testable and none has been tested. Given the independent sodium-MRI
+evidence ([03 §3.4](03-pathophysiology.md#34-extracellular-matrix-fibrosis-and-tissue-sodium)),
+**the sodium hypothesis is the obvious one to test first**, and it would unify two of the field's
+strongest findings.
+
+Secondary analyses from the same trial:
+
+| Outcome | Result | PMID |
+|---|---|---|
+| SAT area and calf circumference | Reduced | 39574523 |
+| Cytokines: MIP-1β, TNF-α, hsCRP | **Reduced in the LCD arm only** | 40125475 |
+| Ghrelin | Altered | 39566600 |
+| Fatty acid profile | Altered | 41808123 |
+| Hedonic hunger | Reduced | 41479665 |
+| Glucose/insulin dynamics | Reported | corpus |
+
+### Other dietary evidence
+
+| Study | Finding | Strength |
+|---|---|---|
+| Ketogenic diet meta-analysis, 7 studies | Benefit reported on pain and volume | Amato ACM et al., *Nutrients* 2024, doi:10.3390/nu16193276, PMID 39408242 **[L3]** |
+| LIPODIET pilot | Feasibility | Sørlie V et al., *Obes Sci Pract* 2022, doi:10.1002/osp4.580, PMID 35949278 **[L4]** |
+| 7-month LCHF, n=113 (52 completers) | **12.9% weight loss; pain 4.6 → 3.0** | Jeziorek M, Chachaj A, Sowicz M et al., *J Obes* 2023, doi:10.1155/2023/5826630, PMID 38026822 **[L4]** — note 54% attrition |
+| Dietary systematic review, 9 studies / 269 women | Weight loss consistent; **clinical efficacy unclear** | de Oliveira J et al., *Maturitas* 2025, doi:10.1016/j.maturitas.2025.108716, PMID 40939491 **[L3]** |
+| Nutrition scoping review | **No evidence-based nutritional treatment or supplement is effective** | Atabilen Pınar B et al., *Nutr Rev* 2026, doi:10.1093/nutrit/nuaf203, PMID 41288228 **[L3]** |
+| Selenium deficiency in 47.5% | Supplementation untested | Pfister C, Dawczynski H, Schingale FJ, *Nutrients* 2020, doi:10.3390/nu12051211, PMID 32344864 **[L3]** |
+
+**Honest summary:** low-carbohydrate/ketogenic eating has the best evidence of any non-surgical
+approach, the effect on pain is modest (~1 point) but real and randomised, and adherence is poor.
+The mechanism is the interesting part.
+
+---
+
+## 9.4 Bariatric surgery
+
+**Bariatric surgery does not relieve lipedema pain**, even when it achieves large weight loss.
+
+- Cornely ME, Hasenberg T, Cornely OA et al., *Surg Obes Relat Dis* 2022,
+  doi:10.1016/j.soard.2021.12.027, PMID 35144895. **[L3]**
+- Confirmed by systematic reviews: PMID 41432544, PMID 40588696. **[L3]**
+
+This is exactly what the metabolic phenotype predicts: weight loss removes leg fat in the same
+proportion as elsewhere and does not change fibrosis or inflammation
+([06 §6.1](06-comorbidities-and-metabolic-phenotype.md#61-the-metabolic-paradox-quantified)).
+Bariatric surgery remains appropriate for coexisting obesity; it is not a lipedema treatment, and
+patients are frequently told otherwise.
+
+---
+
+## 9.5 Pharmacological treatments
+
+> **Delphi consensus, statement verbatim: "Currently, there is no evidence for the effectiveness of
+> any pharmacological interventions in treating lipedema." 93.2% agreement.**
+
+Everything below is either anecdotal, uncontrolled, or borrowed.
+
+### GLP-1 / GIP receptor agonists — the only human signal
+
+| Study | Design | Result | Strength |
+|---|---|---|---|
+| Patton L, Reverdito V, Bellucci A et al., *Clin Pract* 2025, doi:10.3390/clinpract15070128, PMID 40710038 | **Exenatide case series, n=5** | Reported benefit | **[L4]** |
+| Srinivasan A, Kartt J, Daftuar F et al., *Obes Pillars* 2026, doi:10.1016/j.obpill.2026.100316, PMID 42656629 | **Patient survey, n=2,719** | Current GLP-1/GIP users reported better PROMIS-10 (GPH 42.3 vs 39.1; GMH 44.9 vs 40.8) and lower symptom severity | **[ANEC]** — self-selected survey; users differ systematically from non-users |
+| Tirzepatide dosing retrospective, n=100 | Retrospective | Dosing patterns | **[L4]** |
+| Viana DPDC, Invitti AL, Schor E, *Int J Mol Sci* 2025, doi:10.3390/ijms262110741, PMID 41226777 | Mechanistic rationale review | — | **[L5]** |
+| Mohseni Y, Vazirnia A, Minokadeh A, Amron DM et al., *Dermatol Surg* 2026, doi:10.1097/DSS.0000000000005172, PMID 42210892 | **Systematic review** | **13 publications found, 2 on lipedema, 1 with patient data** | **[L3]** |
+
+A survey of 2,719 patients is the largest pharmacological dataset in lipedema, and it is a survey.
+**A randomised placebo-controlled trial of a GLP-1/GIP agonist in lipedema, with pain and
+sodium-MRI endpoints, is the single most obvious uncommenced trial in the field.** The drugs are
+licensed, widely used in this exact population already, and have an established safety profile.
+
+### Everything else
+
+| Agent | Evidence | Verdict |
+|---|---|---|
+| **Pycnogenol®** | Double-blind RCT, n=100: Mello Netto BAS et al., *Cureus* 2025, doi:10.7759/cureus.96589, PMID 41393612 | **[L2]** — the only double-blind placebo-controlled drug-like RCT in lipedema. A pine-bark extract. Warrants independent replication before anything is concluded |
+| **Sodium cromoglycate** (mast cell stabiliser) | 2 weeks, open label, reduced histamine metabolites: Bonetti G et al., *Clin Ter* 2023, PMID 37994773 | **[L4]** — a direct mechanistic drug-response signal; never followed up |
+| **Gestrinone** | Systematic review: **no acceptable evidence** (Amato AC et al., *Cureus* 2025, PMID 41426843), against an uncontrolled n=50 series claiming ~90% response (PMID 42927387) | **Do not use.** See [05 §5.5](05-hormones.md#gestrinone--a-cautionary-tale) |
+| **Vasculera / diosmiplex** | NCT05616962 | Registered, no published result |
+| **Serrapeptase** | Negative (PMID 41642311) | Does not work |
+| **Diuretics** | No evidence; not an edema-predominant disease | Not indicated |
+| **Metformin, spironolactone, amphetamines, selenium, butcher's broom, MCT oil, ketone esters** | Used anecdotally in patient communities | **[ANEC]** — no trial data |
+| **PI3Kγ inhibition (IPI-549 / eganelisib)** | Reversed the macrophage and adipogenic phenotype **in vitro** (Wolf 2022, PMID 36605202) | **[L4]** — no human data, no animal data. **The most promising untested target** |
+
+---
+
+## 9.6 Conservative therapy (CDT, compression, MLD, devices)
+
+This is what the overwhelming majority of patients actually receive, worldwide, and its evidence
+base is thin. LIPLEG puts its 12-month pain-response rate, after run-in failure, at **8%**.
+
+| Intervention | Evidence | Strength |
+|---|---|---|
+| **Complete decongestive therapy + intermittent pneumatic compression** | RCT in severe lipedema: Atan T, Bahar-Özdemir Y, *Lymphat Res Biol* 2021, doi:10.1089/lrb.2020.0019, PMID 33297826 | **[L2]** small |
+| **Advanced pneumatic compression device (APCD)** | RCT: Herbst KL, Zelaya C, Sommerville M et al., *Life* 2025, doi:10.3390/life15050725, PMID 40430153 | **[L2]** |
+| **Intermittent pneumatic compression** | Proof-in-principle: Wright T, Scarfino CD, O'Malley EM, *Phlebology* 2023, doi:10.1177/02683555221145779, PMID 36519532 | **[L4]** |
+| **Manual lymphatic drainage** | **Reduced tissue sodium AND pain together on quantitative MRI**: Nöll E, Henkel A, Cornely ME, Dinnendahl R et al., *Front Cell Dev Biol* 2026, doi:10.3389/fcell.2026.1808579, PMID 42909292 | **[L4]** — mechanistically the most interesting conservative result, because it links a therapy to an objective biomarker and a symptom simultaneously |
+| **Compression garments** | Universal in guidelines; almost no controlled data on the lipedema-specific effect | **[L5]** |
+| **Extracorporeal shockwave therapy (ESWT)** | RCT: **no superiority over CDT** (Türköz MD et al., 2026) | **[L2]** negative |
+| **TECAR therapy** | RCT (PMID 41717523) | **[L2]** |
+| **Exercise** | Systematic review: **6 studies, 115 women in total** (Lanzi S et al., *Vasa* 2026, doi:10.1024/0301-1526/a001250, PMID 41243294) | **[L3]** — the entire exercise evidence base is 115 women |
+| **Exercise consensus** | Italian SISMeS–SIF position (Annunziata G et al., *Curr Obes Rep* 2024, doi:10.1007/s13679-024-00579-8, PMID 38958868) | Guideline |
+| **Endurance training** | NTNU RCTs: NCT05488977, NCT06558851 | Ongoing |
+
+**The MLB/sodium result deserves emphasis.** If manual lymphatic drainage works by shifting
+interstitial sodium rather than lymph, then (a) the mechanism of conservative therapy has been
+misattributed for decades, (b) sodium is a modifiable target, and (c) dietary sodium restriction —
+never trialled in lipedema — becomes an obvious, near-zero-cost intervention to test alongside the
+carbohydrate-restriction finding in §9.3.
+
+---
+
+## 9.7 What the treatment literature implies for a cure
+
+1. **Liposuction works and is not a cure.** It is tissue removal. A cure must stop the tissue from
+   becoming diseased.
+2. **Conservative therapy's measured benefit is 8%.** The field's dominant care pathway is close to
+   ineffective for pain, which is the dominant symptom.
+3. **Two interventions reduce pain without reducing the disease — carbohydrate restriction and
+   manual lymphatic drainage — and both plausibly act through interstitial sodium.** That
+   convergence is the strongest therapeutic mechanistic hypothesis currently available and it has
+   never been tested directly.
+4. **Zero drug trials have ever been run in lipedema** (see [10](10-clinical-trials.md)). The three
+   nearest things were in Dercum's disease and a local injectable.
+5. **The three immediately runnable drug trials** are: a GLP-1/GIP agonist RCT, a short
+   aromatase-inhibitor mechanistic trial ([05 §5.6](05-hormones.md#56-hormonally-targeted-therapeutics-what-exists-and-what-doesnt)),
+   and a PI3Kγ-inhibitor proof-of-mechanism study once any preclinical model exists
+   ([07](07-models-and-experimental-systems.md)).

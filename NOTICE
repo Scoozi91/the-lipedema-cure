@@ -1,0 +1,65 @@
+# NOTICE
+
+This repository contains third-party works that are redistributed under their own
+licences, not under this repository's licences. They are listed here so that
+anyone reusing this repository can carry their attribution forward, which is a
+condition of every licence below.
+
+The repository's own prose, tables and derived data are CC BY 4.0 (see `LICENSE`).
+Its code is MIT (see `LICENSE-CODE`). Nothing below is covered by either.
+
+## Articles reproduced in `literature/papers/`
+
+All five are Creative Commons Attribution (CC BY 4.0) and are reproduced
+unmodified. Cite the original articles, not this repository.
+
+- Podda M, Schmidt J, Cornely ME, Steinmetz MI, Rajewski D, Busch KH, et al.
+  "Liposuction versus conservative therapy for patients with lipoedema (LIPLEG):
+  a randomised controlled multicentre investigator-blinded trial."
+  *The Lancet* 2026;408:910-23. doi:10.1016/S0140-6736(26)00910-4
+  (c) 2026 The Author(s). Published by Elsevier Ltd. CC BY 4.0.
+
+- Morgan C, et al. "Family-based genetic study in lipedema."
+  *Lymphatic Research and Biology*. doi:10.1089/lrb.2023.0065. CC BY 4.0.
+
+- Wolf S, et al. *Frontiers in Immunology* 2022;13:1004609.
+  doi:10.3389/fimmu.2022.1004609. CC BY.
+
+- Kruppa P, et al. *Frontiers in Immunology* 2023;14:1223264.
+  doi:10.3389/fimmu.2023.1223264. CC BY.
+
+- Strohmeier K, et al. *Biomedicines* 2022;10:1163. CC BY.
+
+## Supplementary material in `literature/supplementary/`
+
+- Supplementary figures and tables for Morgan 2024 and Wolf 2022, covered by
+  those articles' CC BY licences.
+
+- `Podda-2026-LIPLEG/mmc1.pdf`, the LIPLEG supplementary appendix. This file
+  carries **no licence statement of its own**. Its inclusion rests on the
+  inference that supplementary material is covered by the article's CC BY 4.0
+  licence. See `PUBLICATION-AUDIT.md` section 2. If you are relying on this
+  file's licence status, verify it with the publisher.
+
+## Works cited but NOT reproduced here
+
+- Santella B, et al. 2026, doi:10.1186/s12967-026-07726-w, is CC BY-NC-ND 4.0.
+  It is linked rather than hosted so that everything in `literature/papers/` is
+  reusable on one set of terms.
+
+- All other cited works are referenced by DOI and PMID in
+  `knowledge-base/bibliography.md`. Bibliographic metadata (titles, authors,
+  journals, identifiers) is factual and not subject to copyright; abstracts are
+  not reproduced, for the reason given in `PUBLICATION-AUDIT.md` section 3.
+
+## Data
+
+- No third-party primary data is rehosted. GEO and LINCS data are retrieved by
+  accession using the scripts in `data-raw/`, so the version of record stays the
+  version of record.
+
+- Human-GEM (Robinson et al., *Sci Signal* 2020) is not included; it is fetched
+  from its own repository under its own licence (CC BY 4.0).
+
+- ClinicalTrials.gov records in `literature/clinicaltrials-lipedema.csv` are
+  United States government works in the public domain.

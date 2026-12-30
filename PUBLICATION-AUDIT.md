@@ -10,7 +10,7 @@ than certainties.
 
 ---
 
-## 1. Papers — all six are redistributable, five without conditions
+## 1. Papers — five reproduced here, one linked instead
 
 | File | Licence found, verbatim | Verdict |
 |---|---|---|
@@ -19,19 +19,22 @@ than certainties.
 | `Wolf-2022-M2-macrophage.pdf` | "Creative Commons Attribution License (**CC BY**)" | ✅ Keep |
 | `Kruppa-2023-stage-fibrosis.pdf` | "Creative Commons Attribution License (**CC BY**)" | ✅ Keep |
 | `Strohmeier-2022-endothelial-permeability.pdf` | "Creative Commons Attribution (**CC BY**) license" | ✅ Keep |
-| `Santella-2026-AKT1-epigenetics.pdf` | "Creative Commons Attribution-**NonCommercial-NoDerivatives 4.0**" | ⚠️ **Keep, conditionally** |
+| `Santella-2026-AKT1-epigenetics.pdf` | "Creative Commons Attribution-**NonCommercial-NoDerivatives 4.0**" | ❌ **Linked, not hosted** |
 
 **On the LIPLEG main text:** this one is worth stating explicitly, because a
 *Lancet* paper being freely redistributable is counter-intuitive. The trial was
 funded by Germany's Federal Joint Committee (G-BA), and the article carries an
 explicit CC BY 4.0 statement on page 1. It is redistributable with attribution.
 
-**On Santella 2026 (CC BY-NC-ND 4.0):** BY-NC-ND permits sharing the work verbatim
-for non-commercial purposes with attribution, which is what this repository does.
-It does **not** permit modifications or commercial use. **The condition is real:**
-if this repository ever becomes part of something commercial, this file must come
-out. It is also the only file here that must never be edited, cropped or re-typeset.
-Flagged rather than quietly kept.
+**On Santella 2026 (CC BY-NC-ND 4.0):** BY-NC-ND does permit verbatim
+non-commercial redistribution with attribution, so hosting this file would have
+been lawful. **It was removed anyway, by the owner's decision.** The reason is
+practical rather than legal: the NoDerivatives and NonCommercial terms would travel
+with the file and constrain anyone reusing this repository, and a single
+restrictively-licensed PDF is not worth that. The paper is linked instead, and its
+findings are cited throughout the knowledge base. **Everything remaining in
+`literature/papers/` is CC BY**, so the whole directory is reusable on one set of
+terms.
 
 ## 2. Supplementary files — redistributable, with one inference
 
@@ -44,9 +47,13 @@ Flagged rather than quietly kept.
 **On the LIPLEG appendix:** the file says only "This appendix formed part of the
 original submission and has been peer reviewed. We post it as supplied by the
 authors." Supplementary material for a CC BY article is normally covered by the
-article's licence, but this file does not say so. **If you want zero risk, replace
-it with a link to the article's supplementary material.** It is flagged here
-rather than presented as settled.
+article's licence, but this file does not say so.
+
+**The owner's decision was to keep it**, on that inference. It is recorded here as
+an inference rather than a statement of fact, so that anyone relying on it knows
+what they are relying on. If a rights-holder objects it comes out immediately, per
+[CONTRIBUTING.md](CONTRIBUTING.md). The publisher's own copy is at the article
+[doi](https://doi.org/10.1016/S0140-6736(26)00910-4).
 
 ## 3. Removed before publication
 
@@ -82,16 +89,19 @@ and every bibliography redistributes them.
 
 ## 6. Open items the owner should decide before publishing
 
-1. **The LIPLEG appendix (`mmc1.pdf`)** — keep on the licence inference above, or
-   replace with a link. Zero-risk option is the link.
-2. **Santella 2026** — keep under BY-NC-ND with the no-modification and
-   non-commercial conditions honoured, or replace with a link.
-3. **Git history.** The restructure removed files from the working tree, but the
-   deleted GEO data and the abstract-bearing corpus **remain in the repository's
-   history** and can be recovered by anyone who clones it. If that matters, the
-   history needs rewriting (`git filter-repo`) before the repository is made
-   public, or the repository should be republished from a fresh initial commit.
-   **This is the one item that cannot be fixed after publication.**
-4. **Attribution file.** Consider adding a `NOTICE` listing the CC BY works
-   redistributed here and their authors, which is good practice even though each
-   file is already attributed in its directory's README.
+All four items below have been settled.
+
+1. ✅ **The LIPLEG appendix (`mmc1.pdf`)** — **kept**, on the licence inference
+   recorded in section 2, which is stated as an inference.
+2. ✅ **Santella 2026** — **removed and linked instead**, so that everything in
+   `literature/papers/` is CC BY and reusable on one set of terms.
+3. ✅ **Git history rewritten.** The removed files were not merely deleted from the
+   working tree — the commits themselves were rewritten with `git filter-repo`, so
+   the PubMed abstracts, the GEO bulk data and the BY-NC-ND PDF are **not
+   recoverable from a clone**. Verified by searching every blob in the rewritten
+   history. This was done before the repository was made public, because it cannot
+   be done afterwards.
+4. ✅ **Attribution** — every redistributed work is attributed with its full
+   citation and licence in [`literature/papers/README.md`](literature/papers/README.md)
+   and [`literature/supplementary/README.md`](literature/supplementary/README.md),
+   and in `NOTICE`.

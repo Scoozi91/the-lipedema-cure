@@ -28,7 +28,7 @@ Only openly-licensed material is here. Every file was checked against the licenc
 statement printed on the file itself — see
 [PUBLICATION-AUDIT.md](../PUBLICATION-AUDIT.md) for the method and the verdicts.
 
-- [`papers/`](papers/) — six main articles, five CC BY and one CC BY-NC-ND
+- [`papers/`](papers/) — five CC BY articles, reproduced in full
 - [`supplementary/`](supplementary/) — supplementary tables, figures and appendices
 
 **Attribution is a condition of the licences, not a courtesy.** Cite the original

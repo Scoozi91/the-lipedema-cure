@@ -177,7 +177,7 @@ Scripts read raw inputs from `$RAW_DIR` (default `./raw`) and write to
 - **Prose, tables and derived data:** [CC BY 4.0](LICENSE)
 - **Code:** [MIT](LICENSE-CODE)
 - **Third-party papers and supplements** in `literature/` keep their own licences,
-  which are recorded per file. See
+  which are recorded per file in [NOTICE](NOTICE). See
   [PUBLICATION-AUDIT.md](PUBLICATION-AUDIT.md) for what was checked, what was
   deliberately left out, and what remains uncertain.
 

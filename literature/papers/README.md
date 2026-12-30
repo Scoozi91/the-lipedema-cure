@@ -15,15 +15,23 @@ every licence below.
 | `Wolf-2022-M2-macrophage.pdf` | Wolf S et al. doi:[10.3389/fimmu.2022.1004609](https://doi.org/10.3389/fimmu.2022.1004609). PMID 36605202 | **CC BY** (Frontiers) |
 | `Kruppa-2023-stage-fibrosis.pdf` | Kruppa P et al. doi:[10.3389/fimmu.2023.1223264](https://doi.org/10.3389/fimmu.2023.1223264). PMID 37575263 | **CC BY** (Frontiers) |
 | `Strohmeier-2022-endothelial-permeability.pdf` | Strohmeier K et al. *Biomedicines* 2022;10:1163 | **CC BY** (MDPI) |
-| `Santella-2026-AKT1-epigenetics.pdf` | Santella B et al. doi:[10.1186/s12967-026-07726-w](https://doi.org/10.1186/s12967-026-07726-w). PMID 41580786 | ⚠️ **CC BY-NC-ND 4.0** |
 
-## The one conditional file
 
-**`Santella-2026-AKT1-epigenetics.pdf` is CC BY-NC-ND 4.0.** That permits sharing
-the work verbatim, for non-commercial purposes, with attribution — which is what
-this is. It does **not** permit modification or commercial use. So: do not edit,
-crop or re-typeset this file, and if this repository ever becomes part of something
-commercial, remove it. Noted here rather than left for someone to discover.
+## Not reproduced here
+
+**Santella B et al. 2026**, the AKT1 multi-omics and epigenetics study
+(doi:[10.1186/s12967-026-07726-w](https://doi.org/10.1186/s12967-026-07726-w),
+PMID 41580786), is **CC BY-NC-ND 4.0**. That licence permits verbatim
+non-commercial redistribution with attribution, so hosting it here would have been
+allowed — but the NoDerivatives and NonCommercial terms would have followed the
+file around and constrained anyone reusing this repository. It is linked rather
+than hosted, so that **everything actually in `literature/` is reusable on the same
+terms**.
+
+The paper is free to read at the link above. Its findings are summarised and cited
+throughout [the knowledge base](../../knowledge-base/), particularly
+[04 — Genetics](../../knowledge-base/04-genetics.md) and
+[11 — Open questions](../../knowledge-base/11-open-questions-and-gaps.md).
 
 ## Why a *Lancet* paper is redistributable
 

@@ -53,6 +53,7 @@ mechanistic or translational infrastructure.
 | [14 — Modelling & testing stack](docs/14-modelling-and-testing-stack.md) | What can be tested in silico now, what needs tissue, and how to validate without an animal model |
 | [15 — What I need from you](docs/15-what-i-need-from-you.md) | The specific files, datasets and introductions that unblock the work |
 | [16 — Models: build or adopt](docs/16-models-to-build-or-adopt.md) | What we built, what's adoptable off the shelf, and what still needs a lab |
+| **[17 — What the experiment costs](docs/17-what-the-experiment-costs.md)** | **The spheroid protocol, itemised at real catalogue prices, and what the three routes cost one person with no lab** |
 | **[DOWNLOADS.md](DOWNLOADS.md)** | **The plain numbered download list — start here if you're fetching files** |
 | [Bibliography](docs/bibliography.md) | Full citations (authors, title, journal, year, DOI, PMID) |
 

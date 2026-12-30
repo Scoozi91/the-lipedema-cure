@@ -80,9 +80,9 @@ python3 -I tools/build_bibliography.py
 - Sierawska O, Dudzińska W. Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema. *Curr Issues Mol Biol* 2026. doi:10.3390/cimb48101038. PMID 42939576.  
   <sub>Cited in: 03-pathophysiology, 08-biomarkers, 11-open-questions-and-gaps</sub>
 - Soni K, Abbott RD. New Frontiers in modeling the lipedema microenvironment in vitro. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1816014. PMID 42093722.  
-  <sub>Cited in: 07-models-and-experimental-systems, 16-models-to-build-or-adopt</sub>
+  <sub>Cited in: 07-models-and-experimental-systems, 16-models-to-build-or-adopt, 17-what-the-experiment-costs</sub>
 - Srinivasan A, Kartt J, Daftuar F et al. GLP-1 and GLP-1/GIP receptor agonist medication use and self-reported outcomes in individuals with lipedema: Results from a large online survey. *Obes Pillars* 2026. doi:10.1016/j.obpill.2026.100316. PMID 42656629.  
-  <sub>Cited in: 09-treatments</sub>
+  <sub>Cited in: 09-treatments, 17-what-the-experiment-costs</sub>
 - Steiner M, Rinnerthaler M, Mueller A et al. Adipocytes from lipedema adipose tissue show lipoma-associated nuclear atypia. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1804040. PMID 42148303.  
   <sub>Cited in: 03-pathophysiology, 04-genetics, 13-three-routes-to-a-cure</sub>
 - Troyer LRA, Fiorini G. Underdiagnosis, Psychosocial Burden, and Treatment Expectations in Lipedema: A Cross-Sectional Observational Study in an Italian Clinical Population. *Lymphat Res Biol* 2026. doi:10.1177/15578585261508682. PMID 43041020.  

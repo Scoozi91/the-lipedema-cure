@@ -175,6 +175,12 @@ hydroxyproline and collagen staining** — the 3D systems catalogued in
 commercially available cells. That converts the whole list above from
 "transcriptional hint in a cancer-adjacent line" into evidence or into nothing.
 
+**That experiment is fully specified and costed in
+[17 — What the experiment costs](../../docs/17-what-the-experiment-costs.md)**:
+~$8,300 in consumables, $30,000–75,000 to have a CRO run it, and not legally
+doable by a private individual, because human primary cells require BSL-2
+containment and institutional biosafety approval.
+
 ## Files
 
 | File | What it is |

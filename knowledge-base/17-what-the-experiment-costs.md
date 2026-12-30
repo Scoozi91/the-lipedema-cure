@@ -223,7 +223,10 @@ already run this survey.**
 > survey costs, and electronic PROMIS administration, which is
 > [fee-exempt for non-profits and not for individuals](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).
 > **The right move is to hand a drafted instrument to the Foundation, not to
-> field it.**
+> field it.** The reasoning is in
+> [`outreach/statin-survey/ethics-and-approvals.md`](../outreach/statin-survey/ethics-and-approvals.md),
+> and the instrument itself is
+> [drafted and free to take](../outreach/statin-survey/instrument.md).
 
 Our top candidate is **pravastatin**. A substantial fraction of women with
 lipedema are over 50 and some are **already taking statins** for ordinary
@@ -234,8 +237,9 @@ A structured survey â€” statin use, which statin, duration, and symptom course â
 is cheap to design and the field already accepts the design: the GLP-1 survey
 above drew 2,852 respondents using PROMIS Global-10 and a three-way exposure
 stratification, and [15](15-what-i-need-from-you.md) notes recruitment is not this
-field's bottleneck. What is not cheap is the apparatus around it, which is why any
-instrument should be written to be handed over rather than hosted.
+field's bottleneck. What is not cheap is the apparatus around it, which is why
+[the drafted instrument](../outreach/statin-survey/instrument.md) is written to be
+handed over rather than hosted.
 
 - If women on long-term statins report no difference in course, **pravastatin
   dies for the price of a questionnaire instead of $40,000.**

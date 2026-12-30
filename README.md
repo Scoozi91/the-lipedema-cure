@@ -35,6 +35,7 @@ decisions about anyone's treatment.
 | How to get the raw data | [data-raw/](data-raw/) |
 | Our derived tables | [data-processed/](data-processed/) |
 | The code that produced all of it | [methods/](methods/) |
+| A survey anyone may run, drafted and unfielded | [outreach/](outreach/) |
 
 ### The six sections
 
@@ -47,6 +48,7 @@ literature/       810 PubMed records, 93 registered trials, and the papers and
 data-raw/         Accession numbers and fetch scripts. No bulk data is rehosted
 data-processed/   Every derived table our analyses produced
 methods/          Every script, runnable, with its assumptions documented
+outreach/         A drafted patient survey, free to take, never fielded
 ```
 
 ---

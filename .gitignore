@@ -7,3 +7,6 @@ __pycache__/
 *.gctx
 *.gctx.gz
 literature/full-corpus.json
+
+# Correspondence with named individuals is not published here; see outreach/README.md
+outreach/letters/

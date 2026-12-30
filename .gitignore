@@ -1,6 +1,9 @@
 __pycache__/
 *.pyc
 
-# LINCS L1000 working copies (25 GB, re-downloadable from GEO -- see analysis/repurposing/README.md)
+# Raw inputs are fetched, never committed. See data-raw/README.md
+/raw/
+/lincs/
 *.gctx
 *.gctx.gz
+literature/full-corpus.json

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "The Lipedema Research Commons"
+message: >-
+  If you use this repository, please cite it. Note that it has not been peer
+  reviewed, and that several of its own original findings were retracted by its
+  own follow-up analyses; see findings/ before relying on any result.
+type: dataset
+authors:
+  - family-names: Mollet
+    given-names: Mike
+  - name: "Claude (Anthropic)"
+    alias: claude
+repository-code: "https://github.com/Scoozi91/the-lipedema-cure"
+abstract: >-
+  An open, fully-cited synthesis of the published literature on lipedema (810
+  PubMed records and 93 registered trials), together with original reproducible
+  re-analyses of the public molecular and trial data. Includes a stage-stratified
+  re-analysis of the LIPLEG randomised trial, a genome-scale metabolic model of
+  affected and spared adipose depots, a LINCS L1000 drug-repurposing screen
+  against defensible lipedema phenotypes, and a documented record of three of the
+  authors' own findings being refuted by their own control analyses.
+keywords:
+  - lipedema
+  - lipoedema
+  - adipose tissue
+  - reproducibility
+  - drug repurposing
+  - genome-scale metabolic model
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+date-released: "2026-12-30"

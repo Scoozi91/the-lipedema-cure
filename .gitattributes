@@ -1,6 +1,7 @@
-# Keep data files byte-exact on every platform
+# Keep third-party files byte-exact on every platform. Some are under licences
+# (notably CC BY-NC-ND) that forbid modification, so they must not be rewritten.
 *.pdf binary
 *.docx binary
 *.xlsx binary
 *.gz binary
-data/supplementary/**/*.csv -text
+literature/supplementary/**/*.csv -text

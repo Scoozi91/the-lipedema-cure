@@ -1,0 +1,141 @@
+# Findings and conclusions
+
+What we concluded, what we retracted, and what is still open. Every claim links to
+the analysis that produced it and the code that can reproduce it.
+
+**Read the retractions first.** They are the most transferable thing here.
+
+---
+
+## The analyses
+
+| Analysis | Verdict | Code | Tables |
+|---|---|---|---|
+| [Stage-stratified LIPLEG](lipleg-by-stage.md) | **Stands.** The only test of whether operating earlier is better | [`methods/lipleg-stage`](../methods/lipleg-stage/) | — |
+| [Control tests and retractions](control-tests-and-retractions.md) | **Three negative results, two of them against our own earlier claims** | [`methods/depot-paired`](../methods/depot-paired/), [`methods/composition-test`](../methods/composition-test/), [`methods/morgan-cross`](../methods/morgan-cross/) | [`depot-paired`](../data-processed/depot-paired/), [`composition-test`](../data-processed/composition-test/), [`morgan-cross`](../data-processed/morgan-cross/) |
+| [Depot-paired expression](depot-paired-expression.md) | **Largely refuted by the above.** Kept for the failure mode it documents | [`methods/depot-paired`](../methods/depot-paired/) | [`depot-paired`](../data-processed/depot-paired/) |
+| [Metabolic model, no floor](metabolic-model.md) | **Zero of eight predictions survive** | [`methods/metabolic-model`](../methods/metabolic-model/) | [`metabolic-model`](../data-processed/metabolic-model/) |
+| [Metabolic model, original E-Flux](metabolic-model-superseded-eflux.md) | **Superseded.** Kept so the parameter problem is documented | same | same |
+| [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
+
+---
+
+## 1. What is established
+
+### Operating earlier does not make surgery work better — but it leaves patients better off
+
+LIPLEG stratified randomisation by lipoedema stage and was powered within each of
+stages I, II and III, which makes it the only dataset that can speak to the timing
+question. Two findings that are routinely conflated:
+
+- **The treatment effect does not vary by stage.** Odds ratios 20.0 / 37.2 / 25.5;
+  Woolf homogeneity test **p = 0.770**; response rates 68 / 73 / 65%, χ² p = 0.484.
+  The pain *reduction* is a near-constant **−3.7 points at every stage**.
+- **Where patients end up does vary.** Residual pain **1.8/10 in stage I versus
+  3.1/10 in stage III**, because stage I starts at 5.5 and stage III at 6.8.
+  Stage III needed all four liposuctions far more often — **OR 4.4 (2.1–9.4),
+  Fisher p = 6.6×10⁻⁵** — with **+4.8 L** more cumulative aspirate over a course
+  three weeks longer.
+
+**This is an arithmetic case for early surgery, not a biological one**, and it is
+not evidence of disease modification: LIPLEG randomised treatment *within* stage,
+not timing. Only **NCT05284266** can test that.
+→ [lipleg-by-stage.md](lipleg-by-stage.md)
+
+### A failure mode that much of the field shares
+
+Comparing affected to spared adipose *within* lipedema patients, without running
+the same comparison in women who do not have lipedema, largely measures **normal
+gluteofemoral fat biology**. We established this by doing it wrong ourselves and
+then testing it.
+→ [control-tests-and-retractions.md](control-tests-and-retractions.md)
+
+### The public molecular footprint of lipedema is nearly exhausted
+
+Two GEO series (GSE274137, n=34; GSE138579, n=12), one PRIDE proteomics deposit,
+and 36 SRA runs. That is the whole public molecular record of a disease affecting
+an estimated 10% of women. **That scarcity is itself a finding.**
+
+---
+
+## 2. What we refuted, including our own work
+
+### Our depot expression signature — retracted
+
+Our original headline was aromatase (CYP19A1) up 2.2×, GREB1 up and ESR1 down in
+the affected depot, read as local estrogen excess.
+
+**It did not survive controls.** Against ten women without lipedema
+(GSE143448, isolated adipocytes), the control depot contrast correlates with the
+lipedema one at **r = 0.915** with **90% directional agreement** (95.5% once a
+flagged weak sample pair is dropped). Aromatase is significantly raised in
+gluteofemoral fat **in controls too** (+0.68, p = 0.004), and **GREB1 — the
+estrogen-response readout — has a *larger* gradient in controls (+1.24) than in
+lipedema (+0.78)**. AKR1C1 and AKR1C2 match controls to two decimal places.
+
+**Aromatase is higher in gluteofemoral fat in everyone.** The intracrine-estrogen
+hypothesis is unchanged in standing — still plausible, still untested — but it has
+to be tested on **tissue steroid concentrations against matched controls**.
+
+### Our residual candidate gene list — retired as an artefact
+
+After the retraction a short list survived (PRG4, HS3ST2, COL5A1, ANGPTL8).
+**30 of 40 candidates correlate at |r| > 0.5 with a non-adipocyte cell-composition
+shift**; 19 of 40 with myeloid content alone. PRG4 is r = +0.84 with myeloid
+markers. The list measures what cells are in the sample, not what the disease does.
+
+### The Morgan 469-gene family list — no enrichment
+
+291 of 469 genes were measurable. 14 (4.8%) were depot-differential against a
+background of 3.3% — **Fisher OR 1.49, p = 0.181**. High-impact variants only:
+3 of 44, OR 2.14, p = 0.178. Ten of the 14 show the same effect in controls.
+
+### All eight predictions of our own metabolic model
+
+The first model needed a hand-tuned floor to stay solvable, and that floor sat
+directly on the disputed OXPHOS pathway. Rebuilt by extraction instead of
+bound-scaling, with no floor: the two depots' networks are **96% identical**
+(Jaccard 0.96), biomass flux matches to **thirteen decimal places**, and **not one
+of the eight predictions survives** — including the three that survived the floor
+sweep. → [metabolic-model.md](metabolic-model.md)
+
+### The Src-inhibitor hypothesis in the drug screen
+
+Src phosphorylates VE-cadherin, so Src inhibitors should protect the endothelial
+barrier. Saracatinib is strongly anti-fibrotic in adipose stem cells
+(selectivity +4.71) but scores **−0.20 in endothelium**; bosutinib and ponatinib
+are also negative. **There is no convergence.** Recorded because it was the most
+attractive story available and the data does not support it.
+
+---
+
+## 3. What is open, and what would settle it
+
+| Question | What would settle it | Status |
+|---|---|---|
+| **Is early intervention disease-modifying?** | A trial that randomises **timing** and follows for years | **NCT05284266** is the only one positioned to. On this analysis it is the most important lipedema trial running |
+| **Does affected fat make its own estrogen?** | **Tissue steroid concentrations** vs matched controls — mass spectrometry, not expression | Untested. Our expression attempt failed and is retracted above |
+| **Is OXPHOS up or down?** | **Respirometry** (Seahorse or Oroboros) on paired depot biopsies | **Not resolvable from expression data.** Two re-analyses now say so |
+| **Does anything reduce adipose fibrosis?** | A 3D spheroid assay with hydroxyproline and a viability co-readout | Specified and costed: ~$8,300 consumables, $30k–75k to have run. [17](../knowledge-base/17-what-the-experiment-costs.md) |
+| **Is the macrophage phenotype M1 or M2?** | One stage × depot immunophenotyping study | Contradiction 1 in [11](../knowledge-base/11-open-questions-and-gaps.md); probably dissolves once stage is specified |
+| **Do ASCs have raised or reduced adipogenic capacity?** | A multi-site protocol standardisation exercise | Three papers, three answers. Protocol heterogeneity, not biology |
+
+---
+
+## 4. Methodological conclusions worth carrying elsewhere
+
+1. **Always run the control depot comparison.** Public paired-depot data from women
+   without lipedema already exists free in GEO (GSE143448, GSE193812 and five
+   others). `methods/depot-paired/control_comparison_v2.py` is the gate, and it
+   should be run before anyone believes a depot signature — including ours.
+2. **Check cell-composition confounding before interpreting bulk tissue.** A gene
+   that tracks myeloid content is telling you about sample composition.
+3. **Future trials should use residual pain, not pain reduction.** Reduction is a
+   near-constant 3.7 points regardless of stage, so it is blind to exactly the
+   effect that matters.
+4. **A contextualised metabolic model that needs a hand-tuned parameter to stay
+   solvable is telling you something.** Ours was propping up the one pathway in
+   dispute. Removing it removed the result.
+5. **Control for cytotoxicity before ranking compounds by a transcriptional panel.**
+   Protein-synthesis inhibitors push everything down, so any "reduce collagen"
+   screen ranks poisons first. Ours did, until it was fixed.

@@ -1,0 +1,26 @@
+# Processed data
+
+Every derived table produced by [`methods/`](../methods/). Regenerate any of it by
+running the corresponding script; nothing here is hand-edited.
+
+| Directory | Contents | Produced by |
+|---|---|---|
+| [`depot-paired/`](depot-paired/) | Femoral-vs-abdominal differential expression (pre and post weight loss), the two control comparisons, and the candidate list that was later retired | [`methods/depot-paired`](../methods/depot-paired/) |
+| [`composition-test/`](composition-test/) | Correlations between each candidate gene and cell-composition markers — the table that retired the candidate list | [`methods/composition-test`](../methods/composition-test/) |
+| [`morgan-cross/`](morgan-cross/) | The Morgan 469 family genes with their depot-differential statistics | [`methods/morgan-cross`](../methods/morgan-cross/) |
+| [`metabolic-model/`](metabolic-model/) | Reaction content, fluxes, subsystem summaries and the prediction audit, for both the superseded E-Flux model and the no-floor reconstruction | [`methods/metabolic-model`](../methods/metabolic-model/) |
+| [`repurposing/`](repurposing/) | Every compound × phenotype score, per-signature detail, and the shortlist annotated with trial counts | [`methods/repurposing`](../methods/repurposing/) |
+
+## Reading these honestly
+
+**Most of what is in here supports a negative result.** `candidate_lipedema_specific.csv`
+is a list we retired; `flux_comparison.csv` holds predictions that did not survive
+a better method; `lincs_ranked.csv` contains thousands of compounds of which a few
+dozen pass the reproducibility filter and most of those are tool compounds. The
+[findings](../findings/) pages say which numbers to trust and which not to. Please
+read them before quoting a row.
+
+Licensing: these are our own computed statistics, released under
+[CC BY 4.0](../LICENSE). They are derived from GEO expression data, LINCS L1000,
+Human-GEM (CC BY 4.0) and published trial tables, all attributed in the scripts
+that produced them.

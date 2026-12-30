@@ -1,85 +1,189 @@
-# The Lipedema Cure — Research Knowledge Base
+# The Lipedema Research Commons
 
-A structured, citation-dense synthesis of the scientific literature on lipedema, built as the
-evidence foundation for a cure-directed research effort.
+**An open, fully-cited synthesis of everything published on lipedema, plus original
+re-analyses of the public data — including the ones that failed.**
 
-**Built:** 2026-12-30
-**Corpus:** 810 PubMed records (every indexed paper with "lipedema" or "lipoedema" in title/abstract,
-all years) + 93 registered studies from ClinicalTrials.gov.
-**Raw data:** [`data/pubmed_lipedema_corpus.json`](data/pubmed_lipedema_corpus.json),
-[`data/clinicaltrials_lipedema.csv`](data/clinicaltrials_lipedema.csv)
+Lipedema affects an estimated 10% of women. It has no diagnostic test, no animal
+model, no validated biomarker, and one treatment with Level 1 evidence that
+removes tissue rather than treating disease. The literature is small, recent and
+contradictory: **more than half of everything ever published on it appeared in the
+last three years.**
+
+This repository is an attempt to put all of it in one place, state plainly what is
+known, and test what can be tested with public data. It is not produced by a lab,
+a university or a company. It was assembled by **Claude (Anthropic) working with
+Mike Mollet**, who has no institutional affiliation. Read it as a well-sourced
+starting point and a set of reproducible analyses — not as peer-reviewed work.
+
+> **Everything here is referenced and reproducible, and every analysis that failed
+> is kept in full.** Two of this repository's own findings were retracted by its own
+> follow-up tests, and a third was reduced to nothing by a better method. Those
+> pages are not hidden; they are the most useful thing here.
+
+**This is not medical advice.** Nothing in this repository should be used to make
+decisions about anyone's treatment.
+
+---
+
+## Start here
+
+| If you want… | Go to |
+|---|---|
+| **What is established, refuted and open** | **[findings/](findings/)** |
+| The literature, chapter by chapter | [knowledge-base/](knowledge-base/) |
+| Every paper and trial we could find | [literature/](literature/) |
+| How to get the raw data | [data-raw/](data-raw/) |
+| Our derived tables | [data-processed/](data-processed/) |
+| The code that produced all of it | [methods/](methods/) |
+
+### The six sections
+
+```
+findings/         What we concluded, what we retracted, and what is still open
+knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,
+                  genetics, hormones, treatment, trials, gaps, strategy, costs
+literature/       810 PubMed records, 93 registered trials, and the papers and
+                  supplements whose licences permit redistribution
+data-raw/         Accession numbers and fetch scripts. No bulk data is rehosted
+data-processed/   Every derived table our analyses produced
+methods/          Every script, runnable, with its assumptions documented
+```
 
 ---
 
 ## The one-paragraph state of the field
 
-Lipedema is a chronic, female-predominant disorder of subcutaneous adipose tissue (SAT), defined
-**entirely by clinical opinion**: as of the 2026 international Delphi consensus there is still
-**no approved imaging, serological or genetic test** that can confirm or refute the diagnosis
-([Kruppa 2026](docs/01-definition-diagnosis-staging.md)). Prevalence estimates span two orders of
-magnitude (<1% to 12%) because no study has ever applied validated criteria to a random population
-sample. Mechanistically the field has converged on a consistent *descriptive* phenotype — adipocyte
-hypertrophy + hyperplasia, CD163⁺ macrophage enrichment, interstitial fibrosis, capillary fragility
-and endothelial barrier failure, elevated tissue sodium, preserved-to-enhanced insulin sensitivity,
-mitochondrial/metabolic inflexibility — but has **not established a single causal step**, has **no
-animal model**, and has **no validated biomarker**. One disease-modifying therapy now has Level 1
-evidence (liposuction, LIPLEG trial, *Lancet* 2026: 68% vs 8% achieving ≥2-point pain reduction),
-but it is tissue removal, not disease modification; **zero pharmacological agents have been shown
-effective**, and in 86 years only three drug trials have ever been registered for lipedema or its
-close relative Dercum's disease. A cure effort therefore starts from an unusual position: a large,
-well-characterised patient population, a rich descriptive phenotype, and essentially no
-mechanistic or translational infrastructure.
+Lipedema is a chronic, female-predominant disorder of subcutaneous adipose tissue,
+defined **entirely by clinical opinion**: as of the 2026 international Delphi
+consensus there is still **no approved imaging, serological or genetic test** that
+can confirm or refute the diagnosis
+([01](knowledge-base/01-definition-diagnosis-staging.md)). Prevalence estimates span
+two orders of magnitude (<1% to 12%) because no study has ever applied validated
+criteria to a random population sample. Mechanistically the field has converged on
+a consistent *descriptive* phenotype — adipocyte hypertrophy and hyperplasia,
+CD163⁺ macrophage enrichment, interstitial fibrosis, capillary fragility and
+endothelial barrier failure, raised tissue sodium, preserved-to-enhanced insulin
+sensitivity, metabolic inflexibility — but has **not established a single causal
+step**, has **no animal model**, and has **no validated biomarker**. One
+disease-modifying therapy now has Level 1 evidence (liposuction, LIPLEG,
+*Lancet* 2026: 68% vs 8% achieving a ≥2-point pain reduction), but it is tissue
+removal, not disease modification; **no pharmacological agent has been shown
+effective**, and in 86 years only three drug trials have ever been registered for
+lipedema or its close relative Dercum's disease. A cure effort therefore starts
+from an unusual position: a large, well-characterised patient population, a rich
+descriptive phenotype, and essentially no mechanistic or translational
+infrastructure.
 
 ---
 
-## Contents
+## What this repository found
 
-| Document | Covers |
-|---|---|
-| [00 — Method & corpus](docs/00-method-and-corpus.md) | How this KB was built, search strategy, evidence grading convention |
-| [01 — Definition, diagnosis, staging](docs/01-definition-diagnosis-staging.md) | Delphi consensus, national guidelines, criteria disputes, imaging, questionnaires |
-| [02 — Epidemiology](docs/02-epidemiology.md) | Prevalence, onset, diagnostic delay, sex distribution, male cases |
-| [03 — Pathophysiology](docs/03-pathophysiology.md) | Adipose biology, immune, vascular/lymphatic, ECM/sodium, metabolism, pain |
-| [04 — Genetics](docs/04-genetics.md) | AKR1C1/AKR1C2, gene panels, GWAS loci, family studies, somatic/epigenetic |
-| [05 — Hormones](docs/05-hormones.md) | Estrogen receptor imbalance, intracrine steroidogenesis, puberty/pregnancy/menopause, contraceptives |
-| [06 — Comorbidities & metabolic phenotype](docs/06-comorbidities-and-metabolic-phenotype.md) | The "metabolically favourable obesity" paradox, hypermobility, VTE, thyroid, psychiatric |
-| [07 — Models](docs/07-models-and-experimental-systems.md) | What exists (ASC culture, scRNA-seq, human biopsies) and the absent animal model |
-| [08 — Biomarkers](docs/08-biomarkers.md) | Every candidate biomarker tested, with direction and reproducibility |
-| [09 — Treatments](docs/09-treatments.md) | Conservative, compression, diet, devices, surgery, drugs — with effect sizes |
-| [10 — Clinical trials landscape](docs/10-clinical-trials.md) | All 93 registered studies, analysed |
-| [11 — Open questions & gaps](docs/11-open-questions-and-gaps.md) | **What a cure effort must close** |
-| [12 — Cure strategy](docs/12-cure-strategy.md) | A concrete, staged research programme derived from the gaps |
-| **[13 — Three routes to a cure](docs/13-three-routes-to-a-cure.md)** | **Three distinct bets, with each one's falsifying experiment, cost and timeline** |
-| [14 — Modelling & testing stack](docs/14-modelling-and-testing-stack.md) | What can be tested in silico now, what needs tissue, and how to validate without an animal model |
-| [15 — What I need from you](docs/15-what-i-need-from-you.md) | The specific files, datasets and introductions that unblock the work |
-| [16 — Models: build or adopt](docs/16-models-to-build-or-adopt.md) | What we built, what's adoptable off the shelf, and what still needs a lab |
-| **[17 — What the experiment costs](docs/17-what-the-experiment-costs.md)** | **The spheroid protocol, itemised at real catalogue prices, and what the three routes cost one person with no lab** |
-| **[DOWNLOADS.md](DOWNLOADS.md)** | **The plain numbered download list — start here if you're fetching files** |
-| [Bibliography](docs/bibliography.md) | Full citations (authors, title, journal, year, DOI, PMID) |
+Full detail, with every caveat, in **[findings/](findings/)**.
 
-## Original analysis in this repo
+### Established, and we think it matters
 
-| Analysis | Finding |
-|---|---|
-| **[Depot-paired differential expression](analysis/depot-paired/README.md)** | Re-analysis of GSE274137 (affected vs spared adipose in the same lipedema patients), then **tested against public control data (GSE193812) and largely refuted**: the depot effect in women without lipedema correlates with the lipedema depot effect at **r = 0.929**, 89% same direction. The analysis was measuring normal leg-fat biology. **Documents a quantified failure mode that published lipedema studies share**, and leaves a short residual candidate list (PRG4, HS3ST2, COL5A1, ANGPTL8) |
-| **[Control test and Morgan gene cross-check](analysis/CONTROL-TEST-RESULTS.md)** | The retraction confirmed against **10 control women** (r = 0.915, 90% directional agreement), the residual candidate list retired as a **cell-composition artefact** (30/40 genes track myeloid or proliferation content), and the **Morgan 469-gene list showing no enrichment** (OR 1.49, p = 0.18). Plus: the LIPLEG appendix never mentions fibromyalgia, but **was powered within disease stage** |
-| **[Stage-stratified LIPLEG re-analysis](analysis/lipleg-stage/README.md)** | The only dataset that can address whether operating earlier is better. **The treatment effect does not differ by stage** (Woolf homogeneity p = 0.770; pain reduction a constant −3.7 points in all three stages). **But patients treated early end up better off and cost far less to treat**: residual pain 1.8 vs 3.1 out of 10, and stage III needed all four liposuctions at **OR 4.4 (2.1–9.4), p = 6.6×10⁻⁵**, with +4.8 L more aspirate. An arithmetic case for early surgery, **not** evidence of disease modification — only NCT05284266 can test that |
-| **[Metabolic model rebuilt without the hand-tuned floor](models/depot-gem/NO-FLOOR-RESULTS.md)** | The E-Flux model needed a floor on its scale factor to stay solvable, sitting directly on top of the disputed OXPHOS pathway. Rebuilt by **model extraction (FASTCORE on HiGHS)**, where nothing is hard-blocked and no floor is needed. **Zero of the eight E-Flux predictions survive** — including all three that survived the floor sweep. The two depots' networks are **96% identical** (Jaccard 0.96) and biomass flux matches to 13 decimal places. The OXPHOS contradiction is **not resolvable from expression data**; it needs respirometry |
-| **[Drug repurposing against the defensible phenotypes](analysis/repurposing/README.md)** | The whole LINCS L1000 corpus (591,697 signatures) scored against fibrosis, endothelial barrier failure and macrophage activation in the right cell types — including **adipose-derived stem cells**, which LINCS happens to contain. Controlled for the cytotoxicity artefact that tops the raw rankings. Best candidate **pravastatin** (reproducible, selective, non-cytotoxic, phase 4, 181 trials). **PI3K appears independently of Route A's reasoning.** The barrier screen **failed** — CDH5 is an inferred gene and only 5 of 168 compounds were reproducible. The Src convergence hypothesis was **refuted** |
-| **[Depot-contextualised metabolic model](models/depot-gem/README.md)** | A working genome-scale metabolic model (Human-GEM + E-Flux, 12,677 reactions) built from the affected and spared depots. Robustness-tested across six parameterisations: **3 of 8 predictions survived** — lipogenesis up, glycolysis up, ROS detoxification up. OXPHOS and TCA were **not** robust, which argues the Straub/Santella contradiction is not resolvable from expression alone |
+- **Operating earlier does not make liposuction work better — but patients
+  operated earlier end up better off, and cost far less to treat.** The LIPLEG
+  treatment effect is statistically identical across stages I–III (Woolf
+  homogeneity **p = 0.770**), and the pain reduction is a near-constant −3.7
+  points at every stage. But residual pain lands at **1.8/10 in stage I and
+  3.1/10 in stage III**, and stage III patients needed all four liposuctions far
+  more often (**OR 4.4, 95% CI 2.1–9.4, p = 6.6×10⁻⁵**) with **+4.8 L** more
+  aspirate. That is an arithmetic case for early surgery, **not** evidence of
+  disease modification. → [findings/lipleg-by-stage.md](findings/lipleg-by-stage.md)
+- **A quantified failure mode that much of the published literature shares.**
+  Comparing affected to spared fat *within* lipedema patients, without comparing
+  the same contrast in women who do not have lipedema, mostly measures normal
+  leg-fat biology. We demonstrated this on ourselves, twice.
+  → [findings/control-tests-and-retractions.md](findings/control-tests-and-retractions.md)
+
+### Refuted — including by us, against ourselves
+
+- **Our own depot expression signature.** Our headline finding (aromatase up,
+  GREB1 up, ESR1 down in affected fat) **did not survive controls**. In women
+  without lipedema the same depot contrast correlates with ours at **r = 0.915**,
+  with 90% directional agreement, and GREB1's gradient is *larger* in controls.
+  Aromatase is higher in gluteofemoral fat in everyone.
+- **Our residual candidate gene list**, retired as a **cell-composition artefact**:
+  30 of 40 candidates track myeloid or proliferation content.
+- **The Morgan 469-gene family list** shows no enrichment in depot-differential
+  expression (OR 1.49, p = 0.18).
+- **All eight predictions of our own metabolic model.** Rebuilt without the
+  hand-tuned parameter the first version needed, the two depots' networks are
+  **96% identical** and not one prediction survives.
+  → [findings/metabolic-model.md](findings/metabolic-model.md)
+- **The Src-inhibitor hypothesis** in our drug screen: strongly anti-fibrotic in
+  adipose stem cells, but *negative* in endothelium.
+
+### Open, and tractable
+
+- **Is early intervention disease-modifying?** Only **NCT05284266** randomises
+  timing. On our analysis it is the single most important lipedema trial running.
+- **Does the affected depot make its own estrogen?** Still plausible, still
+  untested. It must be tested on **tissue steroid concentrations against matched
+  controls**, not on depot expression — which is what we got wrong.
+- **Is OXPHOS up or down?** Straub says up, Santella says down. **Expression data
+  cannot settle this**; it needs respirometry on paired biopsies.
+- **Does anything reduce fibrosis in a 3D adipose model?** Our screen puts
+  **pravastatin** forward, and PI3K appears independently of the mechanistic
+  argument for it. The experiment is specified and costed at ~$8,300 in
+  consumables.
+  → [knowledge-base/17-what-the-experiment-costs.md](knowledge-base/17-what-the-experiment-costs.md)
 
 ---
 
 ## How to read the evidence markers
 
-Throughout, claims carry an explicit strength tag:
+Claims in the knowledge base carry an explicit strength tag:
 
-- **[L1]** — randomised controlled trial, or systematic review of RCTs
-- **[L2]** — prospective controlled / cohort study with matched comparators
-- **[L3]** — cross-sectional or retrospective comparative study
-- **[L4]** — case series, single-arm study, uncontrolled before-after
-- **[L5]** — case report, expert opinion, narrative review, mechanistic hypothesis
-- **[ANEC]** — anecdotal, patient-reported survey, or unpublished claim
-- **[CONTESTED]** — two or more studies report opposing directions
+| Tag | Meaning |
+|---|---|
+| **[L1]** | Randomised controlled trial, or systematic review of RCTs |
+| **[L2]** | Prospective controlled or cohort study with matched comparators |
+| **[L3]** | Cross-sectional or retrospective comparative study |
+| **[L4]** | Case series, single-arm study, uncontrolled before-after |
+| **[L5]** | Case report, expert opinion, narrative review, mechanistic hypothesis |
+| **[ANEC]** | Anecdotal, patient-reported survey, or unpublished claim |
+| **[CONTESTED]** | Two or more studies report opposing directions |
 
 A claim with no tag is a definitional or bookkeeping statement.
+
+---
+
+## Reproducing the analyses
+
+```bash
+git clone https://github.com/Scoozi91/the-lipedema-cure
+cd the-lipedema-cure
+pip install numpy scipy pandas cobra h5py requests pypdf
+
+bash data-raw/fetch_geo.sh raw          # ~25 MB, the expression data
+bash data-raw/fetch_lincs.sh lincs      # ~25 GB, only for the drug screen
+
+python3 -I methods/depot-paired/depot_paired.py
+python3 -I methods/depot-paired/control_comparison_v2.py   # the test that refuted it
+python3 -I methods/lipleg-stage/stage_heterogeneity.py
+python3 -I methods/metabolic-model/rebuild_no_floor.py
+python3 -I methods/repurposing/lincs_query.py
+```
+
+Scripts read raw inputs from `$RAW_DIR` (default `./raw`) and write to
+`data-processed/<analysis>/`. See [methods/README.md](methods/README.md).
+
+---
+
+## Licence, citation and corrections
+
+- **Prose, tables and derived data:** [CC BY 4.0](LICENSE)
+- **Code:** [MIT](LICENSE-CODE)
+- **Third-party papers and supplements** in `literature/` keep their own licences,
+  which are recorded per file. See
+  [PUBLICATION-AUDIT.md](PUBLICATION-AUDIT.md) for what was checked, what was
+  deliberately left out, and what remains uncertain.
+
+Cite via [CITATION.cff](CITATION.cff).
+
+**If something here is wrong, please say so** — see
+[CONTRIBUTING.md](CONTRIBUTING.md). Corrections to this repository's own claims
+are the most valuable contribution it can receive, and the record of them stays
+public.

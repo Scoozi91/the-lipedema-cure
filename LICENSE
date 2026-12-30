@@ -1,0 +1,32 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Mike Mollet and contributors
+
+This licence applies to the ORIGINAL prose, tables and derived data in this
+repository: README.md, PUBLICATION-AUDIT.md, CONTRIBUTING.md, and everything
+under findings/, knowledge-base/, data-processed/, and the README files of
+data-raw/ and literature/.
+
+It does NOT apply to:
+  - Source code, which is licensed under MIT; see LICENSE-CODE.
+  - Third-party papers and supplementary files under literature/papers/ and
+    literature/supplementary/, which keep the licences their publishers applied.
+    Those are recorded per file in each directory's README and audited in
+    PUBLICATION-AUDIT.md. One of them (Santella 2026) is CC BY-NC-ND 4.0 and may
+    not be modified or used commercially.
+  - Bibliographic metadata in literature/pubmed-corpus.json, which is factual
+    information about publications sourced from PubMed.
+
+You are free to share and adapt the licensed material for any purpose, including
+commercially, provided you give appropriate credit, link to this licence, and
+indicate if changes were made.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+SUGGESTED ATTRIBUTION
+  "The Lipedema Research Commons" (https://github.com/Scoozi91/the-lipedema-cure),
+  CC BY 4.0.
+
+NO WARRANTY. This material is provided for research purposes only and is not
+medical advice. It has not been peer reviewed. Several of its own findings have
+been retracted by its own follow-up analyses; see findings/.

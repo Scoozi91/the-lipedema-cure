@@ -8,6 +8,18 @@ don't rename them.
 
 ---
 
+## Status, checked 2026-12-30
+
+| Item | Status |
+|---|---|
+| 1, 2 | **Done.** In [data/supplementary](data/supplementary/README.md) |
+| 3, 4, 5 | **Supplementary files still needed.** Only the article PDFs arrived ([data/papers](data/papers/README.md)) |
+| 6 | **Done.** In [data/geo/GSE143448](data/geo/GSE143448/README.md) |
+| 7 | **Done.** Main text and the full appendix, including the statistical analysis plan |
+| 8-13 | Not received |
+
+---
+
 ## Free — PubMed Central supplementary files (one click each)
 
 PMC serves me the article text but blocks automated download of supplementary files. These need a

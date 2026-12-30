@@ -124,8 +124,11 @@ remove the driver.
 
 > ⚠️ **An earlier version of this chapter claimed transcriptional support from my depot-paired
 > re-analysis — aromatase 2.2× up, GREB1 up, ESR1 down in the affected depot. That claim is
-> withdrawn.** Control women show the same gradient to within 0.03 log2 units
-> ([retraction](../analysis/depot-paired/README.md#-result-retracted--the-control-comparison-refutes-the-headline-finding)).
+> withdrawn**, and the withdrawal has since been **confirmed against 10 control women**: aromatase
+> is significantly raised in gluteofemoral fat in controls too (+0.68, p=0.004), and **GREB1, the
+> estrogen-response readout, has a *larger* gradient in controls (+1.24) than in lipedema (+0.78)**
+> ([results](../analysis/CONTROL-TEST-RESULTS.md)). AKR1C1 and AKR1C2 match controls to two decimal
+> places.
 > Aromatase is higher in gluteofemoral fat in everyone. The hypothesis is **unchanged in standing:
 > still plausible, still untested** — and it must be tested on *tissue steroid concentrations
 > against matched controls*, not on depot expression. The falsifying experiment below is unaffected,

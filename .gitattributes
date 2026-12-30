@@ -1,0 +1,6 @@
+# Keep data files byte-exact on every platform
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.gz binary
+data/supplementary/**/*.csv -text

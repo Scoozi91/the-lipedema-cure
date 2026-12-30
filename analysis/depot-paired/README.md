@@ -24,7 +24,16 @@ loss. This is the transcriptomic arm of Cifarelli V, Smith GI, Gonzalez-Nieves S
 
 ---
 
-## 🛑 RESULT RETRACTED — the control comparison refutes the headline finding
+## 🛑 RESULT RETRACTED — confirmed against a proper control cohort
+
+> **Update, same day:** this retraction was first made using GSE193812 (4 women, cultured stem
+> cells). It has since been **replicated against GSE143448 — 10 women without lipedema, isolated
+> adipocytes, paired depots** — giving **r = 0.915** on lipedema-significant genes and **90.2% (95.5%
+> after dropping the one flagged weak sample)** directional agreement. The residual candidate list
+> named below has also been retired: 30 of its top 40 genes track a non-adipocyte cell-composition
+> shift. **Full results: [analysis/CONTROL-TEST-RESULTS.md](../CONTROL-TEST-RESULTS.md).**
+
+## 🛑 The original retraction (GSE193812, n=4)
 
 **Added the same day, after testing it.** The caveat below warned that this analysis had no control
 women and therefore could not distinguish "true of the diseased depot" from "specific to lipedema."
@@ -85,6 +94,10 @@ would settle it definitively and is listed in
 After subtracting the control depot effect, a short candidate list remains — genes significant in
 lipedema whose depot effect is absent or opposite in controls. Full table in
 `lipedema_vs_control_depot_effect.csv`. The largest residuals:
+
+> ⚠️ **This residual list is retired.** See [the composition test](../CONTROL-TEST-RESULTS.md#2-does-anything-survive-as-lipedema-specific--almost-certainly-not--and-i-can-show-why):
+> PRG4 correlates at r = +0.84 with the myeloid composition shift and HS3ST2 at +0.58. Both are
+> artefacts of comparing whole tissue against isolated adipocytes.
 
 | Gene | Lipedema log2FC | Control log2FC | Interaction | What it is |
 |---|---|---|---|---|

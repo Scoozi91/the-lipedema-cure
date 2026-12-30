@@ -95,12 +95,31 @@ All four items below have been settled.
    recorded in section 2, which is stated as an inference.
 2. ✅ **Santella 2026** — **removed and linked instead**, so that everything in
    `literature/papers/` is CC BY and reusable on one set of terms.
-3. ✅ **Git history rewritten.** The removed files were not merely deleted from the
-   working tree — the commits themselves were rewritten with `git filter-repo`, so
-   the PubMed abstracts, the GEO bulk data and the BY-NC-ND PDF are **not
-   recoverable from a clone**. Verified by searching every blob in the rewritten
-   history. This was done before the repository was made public, because it cannot
-   be done afterwards.
+3. ⚠️ **Git history rewritten — but see the caveat.** The removed files were not
+   merely deleted from the working tree; the commits themselves were rewritten
+   with `git filter-repo`, verified by searching every blob in the rewritten
+   history. **A clone of this repository does not contain them.**
+
+   **However, a force-push does not delete the old objects from GitHub.** GitHub's
+   own documentation is explicit: after rewriting history, the old commits remain
+   "reachable to users who know the commit SHA", in cached views, in forks, and
+   through any pull request that references them
+   ([GitHub Docs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)).
+   This was confirmed empirically here: after the rewrite and force-push, the
+   pre-rewrite commit and the 1.38 MB abstract-bearing corpus blob were both still
+   retrievable from the GitHub API by their SHAs.
+
+   **Therefore the history rewrite alone is not sufficient** if the objective is
+   that the removed material be genuinely unobtainable from a public repository.
+   The reliable remedy is to push this rewritten history to a **new, empty
+   repository** that has never contained the removed objects, and publish that
+   one. GitHub Support can also be asked to remove cached views, but a fresh
+   repository is the option that does not depend on anyone else acting.
+
+   Note that the material in question is journal abstracts and public GEO data,
+   not credentials or personal data — the consequence of a stale object surviving
+   is a redistribution-licence question, not a security incident. Recorded here so
+   the decision is made with the facts rather than on an assumption.
 4. ✅ **Attribution** — every redistributed work is attributed with its full
    citation and licence in [`literature/papers/README.md`](literature/papers/README.md)
    and [`literature/supplementary/README.md`](literature/supplementary/README.md),

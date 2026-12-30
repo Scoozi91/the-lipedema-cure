@@ -52,13 +52,16 @@ mechanistic or translational infrastructure.
 | **[13 — Three routes to a cure](docs/13-three-routes-to-a-cure.md)** | **Three distinct bets, with each one's falsifying experiment, cost and timeline** |
 | [14 — Modelling & testing stack](docs/14-modelling-and-testing-stack.md) | What can be tested in silico now, what needs tissue, and how to validate without an animal model |
 | [15 — What I need from you](docs/15-what-i-need-from-you.md) | The specific files, datasets and introductions that unblock the work |
+| [16 — Models: build or adopt](docs/16-models-to-build-or-adopt.md) | What we built, what's adoptable off the shelf, and what still needs a lab |
+| **[DOWNLOADS.md](DOWNLOADS.md)** | **The plain numbered download list — start here if you're fetching files** |
 | [Bibliography](docs/bibliography.md) | Full citations (authors, title, journal, year, DOI, PMID) |
 
 ## Original analysis in this repo
 
 | Analysis | Finding |
 |---|---|
-| **[Depot-paired differential expression](analysis/depot-paired/README.md)** | Re-analysis of GSE274137 — affected (femoral) vs spared (abdominal) adipose in the same lipedema patients. **Aromatase (CYP19A1) is ~2.2-fold higher in the affected depot with estrogen signalling output (GREB1) raised in step; PI3Kγ is elevated; "M1" and "M2" macrophage markers rise together; a glycosaminoglycan-remodelling program sits where the tissue sodium accumulates.** Reproducible from public data with the scripts provided |
+| **[Depot-paired differential expression](analysis/depot-paired/README.md)** | Re-analysis of GSE274137 (affected vs spared adipose in the same lipedema patients), then **tested against public control data (GSE193812) and largely refuted**: the depot effect in women without lipedema correlates with the lipedema depot effect at **r = 0.929**, 89% same direction. The analysis was measuring normal leg-fat biology. **Documents a quantified failure mode that published lipedema studies share**, and leaves a short residual candidate list (PRG4, HS3ST2, COL5A1, ANGPTL8) |
+| **[Depot-contextualised metabolic model](models/depot-gem/README.md)** | A working genome-scale metabolic model (Human-GEM + E-Flux, 12,677 reactions) built from the affected and spared depots. Robustness-tested across six parameterisations: **3 of 8 predictions survived** — lipogenesis up, glycolysis up, ROS detoxification up. OXPHOS and TCA were **not** robust, which argues the Straub/Santella contradiction is not resolvable from expression alone |
 
 ---
 

@@ -24,6 +24,87 @@ loss. This is the transcriptomic arm of Cifarelli V, Smith GI, Gonzalez-Nieves S
 
 ---
 
+## 🛑 RESULT RETRACTED — the control comparison refutes the headline finding
+
+**Added the same day, after testing it.** The caveat below warned that this analysis had no control
+women and therefore could not distinguish "true of the diseased depot" from "specific to lipedema."
+I then found public control data and ran that test. **It failed.**
+
+Using **GSE193812** — paired abdominal and gluteofemoral adipose-derived stem cells from
+premenopausal women *without* lipedema (n=4 paired donors) — the depot effect in control women is
+almost identical to the depot effect I measured in lipedema:
+
+| Gene | Lipedema (femoral vs abdominal) | **Control women (gluteofemoral vs abdominal)** |
+|---|---|---|
+| **CYP19A1** (aromatase) | **+1.13** | **+1.13** |
+| **GREB1** (estrogen response) | **+0.78** | **+0.75** |
+| **ESR1** | **−0.43** | **−0.46** |
+| HOXA5 | −2.14 | −2.06 |
+| ADRB1 | −1.10 | −1.17 |
+| TREM2 | +0.78 | +0.97 |
+| CD163 | +0.41 | +0.28 |
+
+Genome-wide, across the 467 lipedema-significant genes measurable in both datasets:
+
+- **Correlation of the depot effect, lipedema vs controls: r = 0.929**
+- **89.3% of lipedema-significant genes move in the same direction in control women**
+
+**Conclusion: this analysis was almost entirely measuring normal gluteofemoral-versus-abdominal
+adipose biology, not lipedema.** The aromatase result, the estrogen-signalling result, and most of
+the macrophage and fibrosis signals below are **properties of the leg-fat depot in any woman.**
+
+### What this does and does not change
+
+- **Retracted:** the claim that this constitutes transcriptional support for the intracrine
+  local-hyperestrogenism model. It does not. Aromatase is higher in gluteofemoral fat in everyone.
+  The model in [05 §5.2](../../docs/05-hormones.md#52-the-intracrine--local-hyperestrogenism-model)
+  remains **untested**, and it must be tested on *tissue steroid concentrations against matched
+  controls*, not on depot expression.
+- **Weakened:** the PIK3CG result. Lipedema +0.40 (p=0.0007); controls +0.17 (p=0.59). The
+  difference is in the right direction but the control n is 4 and this cannot be called
+  disease-specific.
+- **Unaffected:** the methodological point that depot pairing is a powerful design. It is — but
+  **only with a control arm.** Used alone it recovers depot identity, which is exactly the trap this
+  document fell into.
+- **Reinforced:** the point in [11](../../docs/11-open-questions-and-gaps.md) that the missing
+  comparator is what breaks lipedema research. I reproduced that failure mode in one afternoon on
+  my own analysis.
+
+### One caveat on the refutation itself
+
+The control samples are **cultured adipose-derived stem cells**, while the lipedema samples are
+**whole adipose tissue** — different cell composition and different platform, so absolute magnitudes
+are not strictly comparable. This does not rescue the finding. If anything it strengthens the
+refutation: the depot signature reproduces even in cultured precursor cells, which is the signature
+of **intrinsic positional identity** rather than of a disease state. A whole-tissue control cohort
+would settle it definitively and is listed in
+[15 §1a](../../docs/15-what-i-need-from-you.md) as a priority.
+
+### The residual: genes where the depot effect does differ
+
+After subtracting the control depot effect, a short candidate list remains — genes significant in
+lipedema whose depot effect is absent or opposite in controls. Full table in
+`lipedema_vs_control_depot_effect.csv`. The largest residuals:
+
+| Gene | Lipedema log2FC | Control log2FC | Interaction | What it is |
+|---|---|---|---|---|
+| **PRG4** | +1.64 | +0.18 | **+1.46** | Proteoglycan 4 / lubricin — boundary lubricant, also anti-fibrotic |
+| **CA12** | +0.91 | −0.17 | +1.08 | Carbonic anhydrase 12 — pH/ion handling |
+| **ANGPTL8** | +1.65 | +0.62 | +1.03 | Lipoprotein lipase inhibitor; lipid partitioning |
+| **HS3ST2** | +1.09 | +0.22 | +0.86 | Heparan sulfate 3-O-sulfotransferase — **GAG/sodium handling** |
+| **SPON2** | +0.59 | −0.28 | +0.88 | Spondin-2, matrix and innate immunity |
+| **CRLF1** | +0.69 | +0.04 | +0.65 | Cytokine receptor-like factor 1 |
+| **COL5A1** | +0.28 | −0.34 | +0.62 | Collagen V — fibrillogenesis; **mutated in classical EDS** |
+| **CD180** | +0.81 | +0.08 | +0.73 | TLR-family innate immune receptor |
+
+**Treat this as a hypothesis list, not a result.** With 4 control donors of a different cell type,
+it is underpowered and confounded. Two things in it are worth noting anyway: **HS3ST2** keeps the
+glycosaminoglycan/sodium thread alive, and **COL5A1** is the classical Ehlers–Danlos gene, which
+touches the hypermobility convergence in
+[06](../../docs/06-comorbidities-and-metabolic-phenotype.md#hypermobility-and-connective-tissue).
+
+---
+
 ## ⚠️ The caveat that governs every number below
 
 **GSE274137 contains no control women.** It compares two depots within lipedema patients, but it
@@ -193,18 +274,23 @@ doing, not less.
 
 ## What this changes
 
-1. **The intracrine estrogen hypothesis now has transcriptional support** (CYP19A1 + GREB1 up,
-   ESR1 down), which moves [Route B](../../docs/13-three-routes-to-a-cure.md#route-b--shut-off-the-local-estrogen-engine)
-   from plausible to evidenced — pending controls.
-2. **PI3Kγ is elevated in vivo in the diseased depot**, independently corroborating the field's best
-   drug target and strengthening [Route A](../../docs/13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop).
-3. **The M1/M2 contradiction looks like a marker-panel artefact over a real increase in total
-   macrophage content**, with TREM2⁺ lipid-associated macrophages as the under-examined population.
-4. **A glycosaminoglycan-remodelling program sits in the same depot as the sodium accumulation**,
-   giving the sodium hypothesis a molecular mechanism for the first time.
-5. **The whole analysis took an afternoon on public data**, which is the strongest available
-   evidence for the claim in [11](../../docs/11-open-questions-and-gaps.md) that this field's
-   bottleneck is attention rather than difficulty.
+**Read the retraction at the top first.** With the control comparison applied:
 
-**The one thing needed to convert all of this from "present in the diseased depot" to
-"specific to lipedema" is paired femoral/abdominal transcriptomes from women without lipedema.**
+1. **The estrogen finding is withdrawn.** Aromatase and estrogen-response genes are elevated in
+   gluteofemoral fat in control women to the same degree. The intracrine hypothesis is still
+   untested, and depot expression is the wrong instrument to test it with.
+2. **The M1/M2 reconciliation is withdrawn as a lipedema finding** — macrophage markers also track
+   depot in controls. The underlying methodological point (marker panels decide the answer) stands
+   on its own logic, not on this data.
+3. **PI3Kγ is weakened but not dead** — the right direction, underpowered controls.
+4. **What survives is a short residual candidate list** (PRG4, CA12, ANGPTL8, HS3ST2, SPON2, CRLF1,
+   COL5A1, CD180) that is explicitly a hypothesis list, not a result.
+5. **The real finding is methodological, and it is worth more than the retracted one.** A
+   depot-paired design without a control arm recovers positional identity, not disease. Published
+   lipedema studies that compare depots within patients and attribute the difference to lipedema are
+   making this error. **That is now a documented, quantified failure mode (r = 0.929), demonstrated
+   on my own analysis.**
+
+**What would make a depot-paired analysis decisive: whole-tissue paired femoral/abdominal
+transcriptomes from women without lipedema.** GSE193812 is cultured stem cells and n=4; a matched
+whole-tissue control cohort is still the missing piece.

@@ -1,0 +1,49 @@
+timepoint,floor,subsystem,flux_spared,flux_affected,pct_change
+Pre,0.005,Fatty acid oxidation,10.245,0.529,-94.8
+Pre,0.005,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,139.77,175.212,25.4
+Pre,0.005,Oxidative phosphorylation,138.193,135.077,-2.3
+Pre,0.005,Glycolysis / Gluconeogenesis,631.035,633.682,0.4
+Pre,0.005,Fatty acid biosynthesis,75.547,86.322,14.3
+Pre,0.005,Carnitine shuttle (cytosolic),71.329,73.368,2.9
+Pre,0.005,ROS detoxification,121.043,135.361,11.8
+Pre,0.005,Pentose phosphate pathway,38.077,32.141,-15.6
+Pre,0.01,Fatty acid oxidation,8.8,0.517,-94.1
+Pre,0.01,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,196.654,179.339,-8.8
+Pre,0.01,Oxidative phosphorylation,147.034,142.716,-2.9
+Pre,0.01,Glycolysis / Gluconeogenesis,637.756,640.771,0.5
+Pre,0.01,Fatty acid biosynthesis,65.538,90.901,38.7
+Pre,0.01,Carnitine shuttle (cytosolic),28.918,63.255,118.7
+Pre,0.01,ROS detoxification,113.963,152.391,33.7
+Pre,0.01,Pentose phosphate pathway,40.015,40.017,0.0
+Pre,0.05,Fatty acid oxidation,50.299,50.298,-0.0
+Pre,0.05,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,396.531,389.513,-1.8
+Pre,0.05,Oxidative phosphorylation,263.818,263.019,-0.3
+Pre,0.05,Glycolysis / Gluconeogenesis,730.25,738.314,1.1
+Pre,0.05,Fatty acid biosynthesis,28.57,50.0,75.0
+Pre,0.05,Carnitine shuttle (cytosolic),0.009,0.009,-0.2
+Pre,0.05,ROS detoxification,158.639,178.432,12.5
+Pre,0.05,Pentose phosphate pathway,200.012,200.018,0.0
+Post,0.005,Fatty acid oxidation,10.41,5.03,-51.7
+Post,0.005,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,145.885,166.886,14.4
+Post,0.005,Oxidative phosphorylation,140.54,138.046,-1.8
+Post,0.005,Glycolysis / Gluconeogenesis,635.805,680.395,7.0
+Post,0.005,Fatty acid biosynthesis,67.832,83.814,23.6
+Post,0.005,Carnitine shuttle (cytosolic),67.841,83.823,23.6
+Post,0.005,ROS detoxification,106.012,137.557,29.8
+Post,0.005,Pentose phosphate pathway,40.887,38.451,-6.0
+Post,0.01,Fatty acid oxidation,9.375,6.936,-26.0
+Post,0.01,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,201.862,166.661,-17.4
+Post,0.01,Oxidative phosphorylation,148.408,146.116,-1.5
+Post,0.01,Glycolysis / Gluconeogenesis,639.96,693.625,8.4
+Post,0.01,Fatty acid biosynthesis,60.278,68.776,14.1
+Post,0.01,Carnitine shuttle (cytosolic),29.298,51.953,77.3
+Post,0.01,ROS detoxification,101.253,126.539,25.0
+Post,0.01,Pentose phosphate pathway,40.015,40.015,-0.0
+Post,0.05,Fatty acid oxidation,50.299,50.3,0.0
+Post,0.05,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,396.612,446.055,12.5
+Post,0.05,Oxidative phosphorylation,263.673,264.189,0.2
+Post,0.05,Glycolysis / Gluconeogenesis,732.945,789.215,7.7
+Post,0.05,Fatty acid biosynthesis,10.814,32.997,205.1
+Post,0.05,Carnitine shuttle (cytosolic),0.009,0.009,0.4
+Post,0.05,ROS detoxification,141.509,163.076,15.2
+Post,0.05,Pentose phosphate pathway,200.018,200.013,-0.0

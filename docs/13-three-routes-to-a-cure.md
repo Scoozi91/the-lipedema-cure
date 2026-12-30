@@ -120,17 +120,17 @@ acting on a genetically primed stroma. The three onset windows (puberty, pregnan
 are **substrate-supply perturbations**, not coincidences. Block local estrogen synthesis and you
 remove the driver.
 
-### What supports it — and this is where the new data landed
+### What supports it
 
-- **Aromatase (CYP19A1) is ~2.2-fold higher in the affected depot than the spared depot of the same
-  women** (+1.13 log2FC, p<0.0001), and it holds after weight loss (+1.23, p=0.004).
-- **GREB1, the canonical estrogen-response gene, is up in step** (+0.78 → +1.06, p=0.0005). This is
-  the critical point: it is not just enzyme expression, it is **estrogen signalling output**.
-- **ESR1 and PGR are down** — the receptor downregulation expected under chronic ligand excess.
-- All three from my re-analysis of GSE274137
-  ([analysis §1](../analysis/depot-paired/README.md#1-the-estrogen-engine-is-switched-on-in-the-affected-depot)).
-  [05 §5.2](05-hormones.md#52-the-intracrine--local-hyperestrogenism-model) states this model "has
-  never been tested directly." It was testable in public data all along.
+> ⚠️ **An earlier version of this chapter claimed transcriptional support from my depot-paired
+> re-analysis — aromatase 2.2× up, GREB1 up, ESR1 down in the affected depot. That claim is
+> withdrawn.** Control women show the same gradient to within 0.03 log2 units
+> ([retraction](../analysis/depot-paired/README.md#-result-retracted--the-control-comparison-refutes-the-headline-finding)).
+> Aromatase is higher in gluteofemoral fat in everyone. The hypothesis is **unchanged in standing:
+> still plausible, still untested** — and it must be tested on *tissue steroid concentrations
+> against matched controls*, not on depot expression. The falsifying experiment below is unaffected,
+> and is now the only thing that can settle it.
+
 - **Males develop lipedema only under hyperestrogenic conditions** — hypogonadism, cirrhosis,
   androgen deprivation ([02 §2.2](02-epidemiology.md#22-sex-distribution)). The sex restriction is
   hormonal, not chromosomal.

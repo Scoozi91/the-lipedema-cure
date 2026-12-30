@@ -1,0 +1,31 @@
+subsystem,n_reactions,flux_spared,flux_affected,delta,pct_change
+Transport reactions,283,7196.298,7113.323,-82.975,-1.153
+Exchange/demand reactions,173,4838.904,4777.053,-61.851,-1.278
+Pyrimidine metabolism,14,161.789,136.128,-25.661,-15.861
+Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,12,196.654,179.339,-17.315,-8.805
+Nucleotide metabolism,13,36.534,27.14,-9.394,-25.713
+Fatty acid oxidation,3,8.8,0.517,-8.282,-94.121
+Purine metabolism,15,172.173,165.945,-6.228,-3.617
+Oxidative phosphorylation,7,147.034,142.716,-4.318,-2.937
+Miscellaneous,4,25.42,21.223,-4.196,-16.508
+Artificial reactions,5,150.421,148.707,-1.714,-1.139
+Aminoacyl-tRNA biosynthesis,20,114.0,112.702,-1.299,-1.139
+Tryptophan metabolism,3,33.626,32.788,-0.837,-2.49
+Glycerophospholipid metabolism,9,6.955,6.875,-0.079,-1.139
+Sphingolipid metabolism,4,3.594,3.553,-0.041,-1.139
+Amino sugar and nucleotide sugar metabolism,6,1.879,1.859,-0.021,-1.101
+Nicotinate and nicotinamide metabolism,3,0.087,0.086,-0.001,-1.139
+Retinol metabolism,43,0.035,0.034,-0.0,-1.139
+Vitamin D metabolism,9,0.011,0.01,-0.0,-1.139
+Vitamin B12 metabolism,3,0.002,0.002,-0.0,-1.139
+Pentose phosphate pathway,11,40.015,40.017,0.003,0.007
+Cysteine and methionine metabolism,3,25.818,25.865,0.048,0.185
+Glycolysis / Gluconeogenesis,9,637.756,640.771,3.015,0.473
+Tyrosine metabolism,9,59.252,65.0,5.748,9.701
+"Glycine, serine and threonine metabolism",7,69.292,75.824,6.532,9.427
+"Alanine, aspartate and glutamate metabolism",4,20.415,31.254,10.84,53.097
+Vitamin E metabolism,17,0.013,16.35,16.337,123183.198
+Fatty acid biosynthesis,5,65.538,90.901,25.363,38.7
+"Phenylalanine, tyrosine and tryptophan biosynthesis",8,33.236,60.104,26.868,80.842
+Carnitine shuttle (cytosolic),4,28.918,63.255,34.337,118.739
+ROS detoxification,3,113.963,152.391,38.428,33.719

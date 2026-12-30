@@ -1,5 +1,15 @@
 # A working metabolic model of lipedema adipose tissue
 
+> ## ⚠️ Superseded
+>
+> The E-Flux model described below needed a **hand-tuned floor** on its scale
+> factor to stay solvable, and that floor sat directly on top of OXPHOS — the
+> pathway in dispute. It has been rebuilt by model extraction, with no floor:
+> **[NO-FLOOR-RESULTS.md](NO-FLOOR-RESULTS.md)**. **None of the eight predictions
+> below survives.** This file is kept because the failure mode it documents is
+> worth reading, not because its results stand.
+
+
 **Status: built, running, and robustness-tested.** This is a genome-scale metabolic model of the
 affected and spared adipose depots in lipedema, standing up in a plain cloud container, solving in
 seconds, with no licensed software.

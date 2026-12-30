@@ -1,0 +1,35 @@
+pert_iname,n_signatures,selectivity,selectivity_min,panel_raw,panel_raw_measured,global_magnitude,phenotype,cell,reproducible,is_touchstone,n_trials,max_phase,phase3plus,conditions
+dacomitinib,6,0.55293316,0.45376644,0.104898006,0.4128455,0.5395067,endothelial_barrier,HUVEC,True,,55,4,5,"Accelerated Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive; Adenocarcinoma; Advanced Gastric Cancer; Advanced Malignant Solid Tumors; Advanced Solid Tumours; Anatomic Stage IV Breast Cancer AJCC v8; Anemia; Ann Arbor Stage III Hodgkin Lymphoma"
+OSI-930,6,1.0217434,0.25993973,0.14137541,0.44812694,0.5026209,endothelial_barrier,HUVEC,True,,2,1,0,Advanced Solid Tumors
+GDC-0879,6,1.919596,1.3880291,0.31736398,0.9800482,0.5003406,endothelial_barrier,HUVEC,True,,0,0,0,
+NVP-BHG712,6,1.5750494,0.43088612,0.3513561,0.6067951,0.47519544,endothelial_barrier,HUVEC,True,,0,0,0,
+CGK-733,6,0.6737941,0.15169948,0.13245234,0.16941991,0.4829945,endothelial_barrier,HUVEC,True,,0,0,0,
+pravastatin,2,2.854607,2.473308,0.4269188,1.2231992,0.60807955,fibrosis,ASC,True,0.0,181,4,41,ADPKD; Acute Coronary Syndromes; Acute Kidney Injury; Acute Myocardial Infarction; Adult Acute Megakaryoblastic Leukemia (M7); Adult Acute Minimally Differentiated Myeloid Leukemia (M0); Adult Acute Monoblastic Leukemia (M5a); Adult Acute Monocytic Leukemia (M5b)
+ruxolitinib,2,2.5619683,2.0689497,0.33524576,0.9774191,0.4562962,fibrosis,ASC,True,1.0,458,4,15,AML; Acute GVHD; Acute Graft-Versus-Host Disease; Acute Leukemia in Remission; Acute Lymphoblastic Leukemia; Acute Lymphoid Leukemia; Acute Myeloid Leukaemia (AML); Acute Myeloid Leukemia
+vinorelbine,2,2.286438,1.9263759,0.4627611,0.27465183,0.53891367,fibrosis,ASC,True,0.0,564,4,35,Adolescent; Advanced Non-small Cell Lung Cancer; Advanced Stage IIIB; Aggressive Non-Hodgkin Lymphoma; Alveolar Rhabdomyosarcoma; Anaplastic Large Cell Lymphoma; Botryoid-Type Embryonal Rhabdomyosarcoma; Brain Neoplasms
+biperiden,2,2.0822272,1.3943473,0.28708246,0.9371166,0.88354075,fibrosis,ASC,True,0.0,7,4,7,Anxiety Disorders; Brain Injury Traumatic Moderate; Brain Injury Traumatic Severe; Cocaine Dependence; Cocaine Related Disorders; Dementia; Dental Care for Disabled; Depression
+ouabain,3,1.907065,0.4707832,0.45707095,0.09709722,1.1541343,fibrosis,ASC,True,0.0,3,4,1,Acute Kidney Injury; Essential Hypertension; Hypertension
+saracatinib,2,4.71248,4.036824,0.85230017,3.3072293,0.7325821,fibrosis,ASC,True,1.0,35,3,1,Adenocarcinoma of the Colon; Adenocarcinoma of the Gastroesophageal Junction; Adenocarcinoma of the Pancreas; Adenocarcinoma of the Rectum; Adenocarcinoma of the Stomach; Adult Fibrosarcoma; Adult Leiomyosarcoma; Adult Liposarcoma
+enzastaurin,2,2.4023418,1.7673466,0.36910203,0.22309011,0.5139177,fibrosis,ASC,True,1.0,51,3,5,Adult; B-Cell Lymphoma; Brain and Central Nervous System Tumors; Breast Cancer; Breast Neoplasms; Cancer; Carcinoma; Colonic Neoplasms
+vorinostat,7,1.3168871,0.5146119,0.43677083,-0.5117507,0.894824,fibrosis,ASC,True,1.0,279,3,2,"Accelerated Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive; Acute Erythroid Leukemia; Acute Lymphoblastic Leukemia; Acute Lymphoblastic Leukemia in Remission; Acute Lymphoid Leukemia; Acute Megakaryoblastic Leukemia; Acute Myeloid Leukemia; Acute Myeloid Leukemia Arising From Previous Myelodysplastic Syndrome"
+thiostrepton,2,4.809724,4.254635,1.8366218,4.1849866,1.0257354,fibrosis,ASC,True,1.0,1,2,0,"Malignant Pleural Effusion; Malignant Pleural Mesothelioma; Mesothelioma; Mesothelioma; Lung; Mesotheliomas Pleural; Pleural Effusion, Malignant"
+GDC-0941,2,4.0239105,3.4198668,0.8282958,2.5714774,0.85560775,fibrosis,ASC,True,1.0,17,2,0,Advanced Solid Tumours; Breast Cancer; Estrogen Receptor Negative Breast Cancer; Glioblastoma; Healthy Volunteer; Healthy Volunteers; Human Epidermal Growth Factor 2 Negative Carcinoma of Breast; Metastatic Breast Cancer
+apigenin,3,3.2277973,1.0355421,0.788009,0.6308867,0.531716,fibrosis,ASC,True,1.0,17,2,0,Allergic Rhinoconjunctivitis; Apigenin Loaded Scaffold; COVID; Cholesterol; Chronic Insomnia; Closed Sinus Lift; Coagulation Disorder; Colorectal Cancer
+tozasertib,2,2.2921042,0.58792853,0.42159665,1.418782,0.68975186,fibrosis,ASC,True,1.0,6,2,0,"Advanced Solid Tumors; Cancer; Carcinoma, Non-Small-Cell Lung; Chronic Myelogenous Leukemia; Chronic Myelogenous Leukemia in Blast Crisis; Colorectal Cancer; Leukemia; Leukemia, Lymphoblastic, Acute, Philadelphia-Positive"
+triciribine,3,1.790792,0.042706087,0.34070036,0.4116692,0.46503094,fibrosis,ASC,True,0.0,9,2,0,Acute Leukemia; Breast Adenocarcinoma; Breast Cancer; Cancer; Estrogen Receptor Positive; HER2/Neu Negative; HIV/AIDS; Hematologic Malignancies
+barasertib-HQPA,2,2.598907,2.4532306,0.39381582,0.5987301,0.5054635,fibrosis,ASC,True,1.0,1,1,0,Acute Myeloid Leukaemia
+latrunculin-b,2,5.3537617,3.376697,1.1068012,3.845851,0.65734005,fibrosis,ASC,True,1.0,1,0,0,Infertility
+puromycin,2,3.8488083,0.60259545,1.2509631,3.5916061,0.8834337,fibrosis,ASC,True,1.0,0,0,0,
+NVP-TAE684,3,3.8230531,0.55013174,0.83601826,2.911267,0.6929854,fibrosis,ASC,True,1.0,0,0,0,
+BRD-K62459624,2,3.7145534,0.21033117,0.8934786,2.8843563,0.6361804,fibrosis,ASC,True,0.0,0,0,0,
+GSK-429286A,2,3.405693,3.1516778,0.551829,1.3457704,0.6006013,fibrosis,ASC,True,1.0,0,0,0,
+SU-4312,2,2.8639357,1.9812468,0.35293818,1.3850362,0.78490305,fibrosis,ASC,True,1.0,0,0,0,
+PLX-4720,2,2.7906222,2.1800635,0.43556762,0.37097213,0.6596514,fibrosis,ASC,True,1.0,0,0,0,
+U-0126,2,2.4205513,1.3244197,0.32921818,0.69502234,0.5385994,fibrosis,ASC,True,1.0,0,0,0,
+cyclopamine,2,2.3898733,1.5610521,0.39986512,0.92150956,0.62515855,fibrosis,ASC,True,1.0,0,0,0,
+mestranol,2,2.1903133,1.4270076,0.45733643,1.1186724,0.5652185,fibrosis,ASC,True,1.0,0,0,0,
+WZ-4002,2,2.1849148,1.8725053,0.3148681,0.45972314,0.6373538,fibrosis,ASC,True,1.0,0,0,0,
+PD-184352,2,2.1306245,0.993539,0.19079293,1.452195,0.6216132,fibrosis,ASC,True,1.0,0,0,0,
+BRD-K67808578,2,2.1052928,2.036114,0.30276504,0.77634895,0.6437719,fibrosis,ASC,True,0.0,0,0,0,
+OBAA,2,2.102149,1.2928616,0.22625786,1.0764259,0.66353,fibrosis,ASC,True,1.0,0,0,0,
+dexamethasone,2,1.3611019,0.6016319,0.15250736,0.9692716,0.67891556,macrophage,THP1,True,0.0,4634,4,31,"Acute Leukemia of Ambiguous Lineage; Acute Lymphoblastic Leukemia, in Relapse; Acute Radiation Enteritis; Adrenal Insufficiency; Adrenocortical Adenoma; Amyloid Light Chain (AL) Amyloidosis; Anaplastic Large Cell Lymphoma, ALK-Positive; Anemia"

@@ -1,0 +1,400 @@
+threshold,subsystem,n,femoral_only,abdominal_only,shared,femoral,abdominal,flux_log2fc
+strict,Acyl-CoA hydrolysis,2,0,0,2,,,
+strict,Acylglycerides metabolism,19,0,0,19,,,
+strict,"Alanine, aspartate and glutamate metabolism",18,1,2,15,,,
+strict,Amino sugar and nucleotide sugar metabolism,13,1,0,12,,,
+strict,Aminoacyl-tRNA biosynthesis,20,0,0,20,,,
+strict,Androgen metabolism,17,0,1,16,,,
+strict,Arachidonic acid metabolism,21,2,9,10,,,
+strict,Arginine and proline metabolism,25,3,3,19,,,
+strict,Artificial reactions,7,0,0,7,,,
+strict,Ascorbate and aldarate metabolism,4,0,0,4,,,
+strict,Beta oxidation of branched-chain fatty acids (mitochondrial),13,0,0,13,,,
+strict,Beta oxidation of di-unsaturated fatty acids (n-6) (mitochondrial),18,0,0,18,,,
+strict,Beta oxidation of di-unsaturated fatty acids (n-6) (peroxisomal),10,0,0,10,,,
+strict,Beta oxidation of even-chain fatty acids (mitochondrial),49,0,0,49,,,
+strict,Beta oxidation of even-chain fatty acids (peroxisomal),44,0,0,44,,,
+strict,Beta oxidation of odd-chain fatty acids (mitochondrial),26,0,0,26,,,
+strict,Beta oxidation of phytanic acid (peroxisomal),14,0,0,14,,,
+strict,Beta oxidation of poly-unsaturated fatty acids (mitochondrial),11,0,0,11,,,
+strict,Beta oxidation of unsaturated fatty acids (n-7) (mitochondrial),17,0,0,17,,,
+strict,Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial),17,0,0,17,,,
+strict,Beta oxidation of unsaturated fatty acids (n-9) (peroxisomal),29,0,0,29,,,
+strict,Beta-alanine metabolism,7,1,0,6,,,
+strict,Bile acid biosynthesis,71,20,1,50,,,
+strict,Bile acid recycling,11,4,2,5,,,
+strict,Biopterin metabolism,1,0,0,1,,,
+strict,Biotin metabolism,12,0,0,12,,,
+strict,Blood group biosynthesis,8,0,0,8,,,
+strict,Butanoate metabolism,9,0,3,6,,,
+strict,C5-branched dibasic acid metabolism,4,0,0,4,,,
+strict,Carnitine shuttle (cytosolic),53,0,0,53,,,
+strict,Carnitine shuttle (endoplasmic reticular),64,0,0,64,,,
+strict,Carnitine shuttle (mitochondrial),64,0,1,63,,,
+strict,Carnitine shuttle (peroxisomal),4,0,0,4,,,
+strict,Cholesterol biosynthesis 1 (Bloch pathway),22,0,0,22,,,
+strict,Cholesterol biosynthesis 2,3,0,0,3,,,
+strict,Cholesterol biosynthesis 3 (Kandustch-Russell pathway),16,0,0,16,,,
+strict,Cholesterol metabolism,19,0,1,18,,,
+strict,Chondroitin / heparan sulfate biosynthesis,43,1,2,40,,,
+strict,Chondroitin sulfate degradation,27,0,0,27,,,
+strict,Cysteine and methionine metabolism,21,1,3,17,,,
+strict,Drug metabolism,57,11,2,44,,,
+strict,Eicosanoid metabolism,9,3,1,5,,,
+strict,Estrogen metabolism,50,0,1,49,,,
+strict,Ether lipid metabolism,7,0,0,7,,,
+strict,Exchange/demand reactions,527,48,62,417,,,
+strict,Fatty acid activation (cytosolic),67,0,3,64,,,
+strict,Fatty acid activation (endoplasmic reticular),55,0,0,55,,,
+strict,Fatty acid biosynthesis,53,0,2,51,,,
+strict,Fatty acid biosynthesis (even-chain),32,0,0,32,,,
+strict,Fatty acid biosynthesis (odd-chain),29,0,0,29,,,
+strict,Fatty acid biosynthesis (unsaturated),32,0,0,32,,,
+strict,Fatty acid desaturation (even-chain),12,0,0,12,,,
+strict,Fatty acid desaturation (odd-chain),2,0,0,2,,,
+strict,Fatty acid elongation (even-chain),20,0,0,20,,,
+strict,Fatty acid elongation (odd-chain),12,0,0,12,,,
+strict,Fatty acid metabolism,1,0,0,1,,,
+strict,Fatty acid oxidation,313,3,1,309,,,
+strict,Folate metabolism,42,1,0,41,,,
+strict,Formation and hydrolysis of cholesterol esters,168,0,0,168,,,
+strict,Fructose and mannose metabolism,13,2,1,10,,,
+strict,Galactose metabolism,6,0,0,6,,,
+strict,Glutathione metabolism,12,4,0,8,,,
+strict,Glycerolipid metabolism,66,0,0,66,,,
+strict,Glycerophospholipid metabolism,59,0,0,59,,,
+strict,"Glycine, serine and threonine metabolism",29,2,2,25,,,
+strict,Glycolysis / Gluconeogenesis,26,0,0,26,,,
+strict,Glycosphingolipid biosynthesis-ganglio series,12,0,0,12,,,
+strict,Glycosphingolipid biosynthesis-globo series,6,1,1,4,,,
+strict,Glycosphingolipid biosynthesis-lacto and neolacto series,5,0,0,5,,,
+strict,Glycosphingolipid metabolism,11,0,0,11,,,
+strict,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,17,0,0,17,,,
+strict,Glyoxylate and dicarboxylate metabolism,1,0,0,1,,,
+strict,Heme degradation,2,1,0,1,,,
+strict,Heparan sulfate degradation,3,0,0,3,,,
+strict,Histidine metabolism,9,0,0,9,,,
+strict,Inositol phosphate metabolism,66,1,0,65,,,
+strict,Isolated,13,2,0,11,,,
+strict,Keratan sulfate biosynthesis,59,0,0,59,,,
+strict,Keratan sulfate degradation,22,0,0,22,,,
+strict,Leukotriene metabolism,36,2,1,33,,,
+strict,Linoleate metabolism,10,1,0,9,,,
+strict,Lipoic acid metabolism,2,0,0,2,,,
+strict,Lysine metabolism,23,1,2,20,,,
+strict,Metabolism of other amino acids,8,0,0,8,,,
+strict,Miscellaneous,19,0,1,18,,,
+strict,N-glycan metabolism,53,0,0,53,,,
+strict,Nicotinate and nicotinamide metabolism,15,0,0,15,,,
+strict,Nucleotide metabolism,75,1,3,71,,,
+strict,O-glycan metabolism,10,0,0,10,,,
+strict,Omega-3 fatty acid metabolism,50,0,1,49,,,
+strict,Omega-6 fatty acid metabolism,39,1,1,37,,,
+strict,Oxidative phosphorylation,9,0,1,8,,,
+strict,Pantothenate and CoA metabolism,12,1,1,10,,,
+strict,Pentose and glucuronate interconversions,3,0,1,2,,,
+strict,Pentose phosphate pathway,12,0,0,12,,,
+strict,Peptide metabolism,10,1,1,8,,,
+strict,Phenylalanine metabolism,2,0,0,2,,,
+strict,"Phenylalanine, tyrosine and tryptophan biosynthesis",40,1,1,38,,,
+strict,Phosphatidylinositol phosphate metabolism,4,0,0,4,,,
+strict,Pool reactions,12,0,0,12,,,
+strict,Porphyrin metabolism,11,1,0,10,,,
+strict,Propanoate metabolism,20,0,0,20,,,
+strict,Prostaglandin biosynthesis,13,0,0,13,,,
+strict,Protein assembly,7,0,1,6,,,
+strict,Protein degradation,15,0,0,15,,,
+strict,Protein modification,1,0,0,1,,,
+strict,Purine metabolism,70,7,3,60,,,
+strict,Pyrimidine metabolism,41,0,1,40,,,
+strict,Pyruvate metabolism,14,0,1,13,,,
+strict,ROS detoxification,7,0,0,7,,,
+strict,Retinol metabolism,39,1,3,35,,,
+strict,Riboflavin metabolism,3,0,0,3,,,
+strict,Serotonin and melatonin biosynthesis,4,0,0,4,,,
+strict,Sphingolipid metabolism,55,5,2,48,,,
+strict,Starch and sucrose metabolism,16,2,0,14,,,
+strict,Steroid metabolism,24,1,0,23,,,
+strict,Sulfur metabolism,3,0,0,3,,,
+strict,Terpenoid backbone biosynthesis,1,0,0,1,,,
+strict,Thiamine metabolism,2,0,0,2,,,
+strict,Transport reactions,1572,152,85,1335,,,
+strict,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,25,1,2,22,,,
+strict,Tryptophan metabolism,8,0,0,8,,,
+strict,Tyrosine metabolism,16,2,1,13,,,
+strict,"Valine, leucine, and isoleucine metabolism",31,0,0,31,,,
+strict,Vitamin A metabolism,1,0,0,1,,,
+strict,Vitamin B12 metabolism,3,0,0,3,,,
+strict,Vitamin B6 metabolism,6,0,1,5,,,
+strict,Vitamin D metabolism,9,0,0,9,,,
+strict,Vitamin E metabolism,29,0,12,17,,,
+strict,Xenobiotics metabolism,80,0,0,80,,,
+default,Acyl-CoA hydrolysis,44,2,0,42,,,
+default,Acylglycerides metabolism,20,0,0,20,,,
+default,"Alanine, aspartate and glutamate metabolism",27,1,0,26,,,
+default,Amino sugar and nucleotide sugar metabolism,25,3,0,22,,,
+default,Aminoacyl-tRNA biosynthesis,20,0,0,20,,,
+default,Androgen metabolism,18,0,0,18,,,
+default,Arachidonic acid metabolism,26,1,0,25,,,
+default,Arginine and proline metabolism,48,2,0,46,,,
+default,Artificial reactions,7,0,0,7,,,
+default,Ascorbate and aldarate metabolism,6,0,0,6,,,
+default,Beta oxidation of branched-chain fatty acids (mitochondrial),13,0,0,13,,,
+default,Beta oxidation of di-unsaturated fatty acids (n-6) (mitochondrial),18,0,0,18,,,
+default,Beta oxidation of di-unsaturated fatty acids (n-6) (peroxisomal),10,0,0,10,,,
+default,Beta oxidation of even-chain fatty acids (mitochondrial),49,0,0,49,,,
+default,Beta oxidation of even-chain fatty acids (peroxisomal),45,0,0,45,,,
+default,Beta oxidation of odd-chain fatty acids (mitochondrial),26,0,0,26,,,
+default,Beta oxidation of odd-chain fatty acids (peroxisomal),1,0,0,1,,,
+default,Beta oxidation of phytanic acid (peroxisomal),19,0,0,19,,,
+default,Beta oxidation of poly-unsaturated fatty acids (mitochondrial),11,0,0,11,,,
+default,Beta oxidation of unsaturated fatty acids (n-7) (mitochondrial),17,0,0,17,,,
+default,Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial),17,0,0,17,,,
+default,Beta oxidation of unsaturated fatty acids (n-9) (peroxisomal),29,0,0,29,,,
+default,Beta-alanine metabolism,9,1,1,7,,,
+default,Bile acid biosynthesis,104,4,1,99,,,
+default,Bile acid recycling,9,0,0,9,,,
+default,Biopterin metabolism,17,0,0,17,,,
+default,Biotin metabolism,12,0,0,12,,,
+default,Blood group biosynthesis,24,0,3,21,,,
+default,Butanoate metabolism,11,0,0,11,,,
+default,C5-branched dibasic acid metabolism,6,1,0,5,,,
+default,Carnitine shuttle (cytosolic),53,0,0,53,,,
+default,Carnitine shuttle (endoplasmic reticular),64,0,0,64,,,
+default,Carnitine shuttle (mitochondrial),100,0,0,100,,,
+default,Carnitine shuttle (peroxisomal),6,0,0,6,,,
+default,Cholesterol biosynthesis 1 (Bloch pathway),24,0,0,24,,,
+default,Cholesterol biosynthesis 2,4,0,0,4,,,
+default,Cholesterol biosynthesis 3 (Kandustch-Russell pathway),16,0,0,16,,,
+default,Cholesterol metabolism,30,0,0,30,,,
+default,Chondroitin / heparan sulfate biosynthesis,42,0,0,42,,,
+default,Chondroitin sulfate degradation,27,0,0,27,,,
+default,Cysteine and methionine metabolism,22,0,0,22,,,
+default,Drug metabolism,62,10,10,42,,,
+default,Eicosanoid metabolism,14,1,3,10,,,
+default,Estrogen metabolism,50,0,0,50,,,
+default,Ether lipid metabolism,8,0,0,8,,,
+default,Exchange/demand reactions,588,38,49,501,,,
+default,Fatty acid activation (cytosolic),67,0,0,67,,,
+default,Fatty acid activation (endoplasmic reticular),55,0,0,55,,,
+default,Fatty acid biosynthesis,53,0,0,53,,,
+default,Fatty acid biosynthesis (even-chain),32,0,0,32,,,
+default,Fatty acid biosynthesis (odd-chain),29,0,0,29,,,
+default,Fatty acid biosynthesis (unsaturated),32,0,0,32,,,
+default,Fatty acid desaturation (even-chain),12,0,0,12,,,
+default,Fatty acid desaturation (odd-chain),2,0,0,2,,,
+default,Fatty acid elongation (even-chain),20,0,0,20,,,
+default,Fatty acid elongation (odd-chain),12,0,0,12,,,
+default,Fatty acid metabolism,1,0,0,1,,,
+default,Fatty acid oxidation,344,0,0,344,,,
+default,Folate metabolism,51,1,0,50,,,
+default,Formation and hydrolysis of cholesterol esters,169,0,0,169,,,
+default,Fructose and mannose metabolism,17,1,1,15,,,
+default,Galactose metabolism,8,0,0,8,,,
+default,Glucocorticoid biosynthesis,1,0,0,1,,,
+default,Glutathione metabolism,16,0,0,16,,,
+default,Glycerolipid metabolism,73,0,0,73,,,
+default,Glycerophospholipid metabolism,76,2,0,74,,,
+default,"Glycine, serine and threonine metabolism",40,3,0,37,,,
+default,Glycolysis / Gluconeogenesis,32,1,0,31,,,
+default,Glycosphingolipid biosynthesis-ganglio series,19,0,0,19,,,
+default,Glycosphingolipid biosynthesis-globo series,8,0,0,8,,,
+default,Glycosphingolipid biosynthesis-lacto and neolacto series,38,0,0,38,,,
+default,Glycosphingolipid metabolism,15,0,0,15,,,
+default,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,26,0,0,26,,,
+default,Glyoxylate and dicarboxylate metabolism,1,0,0,1,,,
+default,Heme degradation,1,0,0,1,,,
+default,Heparan sulfate degradation,3,0,0,3,,,
+default,Histidine metabolism,8,0,0,8,,,
+default,Inositol phosphate metabolism,73,0,0,73,,,
+default,Isolated,15,0,0,15,,,
+default,Keratan sulfate biosynthesis,59,0,0,59,,,
+default,Keratan sulfate degradation,23,0,0,23,,,
+default,Leukotriene metabolism,41,2,1,38,,,
+default,Linoleate metabolism,10,0,0,10,,,
+default,Lipoic acid metabolism,2,0,0,2,,,
+default,Lysine metabolism,27,1,0,26,,,
+default,Metabolism of other amino acids,9,0,0,9,,,
+default,Miscellaneous,27,1,2,24,,,
+default,N-glycan metabolism,60,0,0,60,,,
+default,Nicotinate and nicotinamide metabolism,28,0,1,27,,,
+default,Nucleotide metabolism,89,0,0,89,,,
+default,O-glycan metabolism,10,0,0,10,,,
+default,Omega-3 fatty acid metabolism,53,0,0,53,,,
+default,Omega-6 fatty acid metabolism,38,0,0,38,,,
+default,Oxidative phosphorylation,9,1,0,8,,,
+default,Pantothenate and CoA metabolism,20,0,0,20,,,
+default,Pentose and glucuronate interconversions,13,1,0,12,,,
+default,Pentose phosphate pathway,21,0,0,21,,,
+default,Peptide metabolism,23,13,2,8,,,
+default,Phenylalanine metabolism,3,0,0,3,,,
+default,"Phenylalanine, tyrosine and tryptophan biosynthesis",69,3,1,65,,,
+default,Phosphatidylinositol phosphate metabolism,6,0,0,6,,,
+default,Pool reactions,12,0,0,12,,,
+default,Porphyrin metabolism,18,0,0,18,,,
+default,Propanoate metabolism,20,0,0,20,,,
+default,Prostaglandin biosynthesis,21,0,0,21,,,
+default,Protein assembly,8,2,0,6,,,
+default,Protein degradation,15,0,0,15,,,
+default,Protein modification,4,0,0,4,,,
+default,Purine metabolism,78,2,1,75,,,
+default,Pyrimidine metabolism,59,2,1,56,,,
+default,Pyruvate metabolism,24,0,0,24,,,
+default,ROS detoxification,8,0,0,8,,,
+default,Retinol metabolism,38,0,1,37,,,
+default,Riboflavin metabolism,4,0,0,4,,,
+default,Serotonin and melatonin biosynthesis,5,0,0,5,,,
+default,Sphingolipid metabolism,71,0,1,70,,,
+default,Starch and sucrose metabolism,33,0,0,33,,,
+default,Steroid metabolism,31,2,0,29,,,
+default,Sulfur metabolism,9,2,0,7,,,
+default,Terpenoid backbone biosynthesis,9,0,0,9,,,
+default,Thiamine metabolism,6,1,0,5,,,
+default,Transport reactions,1937,58,52,1827,,,
+default,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,29,0,0,29,,,
+default,Tryptophan metabolism,8,0,0,8,,,
+default,Tyrosine metabolism,22,1,0,21,,,
+default,Ubiquinone synthesis,2,0,0,2,,,
+default,"Valine, leucine, and isoleucine metabolism",38,1,1,36,,,
+default,Vitamin A metabolism,2,0,0,2,,,
+default,Vitamin B12 metabolism,3,0,0,3,,,
+default,Vitamin B2 metabolism,1,0,0,1,,,
+default,Vitamin B6 metabolism,9,0,1,8,,,
+default,Vitamin D metabolism,10,0,0,10,,,
+default,Vitamin E metabolism,31,0,0,31,,,
+default,Xenobiotics metabolism,90,7,7,76,,,
+loose,Acyl-CoA hydrolysis,45,0,1,44,0.0,1.8552797936334614e-13,-0.000267635469607268
+loose,Acylglycerides metabolism,20,0,0,20,2.0167788820255845,2.016778882026752,-8.351332895447908e-13
+loose,"Alanine, aspartate and glutamate metabolism",31,1,0,30,166.1490073125685,42.00293377676144,1.9839156690164905
+loose,Amino sugar and nucleotide sugar metabolism,26,0,0,26,8.96308143298833,8.963081432988329,3.203426503814917e-16
+loose,Aminoacyl-tRNA biosynthesis,20,0,0,20,475.75005163958775,475.75005163958764,3.203426503814917e-16
+loose,Androgen metabolism,20,0,0,20,0.0,0.0,0.0
+loose,Arachidonic acid metabolism,26,1,0,25,0.08292864541354789,9.04088687510685e-19,26.305367207328818
+loose,Arginine and proline metabolism,50,0,0,50,0.0221385473307046,0.0,24.40005728900687
+loose,Artificial reactions,7,0,0,7,627.7401138046894,627.7401138046891,6.406853007629834e-16
+loose,Ascorbate and aldarate metabolism,6,0,0,6,0.0,0.0,0.0
+loose,Beta oxidation of branched-chain fatty acids (mitochondrial),13,0,0,13,0.0,0.0,0.0
+loose,Beta oxidation of di-unsaturated fatty acids (n-6) (mitochondrial),18,0,0,18,0.0,4.670307850556228e-16,-6.737828401291025e-07
+loose,Beta oxidation of di-unsaturated fatty acids (n-6) (peroxisomal),10,0,0,10,0.0,8.641855355497933e-30,0.0
+loose,Beta oxidation of even-chain fatty acids (mitochondrial),49,0,0,49,12.768364855146313,8.216095073134026,0.6360490009961487
+loose,Beta oxidation of even-chain fatty acids (peroxisomal),45,0,0,45,0.0,4.670307850556414e-16,-6.737828401291025e-07
+loose,Beta oxidation of odd-chain fatty acids (mitochondrial),26,0,0,26,0.0,2.335153925278114e-15,-3.3689110542764115e-06
+loose,Beta oxidation of odd-chain fatty acids (peroxisomal),1,0,0,1,0.0,4.670307850556228e-16,-6.737828401291025e-07
+loose,Beta oxidation of phytanic acid (peroxisomal),19,0,0,19,0.0,5.659461965519047e-29,0.0
+loose,Beta oxidation of poly-unsaturated fatty acids (mitochondrial),11,0,0,11,0.0,0.0,0.0
+loose,Beta oxidation of unsaturated fatty acids (n-7) (mitochondrial),17,0,0,17,0.0,1.868123140222492e-15,-2.6951294728562965e-06
+loose,Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial),17,0,0,17,0.0,6.5384309907787215e-15,-9.432931127285564e-06
+loose,Beta oxidation of unsaturated fatty acids (n-9) (peroxisomal),29,0,0,29,0.0,2.335153925278156e-15,-3.3689110542764115e-06
+loose,Beta-alanine metabolism,9,0,0,9,0.0,0.0,0.0
+loose,Bile acid biosynthesis,116,1,0,115,0.0,8.641855355497933e-30,0.0
+loose,Bile acid recycling,10,0,1,9,0.0,0.0,0.0
+loose,Biopterin metabolism,26,0,0,26,0.007379515776901534,0.011069273665352299,-0.5849624355545097
+loose,Biotin metabolism,12,0,0,12,0.0036897578884507666,0.003689757888452543,-6.945028660272413e-13
+loose,Blood group biosynthesis,24,0,0,24,0.0,0.0,0.0
+loose,Butanoate metabolism,11,0,0,11,1194.918021191555,2148.476434382248,-0.8464023092133063
+loose,C5-branched dibasic acid metabolism,6,0,0,6,0.0,1.254418246221409e-16,-1.8097428702911363e-07
+loose,Carnitine shuttle (cytosolic),53,0,0,53,4.266167587804841,4.56412667786962,-0.09739819416792349
+loose,Carnitine shuttle (endoplasmic reticular),64,0,0,64,0.0,2.802184710333743e-15,-4.0426923212180244e-06
+loose,Carnitine shuttle (mitochondrial),100,0,0,100,16.347723457814823,9.61594710464486,0.7655888784114467
+loose,Carnitine shuttle (peroxisomal),6,0,0,6,0.0,9.340615701112489e-16,-1.3475653657820541e-06
+loose,Cholesterol biosynthesis 1 (Bloch pathway),24,0,0,24,0.0,0.0,0.0
+loose,Cholesterol biosynthesis 2,4,0,0,4,2.2770084151901764,2.2770084151901755,6.406853007629834e-16
+loose,Cholesterol biosynthesis 3 (Kandustch-Russell pathway),16,0,0,16,0.0,0.0,0.0
+loose,Cholesterol metabolism,30,0,0,30,0.0,3.3859731916532646e-15,-4.884918462258323e-06
+loose,Chondroitin / heparan sulfate biosynthesis,42,0,0,42,0.0,0.0,0.0
+loose,Chondroitin sulfate degradation,27,0,0,27,0.0,0.0,0.0
+loose,Cysteine and methionine metabolism,28,3,1,24,89.38553544613387,89.38553544613384,3.203426503814917e-16
+loose,Drug metabolism,180,4,1,175,0.0,2.212375801883779e-28,0.0
+loose,Eicosanoid metabolism,12,0,2,10,0.08292864541354787,0.0829286454111387,4.191203066205368e-11
+loose,Estrogen metabolism,57,6,0,51,0.0,0.0,0.0
+loose,Ether lipid metabolism,8,0,0,8,0.0,0.0,0.0
+loose,Exchange/demand reactions,735,15,9,711,14748.28498261198,15964.781085403067,-0.114345571153681
+loose,Fatty acid activation (cytosolic),67,0,0,67,0.0,6.071400205723096e-15,-8.759152377955018e-06
+loose,Fatty acid activation (endoplasmic reticular),55,0,0,55,0.0,0.0,0.0
+loose,Fatty acid biosynthesis,53,0,0,53,0.0,0.2979590900669761,-28.15053902547025
+loose,Fatty acid biosynthesis (even-chain),32,0,0,32,0.0,7.257658399764376e-13,-0.0010466790021749597
+loose,Fatty acid biosynthesis (odd-chain),29,0,0,29,0.0,2.1483416112558644e-14,-3.099368496295454e-05
+loose,Fatty acid biosynthesis (unsaturated),32,0,0,32,0.0,7.472492560889961e-15,-1.078048768217435e-05
+loose,Fatty acid desaturation (even-chain),12,0,0,12,0.0,2.335153925278113e-15,-3.3689110542764115e-06
+loose,Fatty acid desaturation (odd-chain),2,0,0,2,0.0,4.670307850556228e-16,-6.737828401291025e-07
+loose,Fatty acid elongation (even-chain),20,0,0,20,0.0,0.0,0.0
+loose,Fatty acid elongation (odd-chain),12,0,0,12,0.0,0.0,0.0
+loose,Fatty acid metabolism,1,0,0,1,4.5424685682184884e-13,2.956889917047884e-13,0.00022866490417274666
+loose,Fatty acid oxidation,343,0,0,343,7.734993217811113,3.1827234358010785,1.2811382276464292
+loose,Folate metabolism,59,0,0,59,101.78382960054712,66.72966712579696,0.6091081663719712
+loose,Formation and hydrolysis of cholesterol esters,169,0,0,169,0.0,4.320034761764523e-15,-6.232479265222207e-06
+loose,Fructose and mannose metabolism,16,0,0,16,0.0,0.0,0.0
+loose,Galactose metabolism,12,0,0,12,0.3792072913956601,0.37920729139565995,6.406853007629834e-16
+loose,Glucocorticoid biosynthesis,3,0,0,3,0.0,0.0,0.0
+loose,Glutathione metabolism,17,0,0,17,17.45811173035148,17.458111730351476,3.203426503814917e-16
+loose,Glycerolipid metabolism,73,0,0,73,0.9333001942450965,0.9333001942439285,1.8054511775489579e-12
+loose,Glycerophospholipid metabolism,80,0,2,78,36.04269763158843,36.042697631590755,-9.305953993582636e-14
+loose,"Glycine, serine and threonine metabolism",47,1,0,46,1083.7217295240978,1003.1062770443881,0.11151989449849883
+loose,Glycolysis / Gluconeogenesis,32,0,0,32,6935.038382651775,6800.807385287154,0.028197835415464313
+loose,Glycosphingolipid biosynthesis-ganglio series,26,0,1,25,0.0,0.0,0.0
+loose,Glycosphingolipid biosynthesis-globo series,8,0,0,8,0.0,0.0,0.0
+loose,Glycosphingolipid biosynthesis-lacto and neolacto series,39,0,0,39,0.0,0.0,0.0
+loose,Glycosphingolipid metabolism,15,0,0,15,0.0,0.0,0.0
+loose,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,26,0,0,26,0.0,0.0,0.0
+loose,Glyoxylate and dicarboxylate metabolism,1,0,0,1,0.0,0.0,0.0
+loose,Heme degradation,2,0,1,1,0.0,0.0,0.0
+loose,Heparan sulfate degradation,3,0,0,3,0.0,0.0,0.0
+loose,Histidine metabolism,10,0,0,10,0.0,0.0,0.0
+loose,Inositol phosphate metabolism,75,0,0,75,0.0,0.0,0.0
+loose,Isolated,15,0,0,15,0.0,0.0,0.0
+loose,Keratan sulfate biosynthesis,59,0,0,59,0.0,0.0,0.0
+loose,Keratan sulfate degradation,23,0,0,23,0.0,0.0,0.0
+loose,Leukotriene metabolism,46,5,0,41,0.04146432270677393,0.04146432270556936,4.191138997675293e-11
+loose,Linoleate metabolism,10,0,0,10,0.0,0.0,0.0
+loose,Lipoic acid metabolism,2,0,0,2,0.0,0.0,0.0
+loose,Lysine metabolism,32,5,0,27,0.0,1.7411259792323695e-16,-2.511913598404591e-07
+loose,Metabolism of other amino acids,12,2,0,10,0.0,0.0,0.0
+loose,Miscellaneous,27,0,0,27,203.63825950386078,42.36433664947402,2.2650864557234707
+loose,N-glycan metabolism,60,0,0,60,0.0,1.0391409798883832e-13,-0.00014990856517525225
+loose,Nicotinate and nicotinamide metabolism,34,0,0,34,0.36197059633222606,0.5300283732013664,-0.5501970812983823
+loose,Nucleotide metabolism,102,0,1,101,1052.1030346670898,27.46113270803227,5.259741052901084
+loose,O-glycan metabolism,11,0,0,11,0.0,0.0,0.0
+loose,Omega-3 fatty acid metabolism,53,0,0,53,0.0,0.0,0.0
+loose,Omega-6 fatty acid metabolism,38,0,0,38,0.0,3.736246280444981e-15,-5.3902539105421915e-06
+loose,Oxidative phosphorylation,9,0,0,9,2515.99744056694,2498.6835911747016,0.00996223040044516
+loose,Pantothenate and CoA metabolism,20,0,0,20,0.0,2.269998965375175e-29,0.0
+loose,Pentose and glucuronate interconversions,13,0,0,13,0.018448789442253834,0.018448789442253827,6.406853007629834e-16
+loose,Pentose phosphate pathway,23,0,0,23,5972.333610463384,4996.654201520159,0.257332377312677
+loose,Peptide metabolism,121,0,0,121,196.11844524940128,192.733292694257,0.02511942576528744
+loose,Phenylalanine metabolism,3,0,0,3,0.0,0.0,0.0
+loose,"Phenylalanine, tyrosine and tryptophan biosynthesis",75,2,3,70,39.31954843992889,39.12935211572965,0.006995530323608907
+loose,Phosphatidylinositol phosphate metabolism,6,0,0,6,0.0,0.0,0.0
+loose,Pool reactions,12,0,0,12,0.0,1.1675769626390568e-12,-0.001683474891741302
+loose,Porphyrin metabolism,17,0,0,17,500.00000000000006,500.00000000000006,0.0
+loose,Propanoate metabolism,20,0,0,20,0.0,0.0,0.0
+loose,Prostaglandin biosynthesis,23,0,0,23,449.8133201725219,304.9474130292864,0.560765906704049
+loose,Protein assembly,9,0,0,9,0.0,0.0,0.0
+loose,Protein degradation,15,0,0,15,0.0,0.0,0.0
+loose,Protein modification,6,0,0,6,0.0,0.0,0.0
+loose,Purine metabolism,81,2,0,79,1444.6336646702282,1498.8717786307157,-0.05317327747093634
+loose,Pyrimidine metabolism,62,1,0,61,1171.2816673698046,1998.3476052081144,-0.7707195025965832
+loose,Pyruvate metabolism,24,0,0,24,441.67892791334737,161.16106627971192,1.454494748547211
+loose,ROS detoxification,8,0,0,8,643.5927307209259,512.9881529499693,0.32722252280635933
+loose,Retinol metabolism,55,1,0,54,0.17132241047852995,0.14921594799902924,0.1993121425905108
+loose,Riboflavin metabolism,5,0,0,5,0.007379515776901532,0.007379515776901529,6.406853007629834e-16
+loose,Serotonin and melatonin biosynthesis,8,0,0,8,0.0,0.0,0.0
+loose,Sphingolipid metabolism,71,0,0,71,10.083894410130647,10.08389441012792,3.901773481646042e-13
+loose,Starch and sucrose metabolism,35,0,0,35,0.0,0.0,0.0
+loose,Steroid metabolism,36,3,0,33,0.0,0.0,0.0
+loose,Sulfur metabolism,10,0,0,10,0.0,0.0,0.0
+loose,Terpenoid backbone biosynthesis,9,0,0,9,0.0,0.0,0.0
+loose,Thiamine metabolism,7,0,0,7,0.0036897578884507666,0.0036897578884507658,3.203426503814917e-16
+loose,Transport reactions,2325,169,33,2123,22820.022826638313,21584.594484400917,0.08029824598752087
+loose,Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,32,3,0,29,1597.3094479412457,1704.0469601530235,-0.09332125972050251
+loose,Tryptophan metabolism,9,0,0,9,620.2368331028033,354.08294983163233,0.8087318284672861
+loose,Tyrosine metabolism,28,0,3,25,0.0,0.0,0.0
+loose,Ubiquinone synthesis,2,0,0,2,0.0,0.0,0.0
+loose,Urea cycle,1,0,0,1,0.0,0.0,0.0
+loose,"Valine, leucine, and isoleucine metabolism",38,0,0,38,0.0664156419921138,0.0,25.985019746283594
+loose,Vitamin A metabolism,2,0,0,2,0.0,0.0,0.0
+loose,Vitamin B12 metabolism,3,0,0,3,0.007379515776901534,0.0073795157769015315,6.406853007629834e-16
+loose,Vitamin B2 metabolism,1,0,0,1,0.0,0.0,0.0
+loose,Vitamin B6 metabolism,11,0,0,11,0.0,0.0,0.0
+loose,Vitamin D metabolism,13,2,2,9,0.025828305219155367,0.02582830521915536,3.203426503814917e-16
+loose,Vitamin E metabolism,32,1,0,31,0.0553463683267615,0.0553463683267615,0.0
+loose,Xenobiotics metabolism,83,0,0,83,0.0,4.670307850556229e-16,-6.737828401291025e-07

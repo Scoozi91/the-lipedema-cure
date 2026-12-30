@@ -28,6 +28,16 @@ exist, so it should be the *platform* that B and C screen against rather than th
 
 ## Route A — Break the self-reinforcing stromal loop
 
+
+> **An independent line arrives at the same node.** This route proposes
+> **eganelisib (IPI-549, PI3Kγ)** on mechanistic grounds. Separately, screening the
+> whole LINCS L1000 corpus for compounds that reduce fibrosis gene expression in
+> **adipose-derived stem cells** puts the PI3K inhibitor **GDC-0941 (pictilisib)**
+> near the top (selectivity +4.02, reproducible across doses, not cytotoxic) —
+> reasoning that shares nothing with the argument below
+> ([repurposing](../analysis/repurposing/README.md)). Two unrelated lines pointing at
+> PI3K is the strongest convergence in this repo. It is still only transcriptional,
+> in 2D, in cells from people without lipedema.
 ### The mechanistic bet
 
 Lipedema is **maintained**, regardless of how it started, by a closed loop in the affected depot:

@@ -1,0 +1,9 @@
+prediction,eflux_direction,eflux_survived_floor_sweep,strict_femoral_only,strict_abdominal_only,strict_p,strict_flux_log2fc,default_femoral_only,default_abdominal_only,default_p,default_flux_log2fc,loose_femoral_only,loose_abdominal_only,loose_p,loose_flux_log2fc,structural_direction_consistent,min_p,SURVIVES
+Fatty acid biosynthesis,up,True,0,2,0.19218980339497613,,0,0,,,0,0,,-28.15053902547025,False,0.19218980339497613,False
+Glycolysis / Gluconeogenesis,up,True,0,0,,,1,0,1.0,,0,0,,0.028197835415464313,True,1.0,False
+ROS detoxification,up,True,0,0,,,0,0,,,0,0,,0.32722252280635933,False,,False
+Fatty acid oxidation,down,False,3,1,0.6347516040318123,,0,0,,,0,0,,1.2811382276464292,False,0.6347516040318123,False
+Oxidative phosphorylation,down,False,0,1,0.4389312977099237,,1,0,1.0,,0,0,,0.00996223040044516,False,0.4389312977099237,False
+Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,down,False,1,2,0.5845100124466687,,0,0,,,3,0,1.0,-0.09332125972050251,False,0.5845100124466687,False
+Carnitine shuttle (mitochondrial),down,False,0,1,0.4389312977099237,,0,0,,,0,0,,0.7655888784114472,True,0.4389312977099237,False
+Pentose phosphate pathway,up,False,0,0,,,0,0,,,0,0,,0.257332377312677,False,,False

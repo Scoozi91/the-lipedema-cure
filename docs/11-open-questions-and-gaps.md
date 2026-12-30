@@ -104,6 +104,15 @@ between onset and first measurement.
 | 3 | **ASC adipogenic capacity** | Impeded (Bauer 2019, PMID 31461015) **vs** increased (Al-Ghadban 2020, PMID 32059474) **vs** no difference (Ernst 2023, PMID 36912938) | **Protocol heterogeneity.** No standardised ASC protocol exists. Requires a multi-site standardisation exercise, not a new finding |
 | 4 | **VEGF-C direction** | Serum **raised** (Felmerer 2020, PMID 32616854) **vs** thigh tissue **lowered** (Cifarelli 2025) | Compartment difference, possibly real and informative. VEGF-C bridges the lymphatic and metabolic hypotheses, so this matters more than its citation count suggests |
 
+> **Settled as far as expression data can settle it.** The depot model was rebuilt
+> without the hand-tuned floor, by extraction rather than bound-scaling
+> ([results](../models/depot-gem/NO-FLOOR-RESULTS.md)). The two depots' networks
+> come out 96% identical and OXPHOS flux differs by log2FC **+0.010** — i.e. not at
+> all. The earlier conclusion was that this contradiction is "probably not
+> resolvable from expression data"; it is **not** resolvable from expression data.
+> Settling it requires respirometry (Seahorse or Oroboros) on paired depot
+> biopsies, not another re-analysis.
+
 **The pattern is unmistakable: three of the four dissolve once stage and depot are specified.**
 A stage-stratified, depot-paired multi-omics study is the highest-value descriptive experiment
 remaining in lipedema.

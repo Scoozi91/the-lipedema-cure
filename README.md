@@ -49,7 +49,16 @@ mechanistic or translational infrastructure.
 | [10 — Clinical trials landscape](docs/10-clinical-trials.md) | All 93 registered studies, analysed |
 | [11 — Open questions & gaps](docs/11-open-questions-and-gaps.md) | **What a cure effort must close** |
 | [12 — Cure strategy](docs/12-cure-strategy.md) | A concrete, staged research programme derived from the gaps |
+| **[13 — Three routes to a cure](docs/13-three-routes-to-a-cure.md)** | **Three distinct bets, with each one's falsifying experiment, cost and timeline** |
+| [14 — Modelling & testing stack](docs/14-modelling-and-testing-stack.md) | What can be tested in silico now, what needs tissue, and how to validate without an animal model |
+| [15 — What I need from you](docs/15-what-i-need-from-you.md) | The specific files, datasets and introductions that unblock the work |
 | [Bibliography](docs/bibliography.md) | Full citations (authors, title, journal, year, DOI, PMID) |
+
+## Original analysis in this repo
+
+| Analysis | Finding |
+|---|---|
+| **[Depot-paired differential expression](analysis/depot-paired/README.md)** | Re-analysis of GSE274137 — affected (femoral) vs spared (abdominal) adipose in the same lipedema patients. **Aromatase (CYP19A1) is ~2.2-fold higher in the affected depot with estrogen signalling output (GREB1) raised in step; PI3Kγ is elevated; "M1" and "M2" macrophage markers rise together; a glycosaminoglycan-remodelling program sits where the tissue sodium accumulates.** Reproducible from public data with the scripts provided |
 
 ---
 

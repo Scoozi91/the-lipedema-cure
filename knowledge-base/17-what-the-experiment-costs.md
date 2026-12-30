@@ -119,18 +119,33 @@ and authorship.
 
 Three named, non-speculative targets, in order:
 
-1. **Rebecca Abbott (Rutgers)** — senior author of the 2026 Frontiers review of
-   in vitro lipedema models (PMID 42093722), and her group built the **silk
-   adipose scaffold that keeps all four adipose cell types alive and metabolically
-   active for three months** (Abbott 2016). She is on record wanting lipedema
-   applications for it. Best single fit in the world for this experiment.
-2. **Sara Al-Ghadban** — the only group that has published **lipedema ASC
-   spheroids** (2020b, 2024), including the 2D-versus-3D estrogen reversal. Has the
-   exact assay and the exact cells.
-3. **The Strohmeier / Salzburg group** — produced the CDH5 endothelial barrier
-   result (2022) that
+> **Corrected December 2026.** An earlier version of this list named "Rebecca
+> Abbott (Rutgers)" and "the Strohmeier / Salzburg group". Both were wrong. The
+> names and institutions below were checked against the lab's own page and against
+> the affiliations printed on the paper. Getting a prospective collaborator's name
+> and university wrong in the first line is the one error that guarantees no reply.
+
+1. **Prof. Rosalyn D. Abbott** — Departments of Biomedical Engineering and
+   Materials Science & Engineering, **Carnegie Mellon University**
+   ([lab page](https://www.cmu.edu/bme/abbott-lab/index.html)). Senior author of
+   the 2026 Frontiers review of in vitro lipedema models (PMID 42093722), and her
+   group built the **silk adipose scaffold that keeps all four adipose cell types
+   alive and metabolically active for three months** (Abbott 2016). Best single
+   fit in the world for this experiment.
+2. **Sara Al-Ghadban, PhD** — Senior Research Scientist, Department of Plastic
+   Surgery, Maxillofacial & Oral Health, **University of Virginia**
+   ([profile](https://med.virginia.edu/plastic-surgery-and-oral-health/research-activities/basic-science-research-program-scott-hollenbeck-md/laboratory-scientist/)).
+   The only group that has published **lipedema ASC spheroids** (2020b, 2024),
+   including the 2D-versus-3D estrogen reversal. Has the exact assay and the
+   exact cells — lipedema donors, not generic ASCs.
+3. **Dr Eleni Priglinger** (corresponding author) and **Karin Strohmeier** (first
+   author) — **Ludwig Boltzmann Institute for Traumatology in cooperation with the
+   AUVA, Vienna**, and the Austrian Cluster for Tissue Regeneration, with
+   co-authors at the University of Applied Sciences Upper Austria (Linz) and the
+   Austrian Center for Lipedema. Produced the CDH5 endothelial barrier result
+   (2022) that
    [Route A](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop)
-   rests on.
+   rests on. **Not Salzburg**, as this chapter previously said.
 
 What to send is **not** a request. It is the protocol in section 1, the
 [LINCS analysis](../findings/drug-repurposing.md) with its caveats intact, and
@@ -194,22 +209,36 @@ bottleneck. Most unsolicited research approaches fail because they ask for
 something; this one arrives with the analysis done, the costs worked out, and its
 own weaknesses listed.
 
-**(b) ~$200 — ask the patients whether the answer is already known.**
+**(b) Not ~$200, and not by you — propose the statin question to the people who
+already run this survey.**
+
+> **Corrected December 2026.** This section previously said a statin survey would
+> cost "about $200 and some time", citing the 2026 GLP-1 lipedema survey
+> (PMID 42656629) as precedent for an individual running one. Checking the
+> authorship of that paper: **every author is affiliated to the Lipedema
+> Foundation**. It is not a precedent for an individual. It is evidence that an
+> organisation already runs this exact design, with 2,852 respondents and the
+> ethics apparatus in place. Two costs were also missing — an ethics review, which
+> an unaffiliated person must buy from an independent board for more than the
+> survey costs, and electronic PROMIS administration, which is
+> [fee-exempt for non-profits and not for individuals](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).
+> **The right move is to hand a drafted instrument to the Foundation, not to
+> field it.**
 
 Our top candidate is **pravastatin**. A substantial fraction of women with
 lipedema are over 50 and some are **already taking statins** for ordinary
 cardiovascular reasons. That is an accidental natural experiment sitting in the
 patient population, and nobody has looked at it.
 
-A structured survey through the lipedema patient organisations — statin use, which
-statin, duration, and symptom course — costs essentially a survey platform
-subscription and some time. **The field already accepts this design**: a
-large patient survey of GLP-1 use in lipedema was published in *Obesity Pillars*
-in 2026 (PMID 42656629), and [15](15-what-i-need-from-you.md) notes recruitment is
-not this field's bottleneck.
+A structured survey — statin use, which statin, duration, and symptom course —
+is cheap to design and the field already accepts the design: the GLP-1 survey
+above drew 2,852 respondents using PROMIS Global-10 and a three-way exposure
+stratification, and [15](15-what-i-need-from-you.md) notes recruitment is not this
+field's bottleneck. What is not cheap is the apparatus around it, which is why any
+instrument should be written to be handed over rather than hosted.
 
 - If women on long-term statins report no difference in course, **pravastatin
-  dies for $200 instead of $40,000.**
+  dies for the price of a questionnaire instead of $40,000.**
 - If they report a difference, that is the single strongest argument available for
   funding the real experiment — and it is the kind of result that makes a lab
   return your email.

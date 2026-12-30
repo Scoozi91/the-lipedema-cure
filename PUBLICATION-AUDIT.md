@@ -95,7 +95,7 @@ All four items below have been settled.
    recorded in section 2, which is stated as an inference.
 2. ✅ **Santella 2026** — **removed and linked instead**, so that everything in
    `literature/papers/` is CC BY and reusable on one set of terms.
-3. ⚠️ **Git history rewritten — but see the caveat.** The removed files were not
+3. ✅ **Git history rewritten, and republished from a clean repository.** The removed files were not
    merely deleted from the working tree; the commits themselves were rewritten
    with `git filter-repo`, verified by searching every blob in the rewritten
    history. **A clone of this repository does not contain them.**
@@ -109,12 +109,16 @@ All four items below have been settled.
    pre-rewrite commit and the 1.38 MB abstract-bearing corpus blob were both still
    retrievable from the GitHub API by their SHAs.
 
-   **Therefore the history rewrite alone is not sufficient** if the objective is
-   that the removed material be genuinely unobtainable from a public repository.
-   The reliable remedy is to push this rewritten history to a **new, empty
-   repository** that has never contained the removed objects, and publish that
-   one. GitHub Support can also be asked to remove cached views, but a fresh
-   repository is the option that does not depend on anyone else acting.
+   **Therefore the history rewrite alone was not sufficient**, and this is how it
+   was resolved: the rewritten history was pushed to a **new, empty repository**
+   that has never contained the removed objects, and that repository is the one
+   published. The original was renamed and kept private as an archive. Verified
+   after publication: the pre-rewrite commit SHAs and the abstract-bearing corpus
+   blob all return 404 here.
+
+   If you are doing something similar, note that a force-push is not a deletion,
+   and GitHub does not pretend otherwise — the documentation says so plainly. A
+   fresh repository is the only remedy that does not depend on anyone else acting.
 
    Note that the material in question is journal abstracts and public GEO data,
    not credentials or personal data — the consequence of a stale object surviving

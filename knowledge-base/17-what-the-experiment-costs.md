@@ -125,9 +125,13 @@ Three named, non-speculative targets, in order:
 > the affiliations printed on the paper. Getting a prospective collaborator's name
 > and university wrong in the first line is the one error that guarantees no reply.
 
-1. **Prof. Rosalyn D. Abbott** — Departments of Biomedical Engineering and
-   Materials Science & Engineering, **Carnegie Mellon University**
-   ([lab page](https://www.cmu.edu/bme/abbott-lab/index.html)). Senior author of
+1. **Prof. Rosalyn D. Abbott** — Associate Professor of **Biomedical Engineering,
+   Carnegie Mellon University**, with a **courtesy** appointment in Materials
+   Science and Engineering ([faculty
+   page](https://bme.engineering.cmu.edu/directory/bios/abbott-rosalyn.html),
+   [lab page](https://www.cmu.edu/bme/abbott-lab/index.html)). An earlier version
+   of this line gave the two as joint departments; PubMed lists the primary
+   appointment only. Senior author of
    the 2026 Frontiers review of in vitro lipedema models (PMID 42093722), and her
    group built the **silk-fibroin adipose scaffold that sustains lipid-laden cells
    from liquefied human adipose tissue for more than three months**, with

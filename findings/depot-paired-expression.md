@@ -138,6 +138,17 @@ lipedema"*.
 
 ## 1. The estrogen engine is switched on in the affected depot
 
+> 🛑 **This section is retracted. Do not read it as a live result.** Every gene in
+> it moves the same way in women without lipedema: aromatase (CYP19A1) is
+> significantly raised in gluteofemoral fat in the ten control women too
+> (+0.68, p = 0.004), and the estrogen-response gene GREB1 has a *larger* gradient
+> in controls (+1.24) than in lipedema (+0.78). The numbers below are a
+> description of normal leg-fat biology, not of lipedema. See
+> [the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no).
+> The intracrine-estrogen hypothesis itself is untouched — it is still plausible
+> and still untested — but it has to be tested on tissue steroid concentrations
+> against matched controls, not on depot expression.
+
 | Gene | log2FC pre | p pre | log2FC post | p post | What it is |
 |---|---|---|---|---|---|
 | **CYP19A1** | **+1.13** | **<0.0001** | **+1.23** | **0.0038** | **Aromatase** — converts androgens to estrogens |
@@ -151,10 +162,12 @@ Critically, **GREB1 moves in the same direction** — so this is not just enzyme
 **estrogen signalling output**. ESR1 and PGR fall, which is the expected receptor downregulation
 under chronic ligand excess.
 
-**This is the first direct transcriptional support for the intracrine local-hyperestrogenism model**
+~~**This is the first direct transcriptional support for the intracrine local-hyperestrogenism model**
 in [05 §5.2](../knowledge-base/05-hormones.md#52-the-intracrine--local-hyperestrogenism-model), a model
 that chapter describes as never having been tested directly. It was testable in public data all
-along.
+along.~~ **Withdrawn.** It was not support for the model: the same gradient is
+present in control women, and on GREB1 it is larger in them. The paragraph is
+struck through rather than deleted so the mistake stays on the record.
 
 **But:** aromatase is known to be higher in gluteofemoral than abdominal fat in healthy women too.
 The question this cannot answer is whether the *gradient* is steeper in lipedema. That needs
@@ -176,6 +189,15 @@ depot of the same patients, in vivo.** That is independent human corroboration o
 different cohort, by a different method, and it was sitting unanalysed.
 
 ## 3. Total macrophage content rises — which dissolves the M1-vs-M2 contradiction
+
+> 🛑 **Retracted as a lipedema finding.** In the ten control women every marker
+> below moves the same way, and the canonical "M2" markers move *further*:
+> CD163 +0.83 (p = 0.018) against +0.41 here, MRC1 +0.62 against +0.41,
+> CSF1R +0.53 against +0.25, ITGAX +0.74 against +0.92, TREM2 +0.52, MARCO +0.51.
+> Macrophage content rises in gluteofemoral fat in women without lipedema too
+> ([the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+> The methodological point — that the marker panel a study picks decides whether it
+> reports "M1" or "M2" — stands on its own logic, not on this data.
 
 | Gene | log2FC pre | p pre | log2FC post | p post | Conventional label |
 |---|---|---|---|---|---|
@@ -205,6 +227,18 @@ in a second cohort.
 
 ## 4. A fibrotic and glycosaminoglycan-remodelling program
 
+> ⚠️ **Partly survives the control test, partly not.** The three
+> glycosaminoglycan enzymes are the only part of this analysis that is not simply
+> depot biology: in the ten control women HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here.
+> **CCN2 is not** — controls give +0.64, so the core pro-fibrotic effector is
+> leg-fat biology. And HS3ST2 fails a second test: its per-patient depot shift
+> correlates at r = +0.58 with the myeloid composition shift
+> ([the composition test](control-tests-and-retractions.md#2-does-anything-survive-as-lipedema-specific-almost-certainly-not--and-i-can-show-why)),
+> so part of what looks like GAG remodelling is cases containing immune cells the
+> control adipocyte preparation does not. Read the sodium bridge below as a
+> hypothesis worth testing on matched whole tissue, not as an established result.
+
 | Gene | log2FC pre | p pre | log2FC post | p post | Note |
 |---|---|---|---|---|---|
 | **CCN2** (CTGF) | **+0.99** | 0.0017 | **+1.05** | **0.0002** | Core pro-fibrotic effector |
@@ -233,6 +267,14 @@ macrophage activation here, it is not through the textbook TonEBP route. Worth k
 designing the experiment.
 
 ## 5. The lymphatic/VEGF-C axis, replicated
+
+> 🛑 **Retracted as a lipedema finding.** The control women give VEGFC −0.72
+> (p = 0.005) against −0.66 here and FLT4 −0.52 against −0.50 — identical to two
+> decimal places, with LYVE1 +0.43 and PDPN +0.41 also up in them
+> ([the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+> Lower tissue VEGF-C with more lymphatic endothelium is normal gluteofemoral fat.
+> It does not sharpen the serum-versus-tissue VEGF-C contradiction, because the
+> tissue side of that contradiction is not specific to the disease.
 
 | Gene | log2FC pre | p pre | log2FC post | p post |
 |---|---|---|---|---|
@@ -264,12 +306,26 @@ loss-of-function variant hypothesis in
 transcriptionally active and depot-differential, which makes independent replication more worth
 doing, not less.
 
+> 🛑 **The depot-differential part is retracted.** The control women match to two
+> decimal places: AKR1C1 +0.26 against +0.29, AKR1C2 +0.23 against +0.23,
+> AKR1C3 +0.23 against +0.20
+> ([the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+> The locus is depot-differential in any woman, so this says nothing either way
+> about the variant hypothesis — which remains open on its own evidence.
+
 ## 7. Other notable hits
+
+> ⚠️ **Control contrast for this list.** SCN7A −0.61, PLA2G2A +1.18 (p = 0.013),
+> PLIN1 −0.24, and the Wnt modulators SFRP1 −1.05, DKK2 −1.31, RSPO3 −1.39 all move
+> the same way in the ten control women, so they are depot biology like ADRB1 and the
+> HOX code. SCUBE1 is the one hit here with no control signal at all (0.00).
+> TRPV4 was not measurable in the control dataset, so it is untested either way.
 
 - **SCN7A is DOWN** (−0.70, p=0.009; −0.83, p=0.012) in the affected depot. Streubel MK et al.
   (*Plast Reconstr Surg Glob Open* 2024, PMID 39525887) reported SCN7A among upregulated genes in
-  lipedema SAT. **Direct conflict**, and worth resolving since SCN7A is a sodium-channel family
-  member in a disease defined partly by tissue sodium.
+  lipedema SAT. ~~**Direct conflict**~~ — **not a conflict about lipedema.** SCN7A is
+  −0.61 in control women too, so this is the leg-fat gradient; a disagreement with
+  Streubel would have to be settled on case-versus-control tissue, not on depot.
 - **TRPV4 up** at baseline (+0.38, p=0.0025) — the lymphatic-muscle mechanosensor from
   [07 §7.2](../knowledge-base/07-models-and-experimental-systems.md#72-borrowed-mouse-evidence-not-lipedema-models),
   previously supported only by a preprint in non-lipedema tissue.

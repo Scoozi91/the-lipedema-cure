@@ -31,6 +31,7 @@ decisions about anyone's treatment.
 |---|---|
 | **The whole project in one document, read start to finish** | **[SYNTHESIS.md](SYNTHESIS.md)** |
 | **What is established, refuted and open** | **[findings/](findings/)** |
+| Experiments we think someone should run, and why | [proposed-experiments/](proposed-experiments/) |
 | The literature, chapter by chapter | [knowledge-base/](knowledge-base/) |
 | Every paper and trial we could find | [literature/](literature/) |
 | How to get the raw data | [data-raw/](data-raw/) |
@@ -38,12 +39,16 @@ decisions about anyone's treatment.
 | The code that produced all of it | [methods/](methods/) |
 | A survey anyone may run, drafted and unfielded | [outreach/](outreach/) |
 
-### The six sections
+### The sections
 
 ```
 SYNTHESIS.md      One standalone paper: what we found, what we concluded, the
                   experiment we want to run, and what either outcome teaches
 findings/         What we concluded, what we retracted, and what is still open
+proposed-experiments/
+                  Speculative, and labelled as such: 17 experiments nobody has
+                  run, each with what it would settle, what would count as
+                  failure, what it cannot establish, and what it would cost
 knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,
                   genetics, hormones, treatment, trials, gaps, strategy, costs
 literature/       810 PubMed records, 93 registered trials, and the papers and
@@ -145,6 +150,28 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   argument for it. The experiment is specified and costed at ~$8,300 in
   consumables.
   → [knowledge-base/17-what-the-experiment-costs.md](knowledge-base/17-what-the-experiment-costs.md)
+- **Why does conservative therapy help, when it helps?** Only one mechanism
+  connects any conservative therapy to a measured abnormality in lipedema tissue:
+  **sodium.** Manual lymphatic drainage (n=15) and multimodal physical therapy
+  (n=5) both lowered skin and subcutaneous sodium on ²³Na MRI while pain fell, and
+  the sodium store is kept by **macrophages** via TonEBP→VEGF-C — a direct link
+  between the field's two best-replicated tissue findings that **nobody has tested
+  in lipedema.** Meanwhile **no** conservative-therapy study in lipedema has ever
+  measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
+  records on whole-body vibration in lipedema and **zero** on hyaluronan.
+  → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
+- **Is the sodium result solid?** The case–control elevation is — three cohorts,
+  regional (calf yes, forearm no, brain no), correlated with stage at ρ = 0.82.
+  **The therapy effect is not yet**: the published MLD change is **2.9 mmol/L**
+  against a published reproducibility limit of **3.82 mmol/L** for the same
+  tissue, and after exercise the ²³Na signal moves 34% with no change in sodium
+  content at all. **Sodium has never been measured chemically in lipedema
+  tissue**, in a disease that removes litres of it in theatre. Our own depot data
+  shows no osmotic-response programme, but puts the rate-limiting
+  glycosaminoglycan enzyme **XYLT1 up** and **VEGFC down** in the affected depot
+  — **both equally so in women without lipedema**, which makes the leg a
+  constitutionally low-clearance, high-store depot rather than a diseased one.
+  → [findings/the-sodium-observation.md](findings/the-sodium-observation.md)
 
 ---
 

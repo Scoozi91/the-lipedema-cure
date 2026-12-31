@@ -1,0 +1,14 @@
+therapy,regex,records_with_keyword_in_title,share_of_corpus_pct,example_pmids
+whole-body vibration / vibration plate,vibrat,0,0.0,
+"compression (garment, bandage, pneumatic)",compress,24,2.96,12822730;18581957;22716023;25334082;27169339;29951853;31166780;32271105
+manual lymphatic drainage / decongestive therapy,lymphatic drainage|lymph drainage|decongest,12,1.48,18581957;19306662;29847188;33124947;33297826;33798399;33900827;34717741
+exercise / training / physical activity / aquatic,exercis|training|physical activity|aquatic,16,1.98,33297826;34748408;37416684;37629361;38394133;38958868;39063608;39598145
+diet / nutrition / ketogenic / carbohydrate,diet|ketog|nutrition|carbohydrate,35,4.32,33303304;33504026;33958571;34947933;35949278;36035515;36479502;37299581
+liposuction / surgery,liposuction|lipectomy|surg,118,14.57,15197463;17241565;18663515;20467389;21166777;21629090;21824127;23494094
+extracorporeal shockwave therapy,shock ?wave|eswt,7,0.86,16403988;38019876;40391527;42109195;42785926;42886234;42933366
+kinesio taping,taping|kinesio,2,0.25,38019876;40660631
+low-level laser,laser,1,0.12,24489474
+sauna / hyperthermia / cryotherapy,sauna|hyperthermi|cryo,0,0.0,
+massage (named as such),massage,1,0.12,39063608
+dry brushing,brushing,0,0.0,
+rebounding / trampoline,rebound|trampolin,0,0.0,

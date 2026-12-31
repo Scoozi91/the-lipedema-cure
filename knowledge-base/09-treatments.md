@@ -246,11 +246,26 @@ base is thin. LIPLEG puts its 12-month pain-response rate, after run-in failure,
 | **Exercise consensus** | Italian SISMeS–SIF position (Annunziata G et al., *Curr Obes Rep* 2024, doi:10.1007/s13679-024-00579-8, PMID 38958868) | Guideline |
 | **Endurance training** | NTNU RCTs: NCT05488977, NCT06558851 | Ongoing |
 
-**The MLB/sodium result deserves emphasis.** If manual lymphatic drainage works by shifting
+**A second, independent sodium result.** Donahue PMC, Crescenzi R, Petersen KJ et al., *Lymphat Res
+Biol* 2022, doi:10.1089/lrb.2021.0039, PMID 34748408 — five women with stage 1–2 lipedema, nine
+visits of multimodal physical therapy (manual therapy, compression, exercise, education) over six
+weeks, with ²³Na MRI before and after: pain VAS Cohen's d **−2.5**, leg skin sodium d **−1.2**, SAT
+sodium d **−0.9**. **[L4]** — n=5 and single-arm, but a different group, protocol and timescale from
+Nöll, moving the same biomarker in the same direction.
+
+**The MLD/sodium result deserves emphasis.** If manual lymphatic drainage works by shifting
 interstitial sodium rather than lymph, then (a) the mechanism of conservative therapy has been
 misattributed for decades, (b) sodium is a modifiable target, and (c) dietary sodium restriction —
 never trialled in lipedema — becomes an obvious, near-zero-cost intervention to test alongside the
 carbohydrate-restriction finding in §9.3.
+
+**Mechanism, therapy by therapy, is treated separately.** What each conservative therapy is proposed
+to do at the tissue level, which of those proposals touch this repository's own findings on fibrosis,
+sodium and macrophages, and what has never been measured at all — including whole-body vibration,
+which has **no** lipedema studies of any kind — is in
+[findings/why-current-treatments-help.md](../findings/why-current-treatments-help.md), together with
+the randomised evidence from lymphedema that the hands in "manual lymphatic drainage" are probably
+not the active component.
 
 ---
 

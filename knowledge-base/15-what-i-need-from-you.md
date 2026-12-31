@@ -176,7 +176,8 @@ So you don't waste money:
 - **Compute.** Tier 0 fits comfortably in this container.
 - **Most raw data.** GEO, SRA, PRIDE, ClinicalTrials.gov and PubMed are all directly reachable now.
 - **Textbooks or review articles.** The corpus in this repo is more current than any textbook —
-  over half the literature is three years old.
+  46% of the indexed literature (377 of 810 records) was published in the last three years,
+  and 56% in the last four ([00 §corpus](00-method-and-corpus.md)).
 - **Sci-Hub or equivalent.** Covered above.
 
 ---

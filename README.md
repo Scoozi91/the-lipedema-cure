@@ -49,8 +49,10 @@ proposed-experiments/
                   Speculative, and labelled as such: 17 experiments nobody has
                   run, each with what it would settle, what would count as
                   failure, what it cannot establish, and what it would cost
-knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,
-                  genetics, hormones, treatment, trials, gaps, strategy, costs
+knowledge-base/   21 referenced chapters: definition, epidemiology, mechanism,
+                  genetics, hormones, treatment, trials, gaps, strategy, costs,
+                  musculoskeletal burden, related adipose disorders, and what
+                  patients themselves report
 literature/       810 PubMed records, 93 registered trials, and the papers and
                   supplements whose licences permit redistribution
 data-raw/         Accession numbers and fetch scripts. No bulk data is rehosted

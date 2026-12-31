@@ -44,7 +44,7 @@ treatment of the disease (Podda 2026 [1]). Of the 810 PubMed records we indexed,
 ([§3.1](#31-the-corpus)).
 
 We assembled the published corpus (810 indexed PubMed records, 93 registered
-trials) into 18 referenced chapters, then re-analysed the public molecular data to
+trials) into 21 referenced chapters, then re-analysed the public molecular data to
 test what could be tested without a laboratory. Six analyses were run. This is
 what came out:
 

@@ -23,6 +23,7 @@ full technical detail, what we concluded, and the experiment we want to run — 
 | [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
 | [Targeting the fibrotic matrix](targeting-the-fibrotic-matrix.md) | **No usable address exists.** The leg-fat gradient is HOX genes, ~2-fold at best; FAP is flat, and the one surface candidate died under composition correction | [`methods/depot-surfaceome`](../methods/depot-surfaceome/) | [`depot-surfaceome`](../data-processed/depot-surfaceome/) |
 | [Why current treatments help](why-current-treatments-help.md) | **One real bridge: sodium.** Hands-on therapy moves tissue sodium in lipedema twice over; nothing in conservative care has been shown to change fibrosis or macrophages, and whole-body vibration has **zero** lipedema evidence | [`methods/conservative-coverage`](../methods/conservative-coverage/) | [`conservative-coverage`](../data-processed/conservative-coverage/) |
+| [The sodium observation, examined](the-sodium-observation.md) | **The case–control elevation stands; the therapy effect does not yet.** The MLD change is smaller than the only published reproducibility limit for skin sodium, the TonEBP→VEGF-C axis is a mouse chain with human fragments, and sodium has never been measured chemically in lipedema tissue | [`methods/sodium-handling`](../methods/sodium-handling/) | [`sodium-handling`](../data-processed/sodium-handling/) |
 
 ---
 

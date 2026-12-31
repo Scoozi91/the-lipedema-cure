@@ -19,7 +19,7 @@ another depot or a dish.
 
 | Claim | Verdict |
 |---|---|
-| A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Yes — sodium, twice.** MLD (n=15, PMID 42909292) and multimodal physical therapy (n=5, PMID 34748408) both lowered skin and SAT sodium on ²³Na MRI while pain fell |
+| A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Reported twice, and weaker than it looks.** MLD (n=15, PMID 42909292) and multimodal physical therapy (n=5, PMID 34748408) both lowered skin and SAT sodium on ²³Na MRI while pain fell — but the MLD change (2.9 mmol/L) is **smaller than the only published reproducibility limit** for skin sodium (3.82 mmol/L). Examined in full in [the-sodium-observation](the-sodium-observation.md) |
 | A conservative therapy has been shown to reduce fibrosis or collagen in lipedema | **No.** Not once. No conservative-therapy study in lipedema has ever taken a biopsy |
 | A conservative therapy has been shown to change macrophage phenotype in lipedema | **No.** Not once, by any route |
 | Compression's benefit in lipedema rests on randomised evidence | **Partly.** Three small randomised trials, all with exercise or compression in both arms; the largest effect comes from an industry-linked device trial |
@@ -327,6 +327,12 @@ descending order of how well they hold.
 
 ### 3.1 Sodium — the one real bridge, and it is two-way
 
+> **This section has its own page.** How skin sodium is measured, how
+> reproducible ²³Na MRI is, whether the therapy effects clear that bar, what the
+> TonEBP→VEGF-C axis rests on in humans, and what our own data says about
+> sodium handling in the affected depot:
+> **[the-sodium-observation.md](the-sodium-observation.md)**.
+
 The lipedema sodium phenotype is the field's strongest quantitative
 imaging–symptom link: tissue sodium is elevated in skin and SAT
 (Crescenzi R et al., *Obesity* 2018, PMID 29280322), the elevation is **regional**
@@ -366,11 +372,17 @@ contradiction: Cifarelli found **lower** VEGFC in thigh tissue while Felmerer
 found **higher** serum VEGF-C
 ([11 §11.2](../knowledge-base/11-open-questions-and-gaps.md#112-the-four-direct-contradictions)).
 On the Machnik model, low tissue VEGFC in a sodium-loaded depot is exactly the
-lesion that would *allow* sodium to accumulate — a failure of the local
-macrophage buffering response rather than its activation. That is a specific,
-falsifiable reading of an existing contradiction, and it is new as far as we can
-establish: we can find no paper testing TonEBP/NFAT5 or the macrophage–VEGF-C
-axis in lipedema tissue.
+lesion that would *allow* sodium to accumulate. We can find no paper testing
+TonEBP/NFAT5 or the macrophage–VEGF-C axis in lipedema tissue.
+
+> **Corrected after testing it on our own data.** The first version of this page
+> read that as a lipedema-specific *failure* of macrophage buffering. **It is
+> not.** `VEGFC` is down in the affected depot (−0.65, FDR 0.020) **and down by
+> the same amount in women without lipedema** (−0.72, p = 0.005). Low VEGF-C in
+> leg fat is normal gluteofemoral biology, which turns the hypothesis into a
+> *positional* one — the leg may simply be the depot with the least electrolyte
+> clearance capacity in everyone — and takes it out of this page.
+> → [the-sodium-observation §5](the-sodium-observation.md#5-our-own-data-is-there-a-sodium-handling-programme-in-the-affected-depot)
 
 **What the therapies do to this axis.**
 
@@ -424,6 +436,14 @@ Wolf 2022 PMID 36605202 and Kruppa 2023, more M1-like in Cifarelli 2025
 PMID 39652636), and the most parsimonious reconciliation is stage
 ([11 §11.2](../knowledge-base/11-open-questions-and-gaps.md#112-the-four-direct-contradictions)).
 
+**The macrophage half of this page rests entirely on published histology and
+cytometry, not on anything this repository has computed.** Our own paired-depot
+data cannot speak to polarity: in the same femoral-vs-abdominal contrast,
+**CD163 rises *more* in women without lipedema (+0.83, p = 0.018) than in
+patients (+0.41, p = 0.030)**, and every myeloid marker in the panel behaves as
+the known +8.1-percentage-point myeloid composition shift predicts
+([the-sodium-observation §5](the-sodium-observation.md#5-our-own-data-is-there-a-sodium-handling-programme-in-the-affected-depot)).
+
 No conservative therapy has been shown to change macrophage phenotype in
 lipedema, by any method. The available threads are the sodium–TonEBP–VEGF-C axis
 in §3.1 (which is about macrophages, and is the strongest), Piezo1-mediated
@@ -467,15 +487,15 @@ already been demonstrated in another disease by a randomised trial
 (PMID 35435017), and it tests the mechanism shared by the two conservative
 therapies with the most interesting results.
 
-**P3 — Lipedema tissue shows a failed macrophage sodium-buffering response.**
-*Test:* stain paired thigh/abdomen biopsies for TonEBP/NFAT5 nuclear
-localisation in CD68⁺/CD163⁺ cells, and measure tissue VEGF-C protein, against
-measured tissue sodium in the same patients. *Falsified if* TonEBP localisation
-and VEGF-C are the same in both depots, or scale **up** with tissue sodium as the
-hypertension model would predict in healthy buffering. *Predicted:* the affected
-depot shows high sodium with **blunted** TonEBP→VEGF-C output — which would
-reconcile the Cifarelli/Felmerer VEGF-C contradiction and make the axis a drug
-target. *Cost tier:* immunohistochemistry on existing banked tissue.
+**P3 — The macrophage sodium-buffering axis differs between the affected and
+spared depot.** *Test:* stain paired thigh/abdomen biopsies for TonEBP/NFAT5
+nuclear localisation in CD68⁺/CD163⁺ cells, and measure tissue VEGF-C protein,
+against measured tissue sodium in the same patients — **in women with and without
+lipedema**, because the transcript-level difference is present in both
+(§3.1). *Falsified if* nuclear TonEBP and VEGF-C protein do not differ by depot
+once controls are included. *Cost tier:* immunohistochemistry on existing banked
+tissue. Sharpened, with four further predictions, in
+[the-sodium-observation §6](the-sodium-observation.md#6-what-follows-as-predictions).
 
 **P4 — Conservative therapy does not change fibrosis on any timescale patients
 actually receive.** *Test:* shear-wave elastography (already validated against

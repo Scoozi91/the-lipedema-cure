@@ -152,6 +152,18 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
   records on whole-body vibration in lipedema and **zero** on hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
+- **Is the sodium result solid?** The case–control elevation is — three cohorts,
+  regional (calf yes, forearm no, brain no), correlated with stage at ρ = 0.82.
+  **The therapy effect is not yet**: the published MLD change is **2.9 mmol/L**
+  against a published reproducibility limit of **3.82 mmol/L** for the same
+  tissue, and after exercise the ²³Na signal moves 34% with no change in sodium
+  content at all. **Sodium has never been measured chemically in lipedema
+  tissue**, in a disease that removes litres of it in theatre. Our own depot data
+  shows no osmotic-response programme, but puts the rate-limiting
+  glycosaminoglycan enzyme **XYLT1 up** and **VEGFC down** in the affected depot
+  — **both equally so in women without lipedema**, which makes the leg a
+  constitutionally low-clearance, high-store depot rather than a diseased one.
+  → [findings/the-sodium-observation.md](findings/the-sodium-observation.md)
 
 ---
 

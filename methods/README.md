@@ -31,6 +31,7 @@ pip install numpy scipy pandas cobra h5py requests pypdf
 | [`lipleg-stage/`](lipleg-stage/) | Stage-stratified re-analysis of the LIPLEG randomised trial, from the published tables | [lipleg-by-stage](../findings/lipleg-by-stage.md) |
 | [`metabolic-model/`](metabolic-model/) | Genome-scale metabolic models of both depots. Includes FASTCORE on HiGHS, written here because tINIT needs MATLAB and CORDA on GLPK would not finish | [metabolic-model](../findings/metabolic-model.md) |
 | [`repurposing/`](repurposing/) | LINCS L1000 screen against the defensible phenotypes, with a cytotoxicity control | [drug-repurposing](../findings/drug-repurposing.md) |
+| [`sodium-handling/`](sodium-handling/) | Tests a pre-specified 67-gene sodium-handling, osmotic-response and glycosaminoglycan panel in the paired depot contrast, joined to the control cohort | [the-sodium-observation](../findings/the-sodium-observation.md) |
 | [`conservative-coverage/`](conservative-coverage/) | Counts how much of the 810-record corpus names each conservative therapy in its title — the basis for the claim that some popular therapies are absent from the literature entirely | [why-current-treatments-help](../findings/why-current-treatments-help.md) |
 | [`bibliography/`](bibliography/) | Rebuilds `knowledge-base/bibliography.md` from the PMIDs cited across the knowledge base. Metadata never comes from memory | — |
 

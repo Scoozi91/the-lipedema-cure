@@ -64,9 +64,17 @@ default medium.
 | Carnitine shuttle | down | ❌ | ❌ |
 | Pentose phosphate pathway | up | ❌ | ❌ |
 
-**Zero of eight.** Not one subsystem is over-represented among the reactions that
-only one depot's transcriptome supports, at any threshold, at anything
-approaching significance. The flux contrasts at the loose threshold are
+**Zero of eight.** Not one of **the eight predicted subsystems** is over-represented
+among the reactions that only one depot's transcriptome supports, at any threshold,
+at anything approaching significance — the smallest *p* across the eight is 0.19.
+Other subsystems do clear *p* < 0.05 in `nofloor_structural_enrichment.csv`: at the
+strict threshold, bile acid biosynthesis (20 femoral-only vs 1 abdominal-only,
+OR 16.7, *p* = 1.4×10⁻⁴), vitamin E metabolism (0 vs 12, *p* = 4.3×10⁻⁵),
+transport (*p* = 7.9×10⁻⁴), exchange/demand and arachidonic acid metabolism; at the
+loose threshold, transport, tyrosine and glycerophospholipid metabolism. **None of
+these is interpreted as biology** — they do not hold across thresholds, they were
+not predicted, and the transport row below shows how FASTCORE produces them. They
+are listed so that "zero of eight" is not read as "nothing came up significant". The flux contrasts at the loose threshold are
 negligible: glycolysis log2FC **+0.028**, OXPHOS **+0.010**, TCA **−0.093**.
 Biomass flux comes out **identical to thirteen decimal places** in both depots
 (89.12458667755466 vs 89.12458667755476).

@@ -91,7 +91,7 @@ study.
 ## Honest limitations
 
 1. **n = 9 patients, no control depot pairs.** Compare with the
-   [refutation](depot-paired-expression.md#-result-retracted--the-control-comparison-refutes-the-headline-finding)
+   [refutation](depot-paired-expression.md#-result-retracted--confirmed-against-a-proper-control-cohort)
    of the companion expression analysis: without controls, a depot comparison recovers positional
    identity (r = 0.929 against control women). **The same caveat applies here and has not been
    discharged.** Running this model on control paired depots is the obvious next step and is blocked

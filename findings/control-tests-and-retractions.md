@@ -93,8 +93,11 @@ gene, 469 candidates. `Suppl_TableS2.csv` holds 919 variant rows across 51 inher
 | Mean \|interaction\| (lipedema minus control depot effect) | **0.191 vs background 0.193** — indistinguishable |
 
 **No enrichment.** Of the 14 Morgan genes that are depot-differential, **10 show the same effect in
-control women**. The 4 that are flat in controls — TTL, RBMX, RRP7A, MAN1A1 — have effect sizes of
-0.15–0.20 log2 units and no plausible mechanism. The largest-effect Morgan genes (UNC5C −2.29,
+control women**. The 4 that are flat in controls (ctrl *p* > 0.1, the criterion in
+`cross_morgan.py`) are **TTL (+0.20), HMCN2 (+0.79), RBMX (−0.16) and RRP7A (−0.15)**. Three of the
+four move by less than 0.2 log2 units; HMCN2 is the only one with a real effect size, and it is
+also the only one of the four with a HIGH-impact variant — but there is no plausible mechanism for
+a depot-restricted effect, and `ctrl_p = 0.103` is flat only just. The largest-effect Morgan genes (UNC5C −2.29,
 APOB −1.94, NWD2 −1.38, PCLO −1.24) are all **equally depot-differential in controls**.
 
 Morgan's three reported GO enrichments barely touch the expressed transcriptome: *vasopressin

@@ -1,6 +1,6 @@
 # 10 — Clinical Trials
 
-Source data: `data/clinicaltrials_lipedema.csv` — the complete ClinicalTrials.gov registry for
+Source data: [`literature/clinicaltrials-lipedema.csv`](../literature/clinicaltrials-lipedema.csv) — the complete ClinicalTrials.gov registry for
 lipedema, retrieved via API v2 (`query.cond=lipedema`), **93 studies**, sorted by start date.
 
 ---

@@ -55,7 +55,7 @@ Kruppa et al. 2023, the best-designed human tissue study in the field.
 → https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143448
 Isolated adipocytes from abdominal and gluteofemoral fat in premenopausal women **without lipedema**.
 Today a related control dataset **refuted the headline finding of my own analysis** — see
-[the retraction](../findings/depot-paired-expression.md#-result-retracted--the-control-comparison-refutes-the-headline-finding).
+[the retraction](../findings/depot-paired-expression.md#-result-retracted--confirmed-against-a-proper-control-cohort).
 This one is whole adipocytes rather than cultured stem cells, so it is a closer comparison and would
 sharpen the test. The `.xlsx` files may download fine from the GEO page in a browser even though the
 FTP path blocks me.

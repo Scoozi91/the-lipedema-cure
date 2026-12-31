@@ -14,7 +14,7 @@
 > six 2D papers, 3D work from a single group — the review itself states no count)
 > and adds a finding that constrains every assay we might design: **estrogen responses in lipedema
 > ASCs are absent or reversed between 2D and 3D culture**. Digested in
-> [16 §2d](16-models-to-build-or-adopt.md#2d-the-review-that-maps-this-whole-landscape).
+> [16 §2c](16-models-to-build-or-adopt.md#2c-the-review-that-maps-this-whole-landscape).
 
 ## 7.1 Why the absence of a model is decisive
 

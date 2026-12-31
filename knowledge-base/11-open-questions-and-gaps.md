@@ -156,7 +156,8 @@ Things widely stated in reviews and guidelines that no primary data support.
 - **Commercial conflict contaminating the genetics literature** — patent filings covering lipedema
   genetic testing, disclosed only by post-publication correction
   ([04 §4.3](04-genetics.md#-the-conflict-of-interest)).
-- **>50% of all lipedema literature was published in the last three years.** Any model or clinician
+- **46% of all indexed lipedema literature was published in the last three years, 56% in the last four**
+  ([00](00-method-and-corpus.md#search-strategy)). Any model or clinician
   relying on older knowledge is substantially out of date
   ([00](00-method-and-corpus.md)).
 

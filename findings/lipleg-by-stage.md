@@ -21,9 +21,9 @@ appendix, both in [`literature/`](../literature/). Reproduce with `python3 -I st
 | Stage | Liposuction | Conservative | OR (95% CI) |
 |---|---|---|---|
 | **I** | 61/90 (**67.8%**) | 4/42 (9.5%) | 20.0 (6.5–61.3) |
-| **II** | 69/95 (**72.6%**) | 3/45 (6.7%) | 37.2 (10.6–130.4) |
+| **II** | 69/95 (**72.6%**) | 3/45 (6.7%) | 37.2 (10.6–130.3) |
 | **III** | 60/93 (**64.5%**) | 3/45 (6.7%) | 25.5 (7.3–88.5) |
-| **Total** | 190/278 (68.3%) | 10/132 (7.6%) | **26.3 (13.2–52.6)** |
+| **Total** | 190/278 (68.3%) | 10/132 (7.6%) | **26.3 (13.2–52.6)** — our crude OR from these counts; the paper reports **26.2 (13.1–52.5)** |
 
 - **Woolf test for homogeneity of odds ratios: χ² = 0.52, df = 2, p = 0.770.** No evidence whatever
   that the treatment effect differs by stage.
@@ -39,16 +39,20 @@ liposuction "can be considered in patients at all stages", and that is exactly w
 
 This is the part that matters and that a forest plot of odds ratios conceals completely.
 
-| Stage | Baseline pain | Pain at 12 months | Change | Treatment difference (95% CI) |
-|---|---|---|---|---|
-| **I** | 5.5 | **1.8** | −3.7 | −4.24 (−4.99 to −3.49) |
-| **II** | 6.4 | 2.7 | −3.7 | −3.85 (−4.58 to −3.12) |
-| **III** | 6.8 | **3.1** | −3.7 | −3.98 (−4.87 to −3.09) |
+| Stage | Baseline pain | Pain at 12 months | Change (descriptive) | Change (MMRM) | Treatment difference (95% CI) |
+|---|---|---|---|---|---|
+| **I** | 5.5 | **1.8** | −3.87 | −3.76 | −4.24 (−4.99 to −3.49) |
+| **II** | 6.4 | 2.7 | −3.69 | −3.68 | −3.85 (−4.58 to −3.12) |
+| **III** | 6.8 | **3.1** | −3.67 | −3.41 | −3.98 (−4.87 to −3.09) |
 
-MMRM estimated marginal means at 12 months: **1.85 / 2.37 / 2.92**.
+MMRM estimated marginal means at 12 months: **1.85 / 2.37 / 2.92**; all-stage mean change −3.74.
 
-- **The pain reduction is constant to one decimal place: −3.7 points at every stage.**
-- **The pain patients are left with is not: 1.8 at stage I, 3.1 at stage III.**
+- **The pain reduction is near-constant: −3.87 / −3.69 / −3.67 descriptively (spread 0.2), and
+  −3.76 / −3.68 / −3.41 in the MMRM — where stage III gets the smallest reduction, not the
+  largest.** An earlier version of this table printed "−3.7" in all three rows, which rounded two
+  of the trial's three figures wrongly.
+- **The pain patients are left with is not near-constant: 1.8 at stage I, 3.1 at stage III**
+  (MMRM 1.85 vs 2.92).
 
 The reason is simply that stage I patients start lower (5.5 vs 6.8). Liposuction subtracts a roughly
 fixed amount of pain; where you finish depends on where you started.
@@ -135,5 +139,5 @@ vs late vs conservative) is the only study in the world positioned to answer it*
 evidence it is the single most important trial currently running in lipedema.
 
 A secondary conclusion worth carrying into any future trial design: **because the pain reduction is
-a near-constant 3.7 points regardless of stage, the primary endpoint should be residual pain, not
-pain reduction.** Reduction is insensitive to exactly the thing we want to detect.
+near-constant at roughly 3.7 points regardless of stage, the primary endpoint should be residual
+pain, not pain reduction.** Reduction is insensitive to exactly the thing we want to detect.

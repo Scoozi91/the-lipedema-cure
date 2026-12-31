@@ -34,7 +34,8 @@ question. Two findings that are routinely conflated:
 
 - **The treatment effect does not vary by stage.** Odds ratios 20.0 / 37.2 / 25.5;
   Woolf homogeneity test **p = 0.770**; response rates 68 / 73 / 65%, χ² p = 0.484.
-  The pain *reduction* is a near-constant **−3.7 points at every stage**.
+  The pain *reduction* is near-constant at **−3.87 / −3.69 / −3.67 points across
+  stages I–III** (MMRM −3.76 / −3.68 / −3.41).
 - **Where patients end up does vary.** Residual pain **1.8/10 in stage I versus
   3.1/10 in stage III**, because stage I starts at 5.5 and stage III at 6.8.
   Stage III needed all four liposuctions far more often — **OR 4.4 (2.1–9.4),
@@ -83,7 +84,8 @@ to be tested on **tissue steroid concentrations against matched controls**.
 
 ### Our residual candidate gene list — retired as an artefact
 
-After the retraction a short list survived (PRG4, HS3ST2, COL5A1, ANGPTL8).
+After the retraction a short list survived, topped by **PRG4 (interaction +1.41),
+HS3ST2 (+1.00) and COL4A4 (+0.87)**.
 **30 of 40 candidates correlate at |r| > 0.5 with a non-adipocyte cell-composition
 shift**; 19 of 40 with myeloid content alone. PRG4 is r = +0.84 with myeloid
 markers. The list measures what cells are in the sample, not what the disease does.

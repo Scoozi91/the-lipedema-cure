@@ -2,22 +2,28 @@
 
 Direct answer to "can we build a model to test with, or use one someone else already built?"
 
-**Both, and we already did the first one.** A genome-scale metabolic model of lipedema adipose
-tissue is now built, running and robustness-tested in this repo
-([the depot metabolic model](../findings/metabolic-model-superseded-eflux.md)) — adopted base model, our own
-contextualisation, free tools, built in a session. What follows is what else is adoptable, what has
-to be built, and what needs a lab.
+**Both, and we already did the first one — then it failed its own re-test.** A genome-scale
+metabolic model of lipedema adipose tissue was built in this repo with an adopted base model, our
+own contextualisation and free tools. Rebuilt without the hand-tuned parameter the first version
+needed, **none of its eight predictions survives**
+([the rebuilt model](../findings/metabolic-model.md); the original is kept at
+[the E-Flux version](../findings/metabolic-model-superseded-eflux.md)). What follows is what else
+is adoptable, what has to be built, and what needs a lab.
 
 ---
 
-## 1. What we built today
+## 1. What we built, and what became of it
+
+> **Corrected December 2026.** This section originally reported the E-Flux model's "3 of 8
+> predictions robust: lipogenesis ↑, glycolysis ↑, ROS detoxification ↑". **Those three did not
+> survive the rebuild.** The table below is the current state.
 
 | | |
 |---|---|
-| **[Depot-contextualised GEM](../findings/metabolic-model-superseded-eflux.md)** | Human-GEM (12,677 reactions) + E-Flux constrained by the affected and spared depots of the same lipedema patients |
-| Result | 3 of 8 predictions robust: lipogenesis ↑, glycolysis ↑, ROS detoxification ↑. OXPHOS and TCA **not** robust |
-| Conclusion | The Straub/Santella OXPHOS contradiction is **probably not resolvable from expression data at all** — it needs respirometry. Worth knowing before someone spends three years on another omics study |
-| Cost | £0, one session, no licence |
+| **[Depot-contextualised GEM](../findings/metabolic-model.md)** | Human-GEM (12,677 reactions), contextualised to the affected and spared depots of the same lipedema patients — first with E-Flux, then rebuilt by FASTCORE model extraction with no numerical floor |
+| Result | **Zero of eight predictions survive**, including the three that survived the original floor sweep. At the loose threshold the two depots' networks are 96% identical (Jaccard 0.961) and biomass flux matches to thirteen decimal places |
+| Conclusion | The Straub/Santella OXPHOS contradiction is **not resolvable from expression data** — it needs respirometry. Worth knowing before someone spends three years on another omics study |
+| Cost | £0, two sessions, no licence |
 
 It also surfaced a methodological trap that would silently corrupt any flux analysis of this
 disease: resolving GPR `AND` as a strict minimum lets one missing subunit zero out cytochrome c
@@ -35,7 +41,7 @@ oxidase — **the exact pathway in dispute**.
 | **Recon3D** | The other major human reconstruction | Worth cross-checking results against — disagreements between reconstructions are informative |
 | **[Metabolic Atlas](https://metabolicatlas.org)** | Hosted GEMs incl. tissue-specific adipose models | Adopt rather than rebuild tissue models |
 | **tINIT / ftINIT** (RAVEN) | Algorithms that extract a tissue-specific model from a full GEM using expression | **Better than E-Flux** and the natural next step; MATLAB-centric, so needs porting or a MATLAB licence |
-| **LINCS / CMap** | ~1M transcriptional signatures of compound and genetic perturbations | ✅ Free. Query for compounds that reverse a lipedema signature. **Do this once we have a signature that survives controls** |
+| **LINCS / CMap** | ~1M transcriptional signatures of compound and genetic perturbations | ✅ Free, and **used** — as a target-direction query in relevant cell types, **not** as connectivity-map signature reversal ([the drug screen](../findings/drug-repurposing.md)). Signature reversal still waits on a lipedema signature that survives controls, and we do not have one |
 | **CIBERSORTx / MuSiC / BayesPrism** | Deconvolve bulk tissue into cell-type proportions | ✅ Free. Would separate "more macrophages" from "differently polarised macrophages" — but see the control caveat below |
 | **Human Adipose Cell Atlas / Tabula Sapiens** | Reference single-cell adipose data | ✅ Free; the reference needed for deconvolution |
 | **AlphaFold3 / Boltz** | Protein structure prediction | ✅ Free. Direct use: does AKR1C1 p.(Leu213Gln) plausibly break catalysis? Settles part of a conflicted claim without a cohort |
@@ -52,14 +58,14 @@ oxidase — **the exact pathway in dispute**.
 | **Depot-specific primary human preadipocytes** | Zen-Bio, Lonza, PromoCell — commercially available, **including subcutaneous vs visceral and some gluteofemoral** | **Lets us run depot-specific experiments without recruiting anyone.** Directly relevant given what the control analysis showed |
 | **HUVEC / HDMEC + transwell or ECIS** | Lonza, PromoCell; ECIS instrument from Applied Biophysics | The hardware for the [endothelial barrier assay](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop) — the one transferable lipedema phenotype. **Off-the-shelf** |
 | **THP-1 / primary monocyte-derived macrophages** | ATCC | For the macrophage co-culture arm |
-| **WAT-on-a-chip** | Rogal et al. 2022 — fully autologous, human, **immunocompetent** white-adipose-tissue chip, "mix-and-match" SVF components under microfluidic flow | **The closest existing thing to a lipedema model.** Couples adipocytes, endothelium, immune cells and flow — every element of the stromal loop. Named as the leading platform by the 2026 Frontiers review. Adopt, do not build |
+| **WAT-on-a-chip** | Rogal et al. 2022 — fully autologous, human, **immunocompetent** white-adipose-tissue chip, "mix-and-match" SVF components under microfluidic flow | **The closest existing thing to a lipedema model.** Couples adipocytes, endothelium, immune cells and flow — every element of the stromal loop. The 2026 Frontiers review calls it "an important development" and says applying tissue-on-chip to lipedema "remains a frontier for the field"; viability was shown over 12 days. Adopt, do not build |
 | **Silk-fibroin adipose scaffolds** | Abbott et al. 2016 (*Adv Healthc Mater* 5:1667–77, PMID 27197588) — seeded with liquefied human adipose tissue, so it carries the relevant cell types (adipocytes, pre-adipocytes, endothelial, smooth muscle). Lipid-laden cells sustained **>3 months**, with triglyceride content and glycerol secretion maintained to 3 months in the non-supplemented arm. Viability staining was at day 4, and DNA content fell significantly in the supplemented arm — this is not a demonstration that every cell type stays viable for 3 months | Silk is bioinert, so unlike collagen it does not inject its own signals. The only published system with a long enough window to watch a slow disease develop |
 | **SVF organoids with immune cells** | Taylor et al. 2020 — scaffold-free, ASCs plus macrophages **and mast cells**, tracks lipidomic shifts under LPS/IL-4 | Chronic low-grade inflammation is a hallmark of lipedema; this is the only platform that already contains the immune compartment |
 | **Other adipose-on-chip platforms** | Commercial: Emulate, Mimetas OrganoPlate, InSphero 3D InSight adipose | Off-the-shelf alternatives if the academic systems are not obtainable |
 | **Human adipose explant culture** | Standard protocol, no vendor needed | Nearest-term substitute for an animal ([14](14-modelling-and-testing-stack.md)) |
 | **ASC/SVF from liposuction aspirate** | The discarded tissue in [15](15-what-i-need-from-you.md) | Free input to all of the above |
 
-### 2d. The review that maps this whole landscape
+### 2c. The review that maps this whole landscape
 
 **Soni K, Abbott RD. "New Frontiers in modeling the lipedema microenvironment in vitro."
 *Front Cell Dev Biol* 2026;14:1816014. doi:10.3389/fcell.2026.1816014. PMID 42093722.
@@ -83,7 +89,9 @@ It did not exist when [07](07-models-and-experimental-systems.md) was written. W
   CYP19A1 and LIPE in healthy ones. **Sensitivities present in 3D are absent or reversed in 2D.**
   This is a direct warning about [the intracrine-estrogen route](13-three-routes-to-a-cure.md):
   any 2D screen we design could give the wrong sign.
-- **It corroborates Strohmeier's CDH5 finding independently** — the endothelial-barrier phenotype
+- **It restates the CDH5 finding in detail** — a secondary description of Strohmeier 2022 itself,
+  not independent corroboration of it (the review cites no second group for this result) — the
+  endothelial-barrier phenotype
   that [13 Route A](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop)
   rests on. Lipedema-SVF-conditioned media disrupts CD31/ZO-1 localisation, raises permeability
   and downregulates CDH5, while the *only* significant secreted-protein difference detected was a
@@ -98,7 +106,7 @@ It did not exist when [07](07-models-and-experimental-systems.md) was written. W
 **Action taken:** the systems it names are now in 2b above, and the dimensionality warning is a
 design constraint on any assay we propose.
 
-### 2e. Leads checked and rejected
+### 2d. Leads checked and rejected
 
 Claims that came in from an AI-generated tool list, verified one by one. Recording the misses as
 well as the hits, because the hit rate matters:
@@ -114,7 +122,7 @@ well as the hits, because the hit rate matters:
 review is a real find — but the list as given mixed a genuinely important paper with a chatbot
 study, a model registry with nothing relevant in it, and a tool that does not appear to exist.
 
-### 2c. What does **not** exist, anywhere
+### 2e. What does **not** exist, anywhere
 
 - **No animal model of lipedema.** Still true ([07](07-models-and-experimental-systems.md)).
 - **No lipedema cell line.**
@@ -129,7 +137,7 @@ study, a model registry with nothing relevant in it, and a tool that does not ap
 I ran the depot-paired expression analysis, found what looked like a strong result, then tested it
 against public control data and **it did not survive**: the depot effect in women *without* lipedema
 correlates with the lipedema depot effect at **r = 0.929**, with 89% directional agreement
-([full retraction](../findings/depot-paired-expression.md#-result-retracted--the-control-comparison-refutes-the-headline-finding)).
+([full retraction](../findings/depot-paired-expression.md#-result-retracted--confirmed-against-a-proper-control-cohort)).
 
 Three consequences for modelling:
 

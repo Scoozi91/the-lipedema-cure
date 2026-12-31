@@ -140,15 +140,20 @@ and hold patient-registry data.
 $800k paired-sequencing experiment, which is cheap, decisive and nobody has done — is a credible
 application. I can draft it.
 
-### 4. Twenty control women's paired femoral/abdominal biopsies
+### 4. Whole-tissue control paired femoral/abdominal biopsies
 
-Under $400k, and it is the **best value in this entire document.** It converts my whole depot-paired
-analysis from *"present in the diseased depot"* to *"specific to lipedema."* Every conclusion in
-[the depot analysis](../findings/depot-paired-expression.md) is currently gated on this one missing
-control group.
+> **Corrected December 2026.** This item previously asked for "twenty control women's paired
+> biopsies, under $400k", calling it the best value in the document. **It was wrong twice over.**
+> Paired-depot data from women without lipedema was already public and free (GSE143448,
+> GSE193812), and running that comparison is what *retracted* the depot finding this item was
+> meant to confirm. What is actually missing is narrower and cannot be bought for $400k's worth of
+> recruitment alone: **whole-tissue** paired-depot transcriptomes from women without lipedema,
+> prepared like GSE274137. The best public control is isolated adipocytes, which is the wrong
+> preparation, and that mismatch was enough to retire our residual candidate list
+> ([the control tests](../findings/control-tests-and-retractions.md)).
 
-Alternatively — and this is worth an email before spending anything — **this data may already
-exist.** Groups studying normal body-fat distribution have collected paired gluteofemoral and
+The ask is therefore for whole-tissue paired control material, or access to it — and it is worth an
+email before spending anything, because **this data may already exist.** Groups studying normal body-fat distribution have collected paired gluteofemoral and
 abdominal adipose from healthy women: **Fredrik Karpe and Katherine Pinnick (Oxford, Oxford
 Biobank)** and **Kalypso Karastergiou / Susan Fried (Boston/Mount Sinai)** are the names in that
 literature. A request to share paired-depot RNA-seq from control women costs one email and could

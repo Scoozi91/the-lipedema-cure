@@ -5,11 +5,20 @@ How we test things, given that **no animal model of lipedema exists**
 cells, and what needs people — and then the question of whether building an animal model is itself
 a route.
 
-The short version: **more is testable right now than the field behaves as though it is.** I proved
-that this afternoon by running the depot-paired analysis in
-[the depot analysis](../findings/depot-paired-expression.md) on public data and recovering a
-2.2-fold aromatase elevation in the affected depot — a direct test of a hypothesis the literature
-calls untested.
+> **Corrected December 2026.** This chapter was written before the control tests. Its original
+> opening cited the depot-paired analysis "recovering a 2.2-fold aromatase elevation in the
+> affected depot" as a direct test of the estrogen hypothesis. **That result has been retracted**:
+> against ten women without lipedema the same depot contrast correlates at *r* = 0.915 with 90%
+> directional agreement, and aromatase is significantly raised in gluteofemoral fat in controls too
+> ([control tests](../findings/control-tests-and-retractions.md)). Three other things below were
+> also superseded and are marked inline: the $400k control cohort (the data was already free in
+> GEO), the LINCS/CMap item (the screen was run, but **not** as signature reversal), and the
+> depot-paired row in the Tier 0 diagram.
+
+The short version: **more is testable right now than the field behaves as though it is** — the
+depot-paired analysis in [the depot analysis](../findings/depot-paired-expression.md) was run on
+public data in an afternoon, at no cost. What it taught us is in the correction above: the design
+needs control women, and without them it measures normal gluteofemoral fat biology.
 
 ---
 
@@ -25,7 +34,7 @@ calls untested.
 | **PRJNA940039** | **36 SRA runs** — sequencing arm of the same multi-omics study | ✅ Metadata reachable |
 | GWAS Catalog | Klimentidis 2023 (PMID 36385154), Grigoriadis 2022 (PMID 36227936) | ⚠️ Summary statistics may need an author request |
 | GTEx | Reference adipose expression (subcutaneous, visceral) | ✅ Open summary data; ⚠️ protected individual-level data needs an application |
-| ClinicalTrials.gov | All 93 lipedema studies | ✅ In repo: `data/clinicaltrials_lipedema.csv` |
+| ClinicalTrials.gov | All 93 lipedema studies | ✅ In repo: [`literature/clinicaltrials-lipedema.csv`](../literature/clinicaltrials-lipedema.csv) |
 | PubMed | 810-record corpus | ✅ In repo: `literature/pubmed-corpus.json` |
 
 **That is the entire public molecular data footprint of this disease: two GEO series, one
@@ -34,7 +43,9 @@ scarcity is itself the finding.
 
 ### What can be done with it immediately
 
-1. ✅ **Depot-paired differential expression** — done. 530 genes at FDR<0.05.
+1. ✅ **Depot-paired differential expression** — done. 530 genes at FDR<0.05. **Its headline
+   finding was then retracted against control women, and the residual candidate list retired as a
+   cell-composition artefact** ([control tests](../findings/control-tests-and-retractions.md)).
 2. **Re-analyse the Straub proteomics (PXD058489) against the Santella methylation and the GEO
    transcriptome**, stage-stratified. This directly tests the
    [metabolic trajectory hypothesis](11-open-questions-and-gaps.md#112-the-four-direct-contradictions)
@@ -56,9 +67,13 @@ scarcity is itself the finding.
    variant plausibly impairs catalysis. Free, and it partially de-risks a conflicted claim
    ([04 §4.3](04-genetics.md#43-the-akr1c-candidate-genes--and-a-serious-conflict-of-interest))
    without waiting for a replication cohort.
-7. **Drug repurposing against the depot-paired signature** — query LINCS/CMap for compounds whose
-   transcriptional signature opposes the affected-depot signature. Free, hypothesis-generating, and
-   a genuine shot at finding something nobody has considered.
+7. ~~**Drug repurposing against the depot-paired signature** — query LINCS/CMap for compounds whose
+   transcriptional signature opposes the affected-depot signature.~~ **Done differently, and
+   deliberately so.** Signature reversal was abandoned once the depot signature was retracted;
+   scoring compounds against a retracted signature produces a ranked list that looks authoritative
+   and means nothing. What was run instead is a target-direction query in relevant cell types
+   ([the drug screen](../findings/drug-repurposing.md)). **It is not a connectivity-map result and
+   should not be described as one.**
 
 **Tooling:** all free and all installable here — Python/numpy/scipy/pandas (already working),
 R/Bioconductor (DESeq2, limma, edgeR), Salmon/STAR, GATK/Mutect2, CIBERSORTx, scanpy, Boltz.
@@ -111,10 +126,17 @@ age, same everything — one depot diseased, one spared.** This is not an animal
 genuine causal-inference instrument, and it is the closest thing to a controlled experiment that
 human tissue permits.
 
-It is also almost unused. I used it this afternoon on public data and it produced the aromatase
-result. **Adding control women's paired depots turns it into a proper two-by-two design** (depot ×
-disease) that can separate lipedema-specific effects from normal gluteofemoral biology. That costs
-roughly $400k and is the best value in this entire document.
+It is also almost unused — and on its own it is not enough. Used on public data it produced the
+aromatase result, which then failed. **Adding control women's paired depots turns it into a proper
+two-by-two design** (depot × disease) that can separate lipedema-specific effects from normal
+gluteofemoral biology, and that two-by-two is what retracted our own finding.
+
+> **Corrected December 2026.** This paragraph previously costed the control arm at "roughly $400k"
+> and called it the best value in the document. That was wrong: paired-depot data from women
+> without lipedema is **already public and free** (GSE143448, GSE193812 and five others), and
+> `methods/depot-paired/control_comparison_v2.py` runs the comparison at no cost. The remaining
+> gap is not money — it is that no public control series uses **whole tissue** prepared like
+> GSE274137, and that dataset does not appear to exist.
 
 ### 2. Humanised xenograft (12–18 months to build)
 
@@ -186,11 +208,11 @@ For building it anyway, in this order:
 
 ```
 TIER 0  in silico, now, free
-   ├─ depot-paired DE ..................... ✅ DONE (aromatase +2.2x, PI3Kγ up)
+   ├─ depot-paired DE ..................... ✅ DONE -> RETRACTED on control test
    ├─ somatic hotspots in SRA RNA-seq ..... ← do next, free, partial test of Route C
    ├─ multi-omics stage trajectory ........ ← dissolves 3 of 4 contradictions
    ├─ cell-type deconvolution ............. ← settles M1/M2
-   ├─ LINCS/CMap repurposing .............. ← free shot at an unconsidered drug
+   ├─ LINCS target-direction screen ....... ✅ DONE (not CMap signature reversal)
    └─ AKR1C1 variant structure ............ ← de-risks a conflicted claim
             │  generates and ranks hypotheses; cannot prove specificity
             ▼
@@ -203,7 +225,7 @@ TIER 1  cells and tissue  ← NEEDS: tissue agreement + ethics + ~$3M
             │
             ▼
 TIER 2  validation without an animal
-   ├─ patient as own control (2x2 with controls) ... ← $400k, best value here
+   ├─ patient as own control (2x2 with controls) ... ✅ DONE, free, with public GEO controls
    ├─ humanised xenograft ......................... ← tissue-intrinsic vs systemic
    └─ mechanistic human trials with 23Na MRI + QST . ← the real substitute for a mouse
             │

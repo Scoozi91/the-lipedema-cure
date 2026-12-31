@@ -59,8 +59,9 @@ only dataset able to speak to the timing question. Full analysis:
 Two findings that are usually conflated:
 
 - **The treatment effect does not differ by stage.** Woolf homogeneity test χ² = 0.52, df = 2,
-  **p = 0.770**; response rates 68/73/65%, χ² p = 0.484. The pain *reduction* is a near-constant
-  **−3.7 points at every stage**. Liposuction is **not** more effective in early disease, and the
+  **p = 0.770**; response rates 68/73/65%, χ² p = 0.484. The pain *reduction* is near-constant at
+  **−3.87 / −3.69 / −3.67 points across stages I–III**. Liposuction is **not** more effective in
+  early disease, and the
   authors are right that it "can be considered in patients at all stages." `[L1]`
 - **But patients operated early end up better off and cost less to treat.** Residual pain 1.8 vs
   3.1 — most of the trial's own 2-point success unit — because stage I starts at 5.5 and stage III

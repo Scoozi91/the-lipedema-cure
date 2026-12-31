@@ -33,6 +33,7 @@ pip install numpy scipy pandas cobra h5py requests pypdf
 | [`repurposing/`](repurposing/) | LINCS L1000 screen against the defensible phenotypes, with a cytotoxicity control | [drug-repurposing](../findings/drug-repurposing.md) |
 | [`sodium-handling/`](sodium-handling/) | Tests a pre-specified 67-gene sodium-handling, osmotic-response and glycosaminoglycan panel in the paired depot contrast, joined to the control cohort | [the-sodium-observation](../findings/the-sodium-observation.md) |
 | [`conservative-coverage/`](conservative-coverage/) | Counts how much of the 810-record corpus names each conservative therapy in its title — the basis for the claim that some popular therapies are absent from the literature entirely | [why-current-treatments-help](../findings/why-current-treatments-help.md) |
+| [`control-contrast/`](control-contrast/) | A check, not an analysis: flags any gene-level claim in the repository stated without the control contrast beside it. Run it after any edit that adds one | [control-tests](../findings/control-tests-and-retractions.md) |
 | [`bibliography/`](bibliography/) | Rebuilds `knowledge-base/bibliography.md` from the PMIDs cited across the knowledge base. Metadata never comes from memory | — |
 
 ## Order of operations

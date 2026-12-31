@@ -5,6 +5,10 @@ the analysis that produced it and the code that can reproduce it.
 
 **Read the retractions first.** They are the most transferable thing here.
 
+For the whole project in a single narrative document — the field, these analyses in
+full technical detail, what we concluded, and the experiment we want to run — see
+[SYNTHESIS.md](../SYNTHESIS.md).
+
 ---
 
 ## The analyses

@@ -29,6 +29,7 @@ decisions about anyone's treatment.
 
 | If you want… | Go to |
 |---|---|
+| **The whole project in one document, read start to finish** | **[SYNTHESIS.md](SYNTHESIS.md)** |
 | **What is established, refuted and open** | **[findings/](findings/)** |
 | The literature, chapter by chapter | [knowledge-base/](knowledge-base/) |
 | Every paper and trial we could find | [literature/](literature/) |
@@ -40,6 +41,8 @@ decisions about anyone's treatment.
 ### The six sections
 
 ```
+SYNTHESIS.md      One standalone paper: what we found, what we concluded, the
+                  experiment we want to run, and what either outcome teaches
 findings/         What we concluded, what we retracted, and what is still open
 knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,
                   genetics, hormones, treatment, trials, gaps, strategy, costs

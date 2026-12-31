@@ -131,4 +131,24 @@ The published 530-gene and r = 0.915 figures are recomputed without those pairs.
 
 ## Deviations
 
-None yet.
+**Amendment 1, 2026-12-31, before any PRJEB94074 library was downloaded or
+quantified.** Reading the methods of the PRJEB94074 paper (Santella 2026, PMID 41580786)
+showed that it has **no site-matched control**. Table 1 gives the control tissue as
+abdomen (4) and breast (5) and the lipedema tissue as arm (6) and upper leg (6),
+while the public sample records call all eight sequenced samples "leg". The
+authors name this as a limitation. Consequently:
+
+- PRJEB94074 cannot replicate a thigh effect. The "same direction in PRJEB94074"
+  condition is dropped from the candidate rule; the value is still reported.
+- **S1 — Which sites were sequenced?** HOXC10, HOXC11 and HOTAIR mark the
+  lower limb and trunk below it; they are near zero in breast and arm fat. A
+  control sample with HOXC10 CPM < 1 is not leg fat, whatever its record says.
+- **S2 — Is the published lipedema signature a body-site signature?** Correlate the
+  PRJEB94074 lipedema-control difference with (a) the thigh-minus-abdomen difference in the
+  control women of PRJNA940039 and (b) the thigh lipedema-control difference there.
+  *A site artefact is supported if (a) is positive and exceeds (b).* All 35 distinct
+  4 v 4 relabellings give the null for (a).
+- **S3 — AKT1**, the paper's proposed target: thigh case-control and interaction in
+  PRJNA940039. *Negative if p >= 0.05; confidence intervals reported.*
+- T5 is reported for PRJEB94074 as planned, but its direction can no longer be read as
+  an effect of lipedema.

@@ -1,0 +1,51 @@
+project,run,subject,group,site,material,read_pairs
+PRJEB94074,ERR15309832,CTRL_rep1,control,leg,whole adipose,16417379
+PRJEB94074,ERR15309833,CTRL_rep2,control,leg,whole adipose,23691498
+PRJEB94074,ERR15309834,CTRL_rep3,control,leg,whole adipose,18032442
+PRJEB94074,ERR15309835,CTRL_rep4,control,leg,whole adipose,18230259
+PRJEB94074,ERR15309836,Lipedema_rep1,lipedema,leg,whole adipose,17155172
+PRJEB94074,ERR15309837,Lipedema_rep2,lipedema,leg,whole adipose,19613103
+PRJEB94074,ERR15309838,Lipedema_rep3,lipedema,leg,whole adipose,23234519
+PRJEB94074,ERR15309839,Lipedema_rep4,lipedema,leg,whole adipose,15331619
+PRJNA940039,SRR24035978,UA0391,lipedema,thigh,whole adipose,25677538
+PRJNA940039,SRR24035979,UA0391,lipedema,abdomen,whole adipose,23740949
+PRJNA940039,SRR24035980,UA0389,lipedema,thigh,whole adipose,23584829
+PRJNA940039,SRR24035981,UA0389,lipedema,abdomen,whole adipose,19915648
+PRJNA940039,SRR24035982,UA0334,lipedema,thigh,whole adipose,28050167
+PRJNA940039,SRR24035983,UA0334,lipedema,abdomen,whole adipose,27837767
+PRJNA940039,SRR24035984,UA0699,control,thigh,whole adipose,26919043
+PRJNA940039,SRR24035985,UA0699,control,abdomen,whole adipose,24249247
+PRJNA940039,SRR24035986,UA0698,control,thigh,whole adipose,28102482
+PRJNA940039,SRR24035987,UA0698,control,abdomen,whole adipose,26757213
+PRJNA940039,SRR24035988,UA0697,control,thigh,whole adipose,26763703
+PRJNA940039,SRR24035989,UA0697,control,abdomen,whole adipose,25194750
+PRJNA940039,SRR24035990,UA0216,lipedema,thigh,whole adipose,28082531
+PRJNA940039,SRR24035991,UA0670,control,thigh,whole adipose,21356936
+PRJNA940039,SRR24035992,UA0670,control,abdomen,whole adipose,21641711
+PRJNA940039,SRR24035993,UA0628,control,thigh,whole adipose,22537361
+PRJNA940039,SRR24035994,UA0628,control,abdomen,whole adipose,23733848
+PRJNA940039,SRR24035995,UA0627,control,thigh,whole adipose,25770764
+PRJNA940039,SRR24035996,UA0626,lipedema,thigh,whole adipose,23421421
+PRJNA940039,SRR24035997,UA0626,lipedema,abdomen,whole adipose,22814273
+PRJNA940039,SRR24035998,UA0624,lipedema,abdomen,whole adipose,29189062
+PRJNA940039,SRR24035999,UA0620,lipedema,thigh,whole adipose,23935442
+PRJNA940039,SRR24036000,UA0620,lipedema,abdomen,whole adipose,29524720
+PRJNA940039,SRR24036001,UA0216,lipedema,abdomen,whole adipose,25123482
+PRJNA940039,SRR24036002,UA0512,control,thigh,whole adipose,22558936
+PRJNA940039,SRR24036003,UA0512,control,abdomen,whole adipose,21684332
+PRJNA940039,SRR24036004,UA0469,lipedema,thigh,whole adipose,21536888
+PRJNA940039,SRR24036005,UA0469,lipedema,abdomen,whole adipose,22696317
+PRJNA940039,SRR24036006,UA0453,lipedema,thigh,whole adipose,21540658
+PRJNA940039,SRR24036007,UA0453,lipedema,abdomen,whole adipose,26107264
+PRJNA940039,SRR24036008,UA0427,lipedema,thigh,whole adipose,21153818
+PRJNA940039,SRR24036009,UA0414,lipedema,thigh,whole adipose,24956177
+PRJNA940039,SRR24036010,UA0414,lipedema,abdomen,whole adipose,23216828
+PRJNA940039,SRR24036011,UA0403,lipedema,thigh,whole adipose,24797331
+PRJNA940039,SRR24036012,UA0048,lipedema,thigh,whole adipose,26626742
+PRJNA940039,SRR24036013,UA0016,lipedema,thigh,whole adipose,25558279
+PRJNA946154,SRR23905308,L3,lipedema,,cultured stem cells,98761667
+PRJNA946154,SRR23905309,L2,lipedema,,cultured stem cells,88306638
+PRJNA946154,SRR23905310,L1,lipedema,,cultured stem cells,98973850
+PRJNA946154,SRR23905311,C3,control,,cultured stem cells,71921507
+PRJNA946154,SRR23905312,C2,control,,cultured stem cells,75078958
+PRJNA946154,SRR23905313,C1,control,,cultured stem cells,84869028

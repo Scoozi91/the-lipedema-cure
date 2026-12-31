@@ -58,7 +58,7 @@ treatment of the disease (Podda 2026 [1]). Of the 810 PubMed records we indexed,
 ([§3.1](#31-the-corpus)).
 
 We assembled the published corpus (810 indexed PubMed records, 93 registered
-trials) into 18 referenced chapters, then re-analysed the public molecular data to
+trials) into 21 referenced chapters, then re-analysed the public molecular data to
 test what could be tested without a laboratory. ~~Six analyses were run.~~
 **Ten analyses have now been run** — the six this paper was first written around,
 and four more the same evening, which are rows 7–10 below. **[C‑1]** This is
@@ -1493,6 +1493,8 @@ in its own row rather than edited away.
 | **C‑12** | 31 Dec 2026 | §2.2 | Factual fix | Wolf 2022 was described as PI3Kγ inhibition "in lipedema tissue *ex vivo*". The experiment applied IPI-549 to the stromal vascular fraction and read out lipid accumulation in adipose-derived stem cells differentiated in conditioned medium from it. Corrected in place | The paper's own abstract, [PMID 36605202](https://pubmed.ncbi.nlm.nih.gov/36605202/) |
 | **C‑13** | 31 Dec 2026 | §3.7, §10 | Addition | New resources and references added for the four later analyses: the adipose single-cell atlas, the NABA matrisome sets, the GTEx audit, the leg-muscle transcriptome atlas, and the ²³Na reproducibility and physical-therapy literature (refs 34–41). Every added reference was checked against PubMed on 31 December 2026 — title, journal, year and author order read off the record rather than from memory, which caught one wrong author list in the draft of this revision (ref 36) | PubMed E-utilities, 31 Dec 2026 |
 | **C‑14** | 31 Dec 2026 | §9 | Addition | Two limitations added: the composition correction has 6 residual degrees of freedom and a linear deconvolution does not split myeloid subtypes; and GTEx's subcutaneous adipose *is* leg fat, so it can test body-wide restriction and cannot serve as a control depot | [`methods/depot-surfaceome/`](methods/depot-surfaceome/) and GTEx's own sampling notes, asserted at run time by the script |
+
+| **C‑15** | 31 Dec 2026 | §1 | Factual fix | "18 referenced chapters" → **21**. A coverage audit of the repository against its own corpus found three areas it had never covered and added chapters on musculoskeletal burden and physical function, the rare-adipose-disorder family, and patient-reported experience and access. The analyses in this paper are unchanged by them | [`knowledge-base/18`](knowledge-base/18-musculoskeletal-and-physical-function.md), [`19`](knowledge-base/19-related-adipose-disorders.md), [`20`](knowledge-base/20-patient-experience-and-access.md) |
 
 ### 11.2 On names, and what was verified
 

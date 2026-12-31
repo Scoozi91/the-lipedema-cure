@@ -1,6 +1,6 @@
 # Knowledge base
 
-Eighteen referenced chapters covering everything published on lipedema, with every
+Twenty-one referenced chapters covering everything published on lipedema, with every
 claim carrying an evidence-strength tag (explained in the
 [root README](../README.md#how-to-read-the-evidence-markers)).
 
@@ -27,8 +27,24 @@ built and what the tags mean.
 | [15 — What would unblock this](15-what-i-need-from-you.md) | The specific files, datasets and introductions that are still missing |
 | [16 — Models: build or adopt](16-models-to-build-or-adopt.md) | Off-the-shelf systems, and the 2026 review that maps the whole in vitro landscape |
 | **[17 — What the experiment costs](17-what-the-experiment-costs.md)** | **The spheroid protocol at real catalogue prices, and what the three routes cost someone with no lab** |
+| **[18 — Musculoskeletal burden and physical function](18-musculoskeletal-and-physical-function.md)** | Strength, sarcopenia, balance and gait, tendons and joints — and how extra-adipose pain contaminates the field's primary endpoint |
+| **[19 — The rare adipose disorder family](19-related-adipose-disorders.md)** | Dercum's disease, multiple symmetric lipomatosis and the rest — the one member with a known cause, and what that cause rules in and out for lipedema |
+| **[20 — What patients report](20-patient-experience-and-access.md)** | The qualitative and psychosocial literature, stigma, access, and the only cost data that exists |
 | [Bibliography](bibliography.md) | Full citations. **Generated — do not hand-edit** |
 
 The bibliography is rebuilt from the corpus by
 [`methods/bibliography/build_bibliography.py`](../methods/bibliography/build_bibliography.py);
 metadata never comes from memory.
+
+## How chapters 18–20 were chosen
+
+They are not new topics picked by taste. Each was identified by a coverage audit
+of this knowledge base against its own corpus —
+[`methods/coverage-audit/topic_coverage.py`](../methods/coverage-audit/topic_coverage.py)
+— which counts, for each topic, how many corpus records name it in the title and
+how many of those records are cited anywhere in the prose. Several topics that
+looked thin from the outside (genetics, hormones, the pain mechanism, imaging,
+hypermobility) turned out to be well covered and were left alone. The three
+chapters above are the areas that were both substantially uncovered and large
+enough to be worth writing.
+

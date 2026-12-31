@@ -1,0 +1,29 @@
+topic,corpus_records,cited_in_prose,fraction_cited,regex
+imaging: lymphoscintigraphy / lymphography,18,2,0.111,lymphoscintigraph|lymphograph|indocyanine|near-infrared
+"body composition: DXA, bioimpedance",18,2,0.111,\bdxa\b|dexa|bioimped|bioelectric|body composition
+"imaging: MRI, including sodium MRI",7,1,0.143,\bmri\b|magnetic resonance|sodium imag
+liposuction and surgery,122,21,0.172,liposuction|lipectom|surg|operat
+Dercum / adiposis dolorosa,15,3,0.2,dercum|dolorosa|adiposis
+imaging: ultrasound,27,6,0.222,ultraso|sonograph|elastograph
+pain mechanism and sensory testing,13,3,0.231,nocicept|neuropath|sensory|hyperalges|allodyn|sensitiz|sensitis|pain mechanism|painDETECT
+"healthcare access, awareness, delay",29,8,0.276,awareness|misdiagnos|diagnostic delay|access|referral|health care|healthcare|self-management|self management
+men and boys,7,2,0.286,\bmale|\bmen\b|\bboys\b
+"depression, anxiety, mental health",13,4,0.308,depress|anxiet|mental health|psycholog|psychiatr|eating disorder
+quality of life instruments,51,16,0.314,quality of life|\bqol\b|health-related|questionnaire|patient-reported|patient reported
+conservative therapy and compression,39,13,0.333,compress|decongest|lymphatic drainage|physiotherap|rehabilit
+"joints, knee, arthritis, arthroplasty",8,3,0.375,\bknee|joint|arthriti|arthroplast|chondromalac|orthop
+other lipomatoses and lipodystrophy,7,3,0.429,lipomatos|lipodystroph|lipoma\b|lipomas\b
+adipose stem and progenitor cells,8,4,0.5,stem cell|progenitor|preadipocyt|stromal vascular|\bascs?\b
+physical function and capacity,7,4,0.571,physical function|physical capacit|physical activit|functional scale|walk
+"gait, balance, posture, biomechanics",5,3,0.6,gait|balance|postur|biomechanic|kinemat|plantar
+qualitative and lived experience,18,12,0.667,qualitative|experienc|interview|phenomenolog|focus group|lives
+"stigma, shame, weight bias",3,2,0.667,stigma|shame|bias|prejudic|discriminat
+hypermobility and connective tissue,3,2,0.667,hypermobil|ehlers|laxity|beighton|connective tissue
+genetics and heritability,18,13,0.722,genetic|genom|heritab|pedigree|variant|mutation|gwas|famil
+hormones and endocrine,18,13,0.722,hormon|estrogen|oestrogen|androgen|thyroid|puberty|menopaus
+"muscle, strength, sarcopenia",7,6,0.857,muscle|muscular|strength|sarcopeni|dynapeni
+multiple symmetric lipomatosis / Madelung,0,0,,symmetric(al)? lipomatosis|madelung|launois
+"cost, economics, reimbursement",3,3,1.0,\bcost|econom|reimburs|insuranc|burden of
+children and adolescents,6,6,1.0,child|adolescen|p(a)?ediatric|juvenil|young
+"pregnancy, postpartum, lactation",0,0,,pregnan|postpartum|post-partum|lactation|gestation
+whole-body vibration,0,0,,vibrat

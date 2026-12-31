@@ -70,13 +70,24 @@ original cause. That is the attraction: it is cause-agnostic.
   The PI3Kγ target still rests on the ex-vivo reversal above, which is unaffected.
 - **Capillary fragility exceeds BMI- and WHR-matched obesity** (Szolnoky G et al., *Lymphology*
   2017, PMID 30248725).
-- **Macrophage content is genuinely raised**, and the M1/M2 argument appears to be a marker-panel
-  artefact over a real increase (my analysis, §3).
+- ~~**Macrophage content is genuinely raised**, and the M1/M2 argument appears to be a marker-panel
+  artefact over a real increase (my analysis, §3).~~ **Withdrawn as support.** Macrophage
+  markers rise in the control women's gluteofemoral fat too, and CD163, MRC1 and CSF1R
+  rise *further* in them than in lipedema
+  ([the control tests](../findings/control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+  The marker-panel point still stands as a reading of the published disagreement;
+  it is not evidence from our data. Macrophage enrichment in lipedema against
+  *matched controls* rests on the published cohorts
+  ([03](03-pathophysiology.md#the-m2--cd163-position)), not on this analysis.
 - **Tissue sodium tracks pain (ρ=0.55) and stage (ρ=0.82)** and falls with manual lymphatic drainage
   alongside pain (Crescenzi R et al., PMID 29280322, 32270924; Nöll E et al., PMID 42909292).
 - **A glycosaminoglycan-remodelling program (HPSE, HAS2, HS3ST2) sits in the same depot as the
-  sodium**, which gives the sodium arm of the loop a molecular mechanism for the first time
-  (my analysis, §4).
+  sodium**, which gives the sodium arm of the loop a candidate molecular mechanism
+  (my analysis, §4). **This is the one part of that analysis that is not simply depot
+  biology** — in the ten control women HPSE is +0.19, HAS2 +0.03 and HS3ST2 +0.09, all
+  flat — but HS3ST2 then correlates at r = +0.58 with the myeloid composition shift, so
+  it needs matched whole tissue before it can be called a result
+  ([the control tests](../findings/control-tests-and-retractions.md)).
 
 ### The programme
 

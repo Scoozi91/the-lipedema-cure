@@ -1,0 +1,110 @@
+symbol,direction,lipedema_log2FC,lipedema_fdr,control_log2FC,control_p,min_abs_log2FC,fold_change_smaller_arm,mean_log2cpm,post_weight_loss_log2FC,myeloid_marker,description
+KLHDC7A,leg,1.598,0.0405,1.548,0.00203,1.548,2.92,3.08,1.414,,kelch domain containing 7A
+MYEOV,leg,1.438,0.0252,1.402,0.000103,1.402,2.64,5.05,1.316,,myeloma overexpressed
+CSMD1,leg,1.54,0.0242,1.385,0.00363,1.385,2.61,5.39,1.546,,CUB and Sushi multiple domains 1
+SCUBE1,leg,1.936,0.0297,1.247,0.00554,1.247,2.37,4.83,1.328,,"signal peptide, CUB domain and EGF like domain containing 1"
+PLA2G2A,leg,1.749,0.00575,1.176,0.0131,1.176,2.26,5.8,1.247,,phospholipase A2 group IIA
+PTGFR,leg,0.949,0.0217,0.96,0.0251,0.949,1.93,4.64,1.074,,prostaglandin F receptor
+CACNA2D1,leg,1.099,0.0183,0.882,0.0127,0.882,1.84,8.21,1.124,,calcium voltage-gated channel auxiliary subunit alpha2delta 1
+MSR1,leg,0.874,0.0297,0.98,0.0106,0.874,1.83,5.89,1.0,yes,macrophage scavenger receptor 1
+ANGPTL8,leg,1.653,0.0221,0.844,0.00423,0.844,1.8,3.62,1.368,,angiopoietin like 8
+SLC1A4,leg,1.177,0.015,0.817,0.00807,0.817,1.76,4.87,1.383,,solute carrier family 1 member 4
+ABCC3,leg,0.956,0.0397,0.813,0.0215,0.813,1.76,5.76,0.982,,ATP binding cassette subfamily C member 3
+LINC01239,leg,0.81,0.0483,1.034,0.00391,0.81,1.75,5.02,0.907,,long independently transcribed non-coding RNA 1239
+SIM1,leg,1.295,0.0285,0.791,0.0183,0.791,1.73,6.26,1.123,,SIM bHLH transcription factor 1
+REEP6,leg,0.767,0.0426,0.82,0.0103,0.767,1.7,4.32,0.859,,receptor accessory protein 6
+ANKDD1A,leg,0.757,0.0321,1.08,3.23e-05,0.757,1.69,5.29,0.83,,ankyrin repeat and death domain containing 1A
+FPR3,leg,0.91,0.016,0.709,0.0457,0.709,1.63,5.03,0.845,yes,formyl peptide receptor 3
+HOXC10,leg,0.875,0.0227,0.682,0.00793,0.682,1.6,3.47,0.763,,homeobox C10
+CLEC7A,leg,0.929,0.037,0.673,0.00774,0.673,1.59,3.76,0.958,yes,C-type lectin domain containing 7A
+CYBB,leg,0.643,0.045,0.666,0.048,0.643,1.56,6.7,0.698,yes,cytochrome b-245 beta chain
+HAVCR2,leg,0.675,0.0291,0.641,0.0347,0.641,1.56,5.01,0.832,yes,hepatitis A virus cellular receptor 2
+FGF1,leg,0.637,0.0388,0.68,0.00099,0.637,1.55,5.85,0.528,,fibroblast growth factor 1
+PIK3R5,leg,0.614,0.0391,0.584,0.0448,0.584,1.5,4.4,0.644,yes,phosphoinositide-3-kinase regulatory subunit 5
+LILRB3,leg,0.832,0.0376,0.583,0.00454,0.583,1.5,3.23,0.707,yes,leukocyte immunoglobulin like receptor B3
+SLC9A7,leg,0.745,0.0453,0.581,0.0332,0.581,1.5,3.41,0.752,,solute carrier family 9 member A7
+CD248,leg,0.696,0.0183,0.58,0.0349,0.58,1.49,8.58,0.696,,CD248 molecule
+LILRB5,leg,0.479,0.0264,0.796,0.0368,0.479,1.39,6.31,0.6,yes,leukocyte immunoglobulin like receptor B5
+SNX10,leg,0.618,0.0405,0.463,0.0189,0.463,1.38,6.58,0.491,yes,sorting nexin 10
+ATP10A,leg,0.446,0.0462,0.57,0.0422,0.446,1.36,5.93,0.544,,ATPase phospholipid transporting 10A (putative)
+P2RY13,leg,0.369,0.0449,0.415,0.032,0.369,1.29,3.44,0.307,yes,purinergic receptor P2Y13
+HOXA5,abdomen,-2.138,8.28e-05,-1.815,3.99e-07,1.815,3.52,3.61,-1.862,,homeobox A5
+UNC5C,abdomen,-2.288,0.000332,-1.782,0.000135,1.782,3.44,3.39,-2.19,,unc-5 netrin receptor C
+NNAT,abdomen,-1.622,0.0143,-1.594,0.000147,1.594,3.02,3.61,-1.535,,neuronatin
+APOB,abdomen,-1.942,0.00643,-1.58,0.00398,1.58,2.99,5.03,-2.273,,apolipoprotein B
+COL8A1,abdomen,-1.436,0.0285,-1.554,0.000871,1.436,2.71,5.64,-1.541,,collagen type VIII alpha 1 chain
+HOXA3,abdomen,-1.842,0.000336,-1.357,7.76e-07,1.357,2.56,4.1,-1.538,,homeobox A3
+RSPO3,abdomen,-1.242,0.00979,-1.389,0.00062,1.242,2.37,3.31,-1.547,,R-spondin 3
+FGF10,abdomen,-1.215,0.00906,-1.595,0.000127,1.215,2.32,3.36,-1.413,,fibroblast growth factor 10
+AFF2,abdomen,-1.234,0.027,-1.204,0.00675,1.204,2.3,3.69,-0.662,,ALF transcription elongation factor 2
+SFRP1,abdomen,-1.14,0.00906,-1.051,0.00449,1.051,2.07,6.86,-1.214,,secreted frizzled related protein 1
+PCLO,abdomen,-1.243,0.00628,-1.026,0.0168,1.026,2.04,6.23,-1.147,,piccolo presynaptic cytomatrix protein
+MDFI,abdomen,-1.318,0.00748,-1.022,0.00233,1.022,2.03,4.31,-1.123,,MyoD family inhibitor
+PPP1R14A,abdomen,-1.176,0.000332,-1.018,0.000611,1.018,2.03,4.32,-0.924,,protein phosphatase 1 regulatory inhibitor subunit 14A
+SPX,abdomen,-1.106,0.0413,-1.016,0.0052,1.016,2.02,3.86,-1.609,,spexin hormone
+PDZRN3,abdomen,-0.97,0.016,-1.056,0.000721,0.97,1.96,5.94,-0.913,,PDZ domain containing ring finger 3
+SKAP2,abdomen,-0.952,0.00653,-1.476,4.3e-05,0.952,1.94,5.8,-1.008,,src kinase associated phosphoprotein 2
+ADRB1,abdomen,-1.103,0.0336,-0.93,0.000669,0.93,1.9,4.03,-1.292,,adrenoceptor beta 1
+DMRT2,abdomen,-0.887,0.015,-1.505,0.000158,0.887,1.85,3.25,-0.9,,doublesex and mab-3 related transcription factor 2
+C7,abdomen,-1.261,0.0403,-0.832,0.0301,0.832,1.78,5.37,-1.412,,complement C7
+CCDC3,abdomen,-1.552,0.015,-0.822,0.0182,0.822,1.77,7.24,-1.713,,coiled-coil domain containing 3
+CYP4B1,abdomen,-0.914,0.0219,-0.817,0.0074,0.817,1.76,5.41,-0.903,,cytochrome P450 family 4 subfamily B member 1
+CHL1,abdomen,-0.797,0.0144,-0.851,0.0117,0.797,1.74,5.9,-0.902,,cell adhesion molecule L1 like
+ZNF208,abdomen,-0.783,0.0372,-1.059,0.000539,0.783,1.72,3.48,-0.912,,zinc finger protein 208
+AKAP12,abdomen,-0.774,0.0267,-0.962,0.00402,0.774,1.71,7.54,-0.9,,A-kinase anchoring protein 12
+DGKI,abdomen,-0.726,0.0217,-1.032,0.00143,0.726,1.65,4.82,-0.745,,diacylglycerol kinase iota
+ADH1B,abdomen,-0.716,0.0327,-0.761,0.0113,0.716,1.64,10.03,-0.545,,"alcohol dehydrogenase 1B (class I), beta polypeptide"
+C6,abdomen,-0.706,0.0372,-1.227,0.00247,0.706,1.63,3.02,-0.764,,complement C6
+MYOM1,abdomen,-0.694,0.016,-0.688,0.0137,0.688,1.61,5.84,-0.637,,myomesin 1
+PLXNB3,abdomen,-0.927,0.0353,-0.677,0.00279,0.677,1.6,4.02,-0.921,,plexin B3
+AXIN2,abdomen,-0.675,0.0445,-0.725,0.00785,0.675,1.6,4.22,-0.683,,axin 2
+NPR1,abdomen,-0.672,0.00728,-0.85,0.00628,0.672,1.59,7.38,-0.62,,natriuretic peptide receptor 1
+VEGFC,abdomen,-0.664,0.0203,-0.718,0.00533,0.664,1.58,3.64,-0.395,,vascular endothelial growth factor C
+PTPN3,abdomen,-0.648,0.0114,-0.624,0.0333,0.624,1.54,4.74,-0.601,,protein tyrosine phosphatase non-receptor type 3
+ZDBF2,abdomen,-0.612,0.00653,-0.675,0.00428,0.612,1.53,4.87,-0.574,,zinc finger DBF-type containing 2
+HCAR1,abdomen,-0.696,0.0219,-0.612,0.0148,0.612,1.53,5.17,-0.504,,hydroxycarboxylic acid receptor 1
+FIGN,abdomen,-0.826,0.00628,-0.597,0.0176,0.597,1.51,5.61,-0.857,,"fidgetin, microtubule severing factor"
+NET1,abdomen,-0.595,0.00987,-0.756,0.00449,0.595,1.51,6.57,-0.677,,neuroepithelial cell transforming 1
+DPT,abdomen,-0.809,0.0243,-0.582,0.05,0.582,1.5,5.87,-0.692,,dermatopontin
+NR2F1-AS1,abdomen,-0.575,0.0311,-0.915,0.00125,0.575,1.49,4.9,-0.73,,NR2F1 regulatory antisense RNA 1
+WDPCP,abdomen,-0.564,0.0285,-0.676,0.0159,0.564,1.48,6.76,-0.667,,WD repeat containing planar cell polarity effector
+NMNAT2,abdomen,-0.558,0.0371,-1.033,0.00217,0.558,1.47,4.62,-0.671,,nicotinamide nucleotide adenylyltransferase 2
+SLC44A2,abdomen,-0.544,0.00627,-0.597,0.0268,0.544,1.46,7.0,-0.466,,solute carrier family 44 member 2 (CTL2 blood group)
+RGS22,abdomen,-0.542,0.00575,-0.699,0.0161,0.542,1.46,4.21,-0.344,,regulator of G protein signaling 22
+HOXB6,abdomen,-0.54,0.016,-0.583,0.00263,0.54,1.45,3.73,-0.522,,homeobox B6
+NLGN1,abdomen,-0.532,0.0224,-0.578,0.0161,0.532,1.45,4.13,-0.521,,neuroligin 1
+LMO3,abdomen,-0.603,0.00628,-0.528,0.0245,0.528,1.44,5.66,-0.522,,LIM domain only 3
+WDR86,abdomen,-0.614,0.041,-0.527,0.0355,0.527,1.44,3.09,-0.578,,WD repeat domain 86
+ISM1,abdomen,-0.609,0.0229,-0.52,0.00925,0.52,1.43,3.68,-0.586,,isthmin 1
+DTX1,abdomen,-0.519,0.0258,-0.612,0.0331,0.519,1.43,6.25,-0.401,,deltex E3 ubiquitin ligase 1
+EDNRA,abdomen,-0.518,0.0294,-0.555,0.0372,0.518,1.43,4.58,-0.353,,endothelin receptor type A
+TRHDE,abdomen,-0.51,0.0163,-0.682,0.0146,0.51,1.42,5.39,-0.539,,thyrotropin releasing hormone degrading enzyme
+THBS4,abdomen,-0.995,0.0259,-0.51,0.0202,0.51,1.42,6.29,-1.086,,thrombospondin 4
+RGS3,abdomen,-0.507,0.0196,-0.685,0.0158,0.507,1.42,5.64,-0.428,,regulator of G protein signaling 3
+SLC22A3,abdomen,-0.501,0.0129,-0.719,0.00883,0.501,1.42,4.06,-0.664,,solute carrier family 22 member 3
+MARK1,abdomen,-0.5,0.0148,-0.644,0.00951,0.5,1.41,6.08,-0.486,,microtubule affinity regulating kinase 1
+PCDH9,abdomen,-0.635,0.0321,-0.494,0.0393,0.494,1.41,8.18,-0.563,,protocadherin 9
+DMD,abdomen,-0.485,0.0282,-0.496,0.0483,0.485,1.4,8.38,-0.423,,dystrophin
+APCDD1,abdomen,-0.483,0.0259,-0.806,0.00594,0.483,1.4,5.78,-0.38,,APC down-regulated 1
+ZNF391,abdomen,-0.476,0.0321,-0.509,0.00915,0.476,1.39,4.08,-0.456,,zinc finger protein 391
+ZNF727,abdomen,-0.474,0.0376,-0.736,0.0101,0.474,1.39,4.29,-0.544,,zinc finger protein 727
+GXYLT2,abdomen,-0.472,0.0396,-0.658,0.0161,0.472,1.39,4.38,-0.873,,glucoside xylosyltransferase 2
+SLC26A7,abdomen,-0.868,0.0046,-0.467,0.0353,0.467,1.38,3.36,-0.91,,solute carrier family 26 member 7
+GPC3,abdomen,-0.458,0.0353,-0.591,0.041,0.458,1.37,7.09,-0.408,,glypican 3
+MYH10,abdomen,-0.457,0.0148,-0.538,0.0283,0.457,1.37,7.28,-0.391,,myosin heavy chain 10
+EEPD1,abdomen,-0.44,0.0353,-0.603,0.0258,0.44,1.36,6.31,-0.285,,endonuclease/exonuclease/phosphatase family domain containing 1
+RASSF9,abdomen,-0.439,0.0405,-0.601,0.0089,0.439,1.36,3.92,-0.083,,Ras association domain family member 9
+FRMD1,abdomen,-0.655,0.0272,-0.431,0.0439,0.431,1.35,4.7,-0.409,,FERM domain containing 1
+WNT11,abdomen,-0.428,0.018,-0.619,0.0275,0.428,1.35,4.86,-0.329,,Wnt family member 11
+HOXC8,abdomen,-0.422,0.0229,-0.5,0.00163,0.422,1.34,4.32,-0.343,,homeobox C8
+PREX2,abdomen,-0.401,0.0478,-0.632,0.02,0.401,1.32,7.69,-0.406,,"phosphatidylinositol-3,4,5-trisphosphate dependent Rac exchange factor 2"
+MIR99AHG,abdomen,-0.382,0.0397,-0.44,0.0423,0.382,1.3,7.61,-0.354,,mir-99a-let-7c cluster host gene
+FAM47E,abdomen,-0.377,0.0321,-0.432,0.0349,0.377,1.3,3.72,-0.317,,family with sequence similarity 47 member E
+MYEF2,abdomen,-0.347,0.0327,-0.48,0.039,0.347,1.27,4.21,-0.235,,myelin expression factor 2
+PHLDB2,abdomen,-0.336,0.0379,-0.57,0.0467,0.336,1.26,7.92,-0.343,,pleckstrin homology like domain family B member 2
+STAMBPL1,abdomen,-0.299,0.0363,-0.593,0.0244,0.299,1.23,3.7,-0.11,,STAM binding protein like 1
+MEIS2,abdomen,-0.265,0.0326,-0.512,0.0163,0.265,1.2,4.29,-0.243,,Meis homeobox 2
+RIC1,abdomen,-0.24,0.041,-0.477,0.0493,0.24,1.18,6.45,-0.283,,RIC1 partner of RAB6A GEF complex
+RFTN2,abdomen,-0.215,0.0402,-0.544,0.0251,0.215,1.16,4.01,-0.263,,raftlin family member 2
+NRIP1,abdomen,-0.209,0.0378,-0.482,0.0489,0.209,1.16,7.38,-0.221,,nuclear receptor interacting protein 1
+RCL1,abdomen,-0.195,0.0133,-0.495,0.0442,0.195,1.14,4.72,-0.487,,RNA terminal phosphate cyclase like 1

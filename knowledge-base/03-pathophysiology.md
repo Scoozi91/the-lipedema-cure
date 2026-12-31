@@ -173,6 +173,14 @@ anywhere might break the cycle. The missing piece is the identity of the secrete
   doi:10.3389/fcell.2026.1808579, PMID 42909292). **[L4]** — a rare instance of an imaging biomarker
   moving with a therapy and with symptoms together.
 
+**Note on what this does *not* show.** None of this is visible as transcription in
+the only paired-depot dataset that exists: no collagen, lysyl oxidase, hyaluronan
+synthase or epithelial-sodium-channel gene is raised in the affected depot at
+FDR<0.05, and COL8A1 is lower. The matrix and sodium phenotype is a property of
+the interstitium rather than of an active biosynthetic programme at the time of
+biopsy — which also means there is no surface protein in it to aim a drug at.
+See [findings/targeting-the-fibrotic-matrix.md](../findings/targeting-the-fibrotic-matrix.md).
+
 Glycosaminoglycan-bound sodium in skin is an established driver of macrophage activation via
 TonEBP/NFAT5 and VEGF-C in other contexts. Nobody has tested that axis in lipedema tissue. Given
 that Cifarelli found **lower** VEGFC and Felmerer found **higher** serum VEGF-C, this is a specific,

@@ -130,6 +130,13 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   controls**, not on depot expression — which is what we got wrong.
 - **Is OXPHOS up or down?** Straub says up, Santella says down. **Expression data
   cannot settle this**; it needs respirometry on paired biopsies.
+- **Can the fibrotic compartment be targeted?** **Not by recognising it.** The
+  reproducible leg-versus-abdomen difference is **2.9-fold at most**, and the only
+  genes significant in both cohorts are **HOX and zinc-finger transcription
+  factors** — positional identity, inside the nucleus. FAP, the one stromal
+  antigen with a mature targeting toolbox, is **flat and barely expressed** here.
+  What remains live is **local delivery into a compartment a needle already
+  reaches**. → [findings/targeting-the-fibrotic-matrix.md](findings/targeting-the-fibrotic-matrix.md)
 - **Does anything reduce fibrosis in a 3D adipose model?** Our screen puts
   **pravastatin** forward, and PI3K appears independently of the mechanistic
   argument for it. The experiment is specified and costed at ~$8,300 in

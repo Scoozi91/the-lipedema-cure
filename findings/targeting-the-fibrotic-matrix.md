@@ -18,9 +18,10 @@ different difficulty.
 | Claim | Verdict |
 |---|---|
 | A leg-fat-restricted cell-surface protein exists | **No.** Nothing in either cohort exceeds ~3-fold, and the only genes significant in both are HOX and zinc-finger transcription factors |
-| The affected depot runs a transcriptional fibrosis programme vs the spared depot | **Not detectable.** No collagen, no lysyl oxidase, no hyaluronan synthase is up at FDR < 0.05 |
+| The affected depot runs a transcriptional fibrosis programme vs the spared depot | **No.** No collagen, lysyl oxidase or hyaluronan synthase is up at FDR < 0.05, and a set-level test over all 1,021 matrisome genes finds no core-matrix shift that survives either the control cohort or composition correction |
 | FAP — the standard stromal address — is depot-enriched | **No.** log2FC −0.12, FDR 0.63, and barely expressed (mean log2CPM 3.5) |
 | Anything on the surface is reproducibly leg-enriched | **No.** CD248/endosialin was the one candidate and it **does not survive composition correction** (p 0.0002 → 0.065) |
+| Any survivor is actually restricted to the leg, body-wide | **No.** **Not one of the 18** ranks first in leg fat across GTEx's 54 tissues; every one is more abundant elsewhere |
 | Leg muscle has markers distinguishing it from other muscle | **Only HOX genes**, and between-person variation exceeds between-muscle variation |
 | Matrix-targeted delivery is a real clinical technology | **Partly.** Hyaluronidase and FAP radioligands are in clinics; collagen-binding peptides are preclinical |
 
@@ -211,6 +212,109 @@ replication — they are the same nine women.
 
 ---
 
+### 1e. The matrix programme as a whole — tested, and absent
+
+§1c is a gene-by-gene result, and a gene-by-gene result is weak evidence of
+absence: a coordinated 10% shift across 300 matrix genes would be invisible to a
+thousand separate t-tests and would still be real biology. `matrisome_set_test.py`
+runs the test that has the power to see it, using the **NABA matrisome sets**
+(Naba A, Clauser KR, Hoersch S et al., *Mol Cell Proteomics* 2012,
+doi:10.1074/mcp.M111.014647, PMID 22159717) — 1,021 genes in ten divisions. The
+downloaded gene sets are verified against Naba's own definitional relations on
+load (core = collagens + proteoglycans + glycoproteins; matrisome = core +
+associated, exactly), so a truncated or substituted file cannot pass silently.
+
+The **competitive** test is the one to read: is the set shifted *relative to the
+rest of the transcriptome*? A tissue-wide shift is not a matrix programme.
+
+| Set | Lipedema, difference vs background (p) | Control women (p) | Composition-adjusted (p) |
+|---|---|---|---|
+| **Matrisome, all 1,021** | +0.045 (**0.0053**) | +0.089 (**2×10⁻¹⁵**) | −0.035 (0.0080) |
+| Core matrisome | +0.006 (0.95) | +0.038 (0.017) | −0.058 (0.023) |
+| Collagens | +0.020 (0.034) | −0.032 (0.21) | +0.007 (0.15) |
+| ECM glycoproteins | −0.003 (0.31) | +0.057 (0.092) | −0.059 (0.0062) |
+| **Matrisome-associated** | +0.063 (**0.00063**) | +0.112 (**2×10⁻¹⁵**) | −0.022 (**0.10**) |
+| ECM regulators | +0.066 (0.0079) | +0.082 (1×10⁻⁵) | −0.016 (**0.90**) |
+| Secreted factors | +0.085 (0.011) | +0.154 (2×10⁻⁹) | −0.032 (0.092) |
+
+**Three things kill it, and they are independent of each other.**
+
+1. **The shift is not in the core matrisome.** The structural matrix — collagens,
+   glycoproteins, proteoglycans, basement membrane — is flat (p = 0.95). Only
+   *matrisome-associated* genes move: ECM regulators and secreted factors, which
+   are what immune and stromal cells secrete.
+2. **It is larger in women without lipedema.** The same sets shift in the same
+   direction in the control cohort, three orders of magnitude more significantly.
+   **This is the repository's own documented failure mode, recurring at
+   set level.**
+3. **It disappears under composition correction.** Adjusting for the adipocyte
+   and myeloid fraction shifts takes matrisome-associated from p = 0.00063 to
+   **p = 0.10**, and ECM regulators to **p = 0.90**. The apparent matrix
+   programme was the myeloid cells enriched in the leg depot, secreting what
+   myeloid cells secrete.
+
+**And the effect sizes were never meaningful anyway.** +0.045 log2FC is a **3%**
+difference. Even taken at face value, nothing in this table describes a tissue
+building a cage.
+
+**Conclusion: there is no coordinated matrix programme in the affected depot
+relative to the spared one.** The set-level test was run because it was the
+analysis that could have overturned §1c. It does not.
+
+### 1f. Cross-tissue specificity — every survivor fails
+
+A depot contrast only says "higher in leg fat than in abdominal fat". A systemic
+drug meets every tissue, so an address must clear a far higher bar: higher in leg
+fat than in *everything*. `gtex_specificity.py` asks GTEx exactly that.
+
+**One fact makes this possible, and it is easy to get wrong: GTEx's "Adipose —
+Subcutaneous" is leg fat.** The portal's own sampling note is *"Subcutaneous
+tissue beneath the leg's skin sample"*, with the companion skin sample taken 2 cm
+below the patella; "Muscle — Skeletal" is *"the gastrocnemius muscle, 2 cm below
+the patella"*. The script asserts both notes at run time and stops if GTEx ever
+changes them. So GTEx **can** answer "is this gene restricted to leg fat within
+the body" — and **cannot** answer "is it higher in leg than abdominal fat", since
+it holds no abdominal subcutaneous depot, nor compare leg with arm muscle, since
+it samples only gastrocnemius.
+
+Of the **18 genes that survived composition correction, not one ranks first in
+leg fat across the 54 GTEx tissues.** Every single one is more abundant somewhere
+else in the body. The best of them, FPR3, reaches 65% of its highest other
+tissue.
+
+| Gene | Leg-fat TPM | Rank of 54 | vs next-highest tissue | Tissues ≥50% of leg fat | Highest tissue |
+|---|---|---|---|---|---|
+| **ADIPOQ** *(calibrator)* | 565 | **1** | 1.12 | **1** | visceral adipose |
+| **ALB** *(calibrator)* | 0.8 | 47 | 0.00 | 49 | liver (25,201 TPM) |
+| FPR3 | 10.1 | 2 | 0.65 | 7 | lung |
+| PLA2G2A | 423 | 5 | 0.47 | 6 | coronary artery |
+| **CACNA2D1** | 12.2 | **12** | **0.33** | **34** | **skeletal muscle (37)** |
+| HOXC10 | 23.6 | 6 | 0.26 | 7 | cultured fibroblasts |
+| SCUBE1 | 0.9 | 27 | 0.02 | 29 | tibial nerve |
+| CD248 *(retired in §1d)* | 365 | 2 | 0.63 | 3 | cultured fibroblasts |
+| FAP *(reference)* | 7.7 | 9 | 0.07 | 17 | cultured fibroblasts |
+
+**ADIPOQ is what restriction actually looks like**: rank 1, and 4,664× the median
+tissue, with exactly one other tissue above half. ALB is 25,201 TPM in liver
+against 0.8 in fat. Nothing on the candidate list is within orders of magnitude
+of either.
+
+**CACNA2D1 is the most important row.** It ranks **12th of 54**, sits at a third
+of skeletal muscle, and **34 of the 54 tissues express it at more than half the
+leg-fat level**. The caution written into §1a was the right one: it is broadly
+expressed, and it is categorically not an address. What it is — a possible
+mechanistic lead about regional pain — is unaffected by this; what it is not is
+now measured rather than assumed.
+
+**This also independently confirms the composition correction.** The 11 genes that
+*fell* in §1d are, in GTEx, highest in **whole blood, spleen and lung** —
+LILRB3 in whole blood at 272 TPM against 6.8 in fat, CYBB and CLEC7A and PIK3R5
+likewise. A deconvolution against a single-cell reference flagged them as myeloid;
+a completely independent bulk atlas agrees. Two methods with nothing in common
+reached the same answer.
+
+---
+
 ## 2. Is the lipedema matrix the same as connective tissue elsewhere?
 
 ### What the measurements actually show
@@ -366,11 +470,11 @@ Ranked by yield per unit effort. Nothing here needs a lab or a grant.
 | # | Analysis | Data | Cost | What it would settle |
 |---|---|---|---|---|
 | 1 | ~~Deconvolve GSE274137 properly~~ — **done, see §1d.** Streamed the Emont atlas, NNLS deconvolution, composition-adjusted paired model | GEO, free | hours | **Settled.** 18 of 29 survive; the myeloid block attenuates by a median 49% and CD248 is retired, while CACNA2D1 and the HOX code hold |
-| 2 | **Matrisome enrichment on the existing tables** against the MatrisomeDB core/associated gene sets | already in-repo | hours | Whether the matrix programme as a *set* is shifted even though no single gene is. A set-level test has far more power than 1,000 individual ones |
-| 3 | **Cross-tissue specificity audit of the survivors** against GTEx — how leg-restricted is CACNA2D1, and anything else in §1a, relative to brain, heart, kidney and lung? | GTEx API | hours | Whether the survivors are regionally restricted at all, or merely leg-enriched within fat. CACNA2D1 is broadly expressed in the nervous system, which §1a's observation has to survive |
+| 2 | ~~Matrisome enrichment~~ — **done, see §1e.** Competitive and self-contained tests over the ten NABA divisions, on all three contrasts | already in-repo | hours | **Settled, negative.** The core matrisome is flat (p = 0.95); the only shift is in matrisome-*associated* genes, it is larger in control women, and it dies under composition correction (p = 0.90 for ECM regulators) |
+| 3 | ~~Cross-tissue specificity audit~~ — **done, see §1f.** All 18 survivors against GTEx v8, with ALB and ADIPOQ as calibrators | GTEx API | hours | **Settled, negative.** None ranks first in leg fat body-wide. CACNA2D1 is 12th of 54 with 34 tissues above half. It also independently confirms the composition correction: the genes that fell are highest in blood and spleen |
 | 4 | **Re-analyse PXD058489** (the only public lipedema proteomics deposit) for matrisome proteins | PRIDE, free | days | The *only* way to get at matrix protein abundance before the Huang/Bunnell study reports. Transcription is a poor proxy for a long-lived structural protein, which is a real weakness of everything in §1 |
 | 5 | **Test the sodium–GAG axis in the existing tables as a set**: TonEBP/NFAT5 targets, SGK1 targets, GAG-sulfation enzymes | already in-repo | hours | §1c says nothing is up individually. The pathway-level question is still open and is the one with imaging support behind it |
-| 6 | **GTEx HOX positional audit across depots and muscles** | GTEx | hours | Quantifies how sharp the leg boundary actually is. GTEx samples gastrocnemius for muscle, so it cannot compare leg to arm muscle — a limit worth recording |
+| 6 | ~~GTEx HOX positional audit~~ — **withdrawn.** §1f establishes that GTEx holds no abdominal subcutaneous depot and only gastrocnemius for muscle, so it cannot do either positional contrast | — | — | **Not answerable with GTEx.** It would need a dataset that samples two depots or two muscles from the same people |
 
 **Explicitly not worth doing:** docking, virtual screening or binder design against
 any of these candidates. There is no target with enough selectivity to be worth a
@@ -416,25 +520,43 @@ does not need an address, it needs a payload worth injecting — and
 [spheroid assay](../knowledge-base/17-what-the-experiment-costs.md) are both
 pointed at that question already.
 
-**The composition correction in §1d made this conclusion stronger.** It was run
-because it was the analysis most likely to overturn the page, and it removed the
-last cell-surface candidate instead: CD248 was substantially the leg depot's
-stromal and myeloid content. What is left on the surface is nothing.
+### Three analyses were run to overturn this page. All three reinforced it.
 
-One thing survived and strengthened: **CACNA2D1**, the gabapentinoid binding
-site, leg-enriched in both cohorts, abundantly expressed, and absent from the
-lipedema literature. It is **not** a delivery target and **not** a treatment
-suggestion — read the warning in §1a before quoting it. It is a reason to measure
-α2δ-1 protein and to test the gene against the existing pain cohorts, and nothing
-more than that.
+Each was chosen because it was the one most likely to produce the opposite
+answer, and each was run before anything was claimed on the strength of the
+earlier ones.
+
+| Analysis | Could have shown | Showed |
+|---|---|---|
+| **Composition correction** (§1d) | That the leg-enriched list was real biology once macrophage content was removed | **CD248, the last surface candidate, falls to p = 0.065 and is retired** |
+| **Matrisome set test** (§1e) | A coordinated matrix programme too diffuse for gene-by-gene tests | **The core matrisome is flat; the only shift is myeloid secretion, larger in control women, gone after correction** |
+| **GTEx specificity audit** (§1f) | That some survivor is genuinely leg-restricted body-wide | **Not one of 18 ranks first in leg fat. Every one is more abundant elsewhere** |
+
+Two of them also agree with each other by accident, which is the most reassuring
+thing on this page: the genes the single-cell deconvolution flagged as myeloid are
+the genes GTEx puts highest in whole blood and spleen. Two methods with nothing in
+common, one negative result.
+
+**What survives is one mechanistic lead and no targets.** CACNA2D1 — the
+gabapentinoid binding site — is leg-enriched in both cohorts, strengthens under
+composition correction, and is absent from the lipedema literature. §1f then shows
+it is **12th of 54 tissues and not remotely leg-restricted**, so it is *definitely*
+not a delivery target. It is a reason to measure α2δ-1 protein in this tissue and
+to test the gene against the existing pain cohorts. **It is not a treatment
+suggestion — read the warning in §1a before quoting it anywhere.**
 
 ---
 
 ## Reproduce
 
 ```bash
-# the depot analysis: reads only tables already in data-processed/
+# the depot analysis and the matrisome set test:
+# read only tables already in data-processed/ (the set test fetches its gene sets)
 python3 -I methods/depot-surfaceome/depot_surface_targets.py
+python3 -I methods/depot-surfaceome/matrisome_set_test.py
+
+# the cross-tissue audit: GTEx public API, no key
+python3 -I methods/depot-surfaceome/gtex_specificity.py
 
 # the composition correction: needs the raw counts and the atlas reference
 bash data-raw/fetch_geo.sh raw
@@ -444,3 +566,7 @@ python3 -I methods/depot-surfaceome/deconvolve_and_adjust.py
 
 `build_reference.py` streams the atlas matrix from NCBI and writes only a
 14-column pseudobulk profile to `raw/ref/`; the atlas itself is never stored.
+`matrisome_set_test.py` and `gtex_specificity.py` both verify their external
+inputs at run time — the gene sets against Naba's definitional relations, the
+GTEx tissue labels against the portal's own sampling notes — and stop rather than
+proceed on a changed source.

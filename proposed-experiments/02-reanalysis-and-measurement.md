@@ -169,7 +169,9 @@ harder to dismiss.
 
 **CACNA2D1 will not be leg-restricted**, and will be far higher in neural tissue
 than in fat. We expect this to narrow the claim rather than kill it: a gradient
-within fat is still a gradient within fat.
+within fat is still a gradient within fat — present in control women too (+0.88),
+which is why the lead here is regional pain biology rather than a lipedema-specific
+target.
 
 ### What it cannot establish
 
@@ -266,8 +268,10 @@ is a good project for a student with search-engine experience and a week.
 
 This is the question the fibrotic-matrix page explicitly
 [hands to someone else](../findings/targeting-the-fibrotic-matrix.md#7-bottom-line).
-CACNA2D1 encodes the gabapentinoid binding site, is leg-enriched ~2-fold in both
-cohorts, is abundantly expressed (mean log2CPM 8.2), survives and strengthens
+CACNA2D1 encodes the gabapentinoid binding site, is leg-enriched ~2-fold in the
+nine women with lipedema (+1.10) **and in the ten control women without it
+(+0.88, p = 0.013)** — so it is a property of leg fat, not of the disease — is
+abundantly expressed (mean log2CPM 8.2), survives and strengthens
 under composition correction, and **is absent from the entire lipedema
 literature**. The cardinal symptom of the disease is regional pain in exactly the
 depot where it is enriched. **Nobody has correlated it with pain in a single

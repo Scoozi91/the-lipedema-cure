@@ -424,7 +424,8 @@ direction:
   actuator.
 - **Against:** in the paired-depot transcriptome, **no collagen gene, no lysyl
   oxidase and no hyaluronan synthase is up in the affected depot at FDR < 0.05**,
-  and COL8A1 is lower
+  and COL8A1 is lower — in the ten control women too (−1.55), so that part is leg-fat
+  biology
   ([targeting-the-fibrotic-matrix](targeting-the-fibrotic-matrix.md)). The matrix
   phenotype is not an active biosynthetic programme at the time of biopsy, which
   is also a reason a short course of any therapy might not change it.

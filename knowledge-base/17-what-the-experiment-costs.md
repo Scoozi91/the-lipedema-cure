@@ -129,8 +129,10 @@ Three named, non-speculative targets, in order:
    Materials Science & Engineering, **Carnegie Mellon University**
    ([lab page](https://www.cmu.edu/bme/abbott-lab/index.html)). Senior author of
    the 2026 Frontiers review of in vitro lipedema models (PMID 42093722), and her
-   group built the **silk adipose scaffold that keeps all four adipose cell types
-   alive and metabolically active for three months** (Abbott 2016). Best single
+   group built the **silk-fibroin adipose scaffold that sustains lipid-laden cells
+   from liquefied human adipose tissue for more than three months**, with
+   triglyceride content and glycerol secretion maintained (Abbott et al. 2016,
+   PMID 27197588). Best single
    fit in the world for this experiment.
 2. **Sara Al-Ghadban, PhD** — Senior Research Scientist, Department of Plastic
    Surgery, Maxillofacial & Oral Health, **University of Virginia**

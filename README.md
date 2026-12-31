@@ -127,6 +127,22 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   → [findings/metabolic-model.md](findings/metabolic-model.md)
 - **The Src-inhibitor hypothesis** in our drug screen: strongly anti-fibrotic in
   adipose stem cells, but *negative* in endothelium.
+- **CD248/endosialin**, the last cell-surface candidate for a delivery address,
+  **retired under single-cell composition correction** (p 0.0002 → 0.065) — and
+  not one survivor of that correction ranks first in leg fat across GTEx's 54
+  tissues. → [findings/targeting-the-fibrotic-matrix.md](findings/targeting-the-fibrotic-matrix.md)
+- **The matrix programme**, tested as a set over all 1,021 matrisome genes: the
+  core matrix is flat (p = 0.95), the only shift is larger in women *without*
+  lipedema, and it dies under composition correction.
+- **Our "blunted VEGF-C buffering" reading of the sodium phenotype.** VEGF-C is
+  down in the affected depot and down as far in control women, which makes the
+  sodium story **positional rather than pathological**.
+  → [findings/the-sodium-observation.md](findings/the-sodium-observation.md)
+
+**Every one of these corrections, with its date, its reason and what it was
+checked against, is in the synthesis paper's changelog:
+[SYNTHESIS.md §11](SYNTHESIS.md#11-changelog).** Superseded wording is struck
+through in place rather than deleted.
 
 ### Open, and tractable
 

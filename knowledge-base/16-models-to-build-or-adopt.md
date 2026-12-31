@@ -53,7 +53,7 @@ oxidase — **the exact pathway in dispute**.
 | **HUVEC / HDMEC + transwell or ECIS** | Lonza, PromoCell; ECIS instrument from Applied Biophysics | The hardware for the [endothelial barrier assay](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop) — the one transferable lipedema phenotype. **Off-the-shelf** |
 | **THP-1 / primary monocyte-derived macrophages** | ATCC | For the macrophage co-culture arm |
 | **WAT-on-a-chip** | Rogal et al. 2022 — fully autologous, human, **immunocompetent** white-adipose-tissue chip, "mix-and-match" SVF components under microfluidic flow | **The closest existing thing to a lipedema model.** Couples adipocytes, endothelium, immune cells and flow — every element of the stromal loop. Named as the leading platform by the 2026 Frontiers review. Adopt, do not build |
-| **Silk-fibroin adipose scaffolds** | Abbott et al. 2016 — all four adipose cell types (mature adipocytes, ASCs, stromal, endothelial), viable and metabolically active **for 3 months** | Silk is bioinert, so unlike collagen it does not inject its own signals. The only published system with a long enough window to watch a slow disease develop |
+| **Silk-fibroin adipose scaffolds** | Abbott et al. 2016 (*Adv Healthc Mater* 5:1667–77, PMID 27197588) — seeded with liquefied human adipose tissue, so it carries the relevant cell types (adipocytes, pre-adipocytes, endothelial, smooth muscle). Lipid-laden cells sustained **>3 months**, with triglyceride content and glycerol secretion maintained to 3 months in the non-supplemented arm. Viability staining was at day 4, and DNA content fell significantly in the supplemented arm — this is not a demonstration that every cell type stays viable for 3 months | Silk is bioinert, so unlike collagen it does not inject its own signals. The only published system with a long enough window to watch a slow disease develop |
 | **SVF organoids with immune cells** | Taylor et al. 2020 — scaffold-free, ASCs plus macrophages **and mast cells**, tracks lipidomic shifts under LPS/IL-4 | Chronic low-grade inflammation is a hallmark of lipedema; this is the only platform that already contains the immune compartment |
 | **Other adipose-on-chip platforms** | Commercial: Emulate, Mimetas OrganoPlate, InSphero 3D InSight adipose | Off-the-shelf alternatives if the academic systems are not obtainable |
 | **Human adipose explant culture** | Standard protocol, no vendor needed | Nearest-term substitute for an animal ([14](14-modelling-and-testing-stack.md)) |
@@ -69,8 +69,12 @@ This is the single most useful document in the field for our purposes: a dedicat
 **in vitro lipedema models**, published by a tissue-engineering group rather than a clinical one.
 It did not exist when [07](07-models-and-experimental-systems.md) was written. What it establishes:
 
-- **The entire published 2D lipedema literature is six papers**, all using patient-derived ASCs:
-  Al-Ghadban 2020a/2023/2024, Ishaq 2022, Strohmeier 2022, Wolf 2022. That is the whole corpus.
+- **The published 2D lipedema literature is about six papers**, all using patient-derived ASCs:
+  Al-Ghadban 2020a/2023/2024, Ishaq 2022, Strohmeier 2022, Wolf 2022. **The review states no
+  count — this is our own tally of the studies it cites**, and the boundary is a judgement call:
+  Wolf 2021 (SVF cytokine profiling) and Al-Ghadban 2019b (tissue histology) are also cited and
+  could be counted in. The defensible claim is that the corpus is of that order, not that it is
+  exactly six.
 - **The entire published 3D lipedema literature is ASC spheroids from one group** (Al-Ghadban
   2020b, 2024). Nothing else exists in three dimensions.
 - **Dimensionality changes the estrogen result.** In 2D monolayer, estrogen raised proliferation
@@ -85,8 +89,11 @@ It did not exist when [07](07-models-and-experimental-systems.md) was written. W
   and downregulates CDH5, while the *only* significant secreted-protein difference detected was a
   **decrease in IL-8** — i.e. the barrier-breaking factor has not been identified.
 - **The senior author's own group built the silk platform above** (Abbott 2016) and is actively
-  looking for lipedema applications. That makes Rebecca Abbott (Rutgers) a named, concrete
-  collaboration target when [outreach resumes](15-what-i-need-from-you.md).
+  looking for lipedema applications. That makes **Rosalyn D. Abbott (Carnegie Mellon)** a named,
+  concrete collaboration target when [outreach resumes](15-what-i-need-from-you.md). *(An earlier
+  version of this line said "Rebecca Abbott (Rutgers)", which was wrong on both name and
+  institution. Corrected December 2026 against her
+  [CMU faculty page](https://bme.engineering.cmu.edu/directory/bios/abbott-rosalyn.html).)*
 
 **Action taken:** the systems it names are now in 2b above, and the dimensionality warning is a
 design constraint on any assay we propose.

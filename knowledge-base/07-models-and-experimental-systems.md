@@ -10,7 +10,8 @@
 
 > **Update.** A dedicated review of *in vitro* lipedema models now exists — Soni K, Abbott RD,
 > *Front Cell Dev Biol* 2026, doi:10.3389/fcell.2026.1816014, **PMID 42093722**, free full text.
-> It confirms the inventory below is the whole corpus (six 2D papers, 3D work from a single group)
+> It corroborates the inventory below (on our own count of the studies it cites: of the order of
+> six 2D papers, 3D work from a single group — the review itself states no count)
 > and adds a finding that constrains every assay we might design: **estrogen responses in lipedema
 > ASCs are absent or reversed between 2D and 3D culture**. Digested in
 > [16 §2d](16-models-to-build-or-adopt.md#2d-the-review-that-maps-this-whole-landscape).

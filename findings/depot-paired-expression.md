@@ -138,6 +138,17 @@ lipedema"*.
 
 ## 1. The estrogen engine is switched on in the affected depot
 
+> 🛑 **This section is retracted. Do not read it as a live result.** Every gene in
+> it moves the same way in women without lipedema: aromatase (CYP19A1) is
+> significantly raised in gluteofemoral fat in the ten control women too
+> (+0.68, p = 0.004), and the estrogen-response gene GREB1 has a *larger* gradient
+> in controls (+1.24) than in lipedema (+0.78). The numbers below are a
+> description of normal leg-fat biology, not of lipedema. See
+> [the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no).
+> The intracrine-estrogen hypothesis itself is untouched — it is still plausible
+> and still untested — but it has to be tested on tissue steroid concentrations
+> against matched controls, not on depot expression.
+
 | Gene | log2FC pre | p pre | log2FC post | p post | What it is |
 |---|---|---|---|---|---|
 | **CYP19A1** | **+1.13** | **<0.0001** | **+1.23** | **0.0038** | **Aromatase** — converts androgens to estrogens |
@@ -151,10 +162,12 @@ Critically, **GREB1 moves in the same direction** — so this is not just enzyme
 **estrogen signalling output**. ESR1 and PGR fall, which is the expected receptor downregulation
 under chronic ligand excess.
 
-**This is the first direct transcriptional support for the intracrine local-hyperestrogenism model**
+~~**This is the first direct transcriptional support for the intracrine local-hyperestrogenism model**
 in [05 §5.2](../knowledge-base/05-hormones.md#52-the-intracrine--local-hyperestrogenism-model), a model
 that chapter describes as never having been tested directly. It was testable in public data all
-along.
+along.~~ **Withdrawn.** It was not support for the model: the same gradient is
+present in control women, and on GREB1 it is larger in them. The paragraph is
+struck through rather than deleted so the mistake stays on the record.
 
 **But:** aromatase is known to be higher in gluteofemoral than abdominal fat in healthy women too.
 The question this cannot answer is whether the *gradient* is steeper in lipedema. That needs

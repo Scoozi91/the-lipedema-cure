@@ -61,10 +61,13 @@ original cause. That is the attraction: it is cause-agnostic.
 - **One drug already reverses a lipedema cellular phenotype.** PI3Kγ inhibition (IPI-549 /
   eganelisib) repolarised macrophages and normalised adipogenic lipid accumulation in lipedema
   tissue ex vivo (Wolf S et al., *Front Immunol* 2022, PMID 36605202).
-- **PIK3CG is elevated in the diseased depot in vivo** — +0.40 log2FC, p=0.0007, reproduced after
-  weight loss, from my re-analysis of GSE274137
-  ([analysis](../findings/depot-paired-expression.md#2-pi3kγ--the-one-druggable-target-with-an-ex-vivo-reversal--is-elevated-in-the-affected-depot)).
-  Independent cohort, different method, same target.
+- ~~**PIK3CG is elevated in the diseased depot in vivo** — +0.40 log2FC, p=0.0007, reproduced after
+  weight loss, from my re-analysis of GSE274137. Independent cohort, different method, same
+  target.~~ **Does not survive the control test.** In the ten control women the same depot
+  contrast gives +0.27 (p = 0.136), so the elevation is in line with normal leg fat and
+  cannot be called disease-specific
+  ([the control tests](../findings/control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+  The PI3Kγ target still rests on the ex-vivo reversal above, which is unaffected.
 - **Capillary fragility exceeds BMI- and WHR-matched obesity** (Szolnoky G et al., *Lymphology*
   2017, PMID 30248725).
 - **Macrophage content is genuinely raised**, and the M1/M2 argument appears to be a marker-panel
@@ -197,8 +200,13 @@ remove the driver.
 
 ### Honest assessment
 
-**The fastest credible route, and the one I would start today.** The drugs are generic, the
-mechanism now has in-vivo transcriptional support, the decisive falsifying experiment costs under
+**The fastest credible route, and the one I would start today** — on the strength of the
+clinical and in-vitro evidence above, **not** on expression data. The sentence that
+stood here claimed the mechanism "now has in-vivo transcriptional support"; that
+was the retracted aromatase result, and it is withdrawn ([the control
+tests](../findings/control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+The drugs are generic, the
+decisive falsifying experiment costs under
 $500k and uses tissue that is currently incinerated, and the first human readout is under two years
 away.
 

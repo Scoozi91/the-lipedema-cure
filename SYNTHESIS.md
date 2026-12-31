@@ -973,8 +973,9 @@ biosafety approval and the trained hands.
 The three groups we think are best placed to do this work are named openly, with
 the reasoning, in
 [`knowledge-base/17-what-the-experiment-costs.md`](knowledge-base/17-what-the-experiment-costs.md):
-**Prof. Rosalyn D. Abbott** (Biomedical Engineering and Materials Science &
-Engineering, Carnegie Mellon University) — senior author of the 2026 review of
+**Prof. Rosalyn D. Abbott** (Associate Professor of Biomedical Engineering,
+Carnegie Mellon University, with a courtesy appointment in Materials Science and
+Engineering) — senior author of the 2026 review of
 *in vitro* lipedema models [27] and builder of the silk adipose scaffold that
 sustains lipid-laden cells from liquefied human adipose tissue for more than three
 months, with triglyceride content and glycerol secretion maintained (Abbott 2016

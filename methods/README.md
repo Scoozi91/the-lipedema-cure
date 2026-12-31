@@ -25,7 +25,7 @@ pip install numpy scipy pandas cobra h5py requests pypdf
 | Directory | What it does | Findings |
 |---|---|---|
 | [`depot-paired/`](depot-paired/) | Paired femoral-vs-abdominal differential expression in lipedema, **and the two control comparisons that refuted it** | [depot-paired-expression](../findings/depot-paired-expression.md), [control-tests](../findings/control-tests-and-retractions.md) |
-| [`depot-surfaceome/`](depot-surfaceome/) | Asks whether any **reproducibly leg-enriched surface or matrix protein** exists, by inverting the control test: concordance between cohorts instead of residual. Then deconvolves the samples against the Emont adipose atlas and re-fits the depot model with composition as a covariate | [targeting-the-fibrotic-matrix](../findings/targeting-the-fibrotic-matrix.md) |
+| [`depot-surfaceome/`](depot-surfaceome/) | Asks whether any **reproducibly leg-enriched surface or matrix protein** exists, by inverting the control test: concordance between cohorts instead of residual. Then deconvolves the samples against the Emont adipose atlas and re-fits the depot model with composition as a covariate, tests the NABA matrisome sets at set level, and audits every survivor across the 54 GTEx tissues | [targeting-the-fibrotic-matrix](../findings/targeting-the-fibrotic-matrix.md) |
 | [`composition-test/`](composition-test/) | Tests whether a candidate gene list is really a cell-composition shift | [control-tests](../findings/control-tests-and-retractions.md) |
 | [`morgan-cross/`](morgan-cross/) | Crosses the Morgan 469-gene family list against depot-differential expression | [control-tests](../findings/control-tests-and-retractions.md) |
 | [`lipleg-stage/`](lipleg-stage/) | Stage-stratified re-analysis of the LIPLEG randomised trial, from the published tables | [lipleg-by-stage](../findings/lipleg-by-stage.md) |
@@ -50,6 +50,8 @@ python3 -I methods/morgan-cross/cross_morgan.py
 python3 -I methods/depot-surfaceome/depot_surface_targets.py   # reads only data-processed/
 python3 -I methods/depot-surfaceome/build_reference.py         # streams GSE176171, ~738 MB
 python3 -I methods/depot-surfaceome/deconvolve_and_adjust.py
+python3 -I methods/depot-surfaceome/matrisome_set_test.py      # NABA sets, set-level
+python3 -I methods/depot-surfaceome/gtex_specificity.py        # GTEx public API
 
 # 2. The trial re-analysis (no raw data needed; numbers are from the paper)
 python3 -I methods/lipleg-stage/stage_heterogeneity.py

@@ -31,6 +31,7 @@ decisions about anyone's treatment.
 |---|---|
 | **The whole project in one document, read start to finish** | **[SYNTHESIS.md](SYNTHESIS.md)** |
 | **What is established, refuted and open** | **[findings/](findings/)** |
+| Experiments we think someone should run, and why | [proposed-experiments/](proposed-experiments/) |
 | The literature, chapter by chapter | [knowledge-base/](knowledge-base/) |
 | Every paper and trial we could find | [literature/](literature/) |
 | How to get the raw data | [data-raw/](data-raw/) |
@@ -38,12 +39,16 @@ decisions about anyone's treatment.
 | The code that produced all of it | [methods/](methods/) |
 | A survey anyone may run, drafted and unfielded | [outreach/](outreach/) |
 
-### The six sections
+### The sections
 
 ```
 SYNTHESIS.md      One standalone paper: what we found, what we concluded, the
                   experiment we want to run, and what either outcome teaches
 findings/         What we concluded, what we retracted, and what is still open
+proposed-experiments/
+                  Speculative, and labelled as such: 17 experiments nobody has
+                  run, each with what it would settle, what would count as
+                  failure, what it cannot establish, and what it would cost
 knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,
                   genetics, hormones, treatment, trials, gaps, strategy, costs
 literature/       810 PubMed records, 93 registered trials, and the papers and

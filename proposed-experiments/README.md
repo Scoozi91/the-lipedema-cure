@@ -72,9 +72,17 @@ a fully specified entry looks like. The others are specified to the level of
 Numbered in the order they were drafted and listed in that order, which is
 **roughly** ascending cost — read the cost column rather than the position. Cost
 is not importance: the three questions we think matter most (E-10, E-12 and E-13)
-are also three of the most expensive, and the best value on the list is probably
-[**E-16**](05-conservative-treatment-mechanisms.md#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works),
-which is two biopsies added to a trial somebody else is already running.
+are also three of the most expensive.
+
+**If one experiment here gets run, we would like it to be
+[E-17](05-conservative-treatment-mechanisms.md#e-17--measure-sodium-chemically-in-liposuction-aspirate)** —
+sodium and glycosaminoglycan measured chemically in liposuction aspirate, which
+has never been done by any method, on tissue that is removed by the litre and
+discarded. The two next-best buys are
+[E-16](05-conservative-treatment-mechanisms.md#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works),
+two biopsies added to a trial somebody else is already running, and
+[E-04](02-reanalysis-and-measurement.md#e-04--test-cacna2d1-against-the-existing-pain-cohorts),
+a qPCR panel on a cohort that already exists.
 
 **Two entries are already struck through.** E-01 and E-02 were the two cheapest
 things on this list, they were run while this section was being drafted, and both
@@ -101,6 +109,7 @@ rather the struck-through rows accumulated than the list stayed tidy.
 | [**E-14**](04-biomarker-discovery.md#e-14--the-statin-natural-experiment) | The statin natural experiment (survey, already drafted) | ~$0 to us | an organisation with ethics cover | Probably null, and cheap to find out |
 | [**E-15**](02-reanalysis-and-measurement.md#e-15--the-dataset-that-does-not-exist-whole-tissue-paired-depot-controls) | Whole-tissue paired-depot transcriptomes from women **without** lipedema | $30k–60k | 10 control donors | Unlocks every depot analysis including the retracted ones |
 | [**E-16**](05-conservative-treatment-mechanisms.md#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works) | **Biopsy endpoint on a conservative therapy** — nobody has ever taken one | $20k–50k bolted on | an existing trial | No change in collagen. The null is the point |
+| [**E-17**](05-conservative-treatment-mechanisms.md#e-17--measure-sodium-chemically-in-liposuction-aspirate) | **Sodium and GAG measured chemically in liposuction aspirate** — never done by any method | $10k–30k | tissue that is currently discarded | Unsure, and it can embarrass either the hypothesis or the imaging |
 
 ### Entries deliberately not here
 

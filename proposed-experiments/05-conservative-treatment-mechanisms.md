@@ -1,4 +1,4 @@
-# Conservative treatment mechanisms — E-10, E-11, E-16
+# Conservative treatment mechanisms — E-10, E-11, E-16, E-17
 
 Almost every woman with lipedema is treated conservatively, worldwide, and
 **LIPLEG puts conservative therapy's 12-month pain-response rate at 8%** — after
@@ -15,8 +15,14 @@ These three entries test it, from three
 directions: change the sodium input (E-10), substitute the therapy that moves it
 (E-11), and finally look at the tissue (E-16).
 
-> **Speculative.** Neither has been done. Nothing here is medical advice, and
-> nothing here is a reason to buy a device.
+> **Speculative.** None of these has been done. Nothing here is medical advice,
+> and nothing here is a reason to buy a device.
+>
+> This page cites `findings/the-sodium-observation.md`, which examines the sodium
+> measurement itself and is the authority for every number here. **If that link is
+> dead, it has not landed yet** — it arrives in a separate change, and the caveats
+> below are reproduced here in full so that this page stands on its own either
+> way.
 
 ---
 
@@ -33,7 +39,9 @@ Four findings, from four unrelated groups and four different methods:
 2. **Manual lymphatic drainage lowers skin sodium and pain in the same session.**
    Skin sodium **17.7 → 14.8 mmol/L (p = 0.001)** after one standardised hour,
    with skin T2 56 → 43 ms, in 15 patients (Nöll E, Henkel A, Cornely ME,
-   Dinnendahl R et al., *Front Cell Dev Biol* 2026, PMID 42909292).
+   Dinnendahl R et al., *Front Cell Dev Biol* 2026, PMID 42909292). **Read this
+   one with the measurement caveat below — the change is 2.9 mmol/L against a
+   published reproducibility coefficient of 3.82.**
 3. **A second, independent group moved it with a different therapy on a different
    timescale.** Nine visits of multimodal physical therapy over six weeks, five
    women: **leg skin sodium d = −1.2, SAT sodium d = −0.9**, pain d = −2.5
@@ -59,50 +67,116 @@ and electrolyte clearance (Machnik A, Titze J et al., *Nat Med* 2009, PMID
 19412173; Wiig H et al., *J Clin Invest* 2013, PMID 23722907). Deleting TonEBP in
 myeloid cells, or blocking VEGFR3, **raises** tissue sodium.
 
-**That would join the two best-replicated observations in lipedema tissue —
-raised sodium and macrophage enrichment — and it has never been tested in the
-disease.** It also offers a reading of the field's most annoying contradiction:
-Cifarelli found *lower* VEGFC in thigh tissue while Felmerer found *higher* serum
-VEGF-C. On the Machnik model, **low tissue VEGFC in a sodium-loaded depot is the
-lesion that would allow sodium to accumulate** — a failure of local macrophage
-buffering rather than its activation.
+In mice this is as good as mechanism gets: deplete the phagocytes, delete myeloid
+TonEBP or trap VEGF-C with soluble VEGFR3 and tissue sodium and blood pressure
+both rise. **In lipedema it has never been tested in any form** — no TonEBP/NFAT5
+staining, no tissue VEGF-C protein, no VEGFR3 assessment against measured sodium,
+in any published lipedema study we can find.
 
-**Three honest discounts on that chain**, all of which the entries below are
+> #### We proposed a reading of this and then withdrew it
+>
+> An earlier version of this page read the Cifarelli/Felmerer VEGF-C
+> contradiction as a **blunted local buffering response** in lipedema: low tissue
+> VEGFC in a sodium-loaded depot being the lesion that lets sodium accumulate.
+> **Our own data does not support that.** VEGFC is down in the affected depot
+> (−0.65, FDR 0.020) and **down just as far in women without lipedema** (−0.72,
+> p = 0.005). It is positional, not pathological, and the blunted-buffering
+> reading is withdrawn.
+>
+> **What replaces it is better and fits the rest of this repository.** The same
+> pre-specified 67-gene panel found **XYLT1** — the rate-limiting
+> glycosaminoglycan-initiation enzyme, and the specific gene Fischereder found
+> correlated with tissue sodium in human arteries (PMID 28446462) — **up** in the
+> affected depot (+0.62, FDR 0.012), and concordant in controls (+0.43,
+> p = 0.069). Put the two together:
+>
+> **Gluteofemoral fat is constitutionally a low-VEGF-C, high-GAG-initiation
+> depot, in everyone.** If VEGF-C is the clearance arm and GAG chains are the
+> store, the leg is the depot with the smallest clearance capacity and the
+> largest store **before any disease exists**. That is a *positional* explanation
+> for why the sodium phenotype is regional — calf yes, forearm no, brain no — and
+> it is the same answer this repository reached about targeting: what makes leg
+> fat different is positional identity, written in HOX genes.
+>
+> **It is a post-hoc reading of a pre-specified panel in nine women against a
+> ten-woman control cohort of the wrong tissue preparation. It is not a finding**,
+> and the full working is in
+> [`findings/the-sodium-observation.md`](../findings/the-sodium-observation.md) §5.
+
+**Three honest discounts on the chain**, all of which the entries below are
 designed around rather than against:
 
-- **The macrophage–TonEBP–VEGF-C step rests entirely on published literature in
-  other tissues and other diseases. None of it is our data and none of it is
-  lipedema.** We can find no paper testing TonEBP/NFAT5 or the macrophage–VEGF-C
-  axis in lipedema tissue.
+- **The macrophage–TonEBP–VEGF-C step is a mouse chain with human fragments.**
+  The human evidence is three correlational studies, one inaccessible drug pilot,
+  and one negative result: seven days of salt loading raised skin Na⁺:K⁺ while
+  **plasma VEGF-C did not change** (PMID 28974570), and in human skin biopsies the
+  axis's components co-vary but **hypertensive and control groups did not differ
+  in skin sodium at all** (PMID 37639949).
 - **The GAG-buffer model is not settled.** Thowsen IM, Wiig H et al., *J Physiol*
   2022 (PMID 35377950) found sodium shifted **intracellularly** and *not*
   osmotically inactivated by GAGs in two rat salt models. [CONTESTED], and this
   repository should not treat it as decided.
-- **Our own re-analysis does not support an M2 macrophage skew.** In the depot
-  comparison CD163, MRC1 and CSF1R all move *more* in women without lipedema than
-  in patients (+0.83/+0.62/+0.53 against +0.41/+0.41/+0.25), giving negative
-  interactions, and the myeloid block is the part that attenuates by a median 49%
-  under composition correction. Whatever the macrophages are doing, our data does
-  not show a disease-specific polarisation
-  ([control tests](../findings/control-tests-and-retractions.md), [fibrotic matrix §1d](../findings/targeting-the-fibrotic-matrix.md#1d-corrected-against-a-single-cell-reference--and-it-changes-two-things)).
-  And there is **no sodium-handling transcriptional programme** either — SCNN1A
-  +0.12, SLC9A1 +0.01, NFAT5 −0.09, nothing significant. The imaging phenotype is
-  real and the tissue is not transcribing it, which fits a biophysical property
-  rather than a regulated one, and is also what a measurement artefact would look
-  like.
+- **Our own data cannot speak to macrophage polarity at all.** CD163 rises *more*
+  in control women (+0.83, p = 0.018) than in patients (+0.41, p = 0.030) in the
+  same contrast, and the myeloid block attenuates by a median 49% under
+  composition correction. The macrophage half of the chain rests entirely on
+  published histology and cytometry, not on anything we computed.
 
-**The sample sizes on the two human results are 15 and 5.** Neither is controlled.
-They are the reason to run a trial, not a reason to believe a mechanism.
+And **NFAT5 itself is flat** in the affected depot (−0.07, FDR 0.31), with the
+TonEBP target set scattering rather than moving together. That is a weak test of a
+mechanism that works by nuclear translocation rather than transcript abundance —
+which is the point: **transcription is the wrong assay for this entire question**,
+and E-17 below is the right one.
 
-**What argues against it, and must be said:** our own depot analysis found **no
-sodium-handling transcriptional programme at all** — SCNN1A +0.12, SCNN1B −0.08,
-SLC9A1 +0.01, NFAT5 −0.09, SGK1 +0.42, ATP1A1 +0.14, nothing significant
-([fibrotic matrix §1c](../findings/targeting-the-fibrotic-matrix.md#1c-the-negatives-which-matter-as-much)).
-The imaging phenotype is real and the tissue is not transcribing it. That is
-consistent with a **biophysical** property rather than a regulated one, which is
-how we read it — but it is also exactly what you would see if the sodium story
-were a measurement artefact, and an honest reader should hold that possibility
-open.
+### ⚠️ The measurement problem, which every sodium-MRI endpoint on this page inherits
+
+This is the most important caveat in this directory and it was added after the
+entries were drafted, because
+[examining the sodium observation](../findings/the-sodium-observation.md) turned
+up two things that change how these trials must be designed.
+
+**1. The published lipedema therapy effect is below the method's own noise
+floor.** MLD lowered skin sodium by **2.9 mmol/L** (PMID 42909292). The
+reproducibility coefficient for leg skin sodium in 16 untreated controls scanned
+twice is **3.82 mmol/L** (Taylor SL, Crescenzi RL et al., *Lymphat Res Biol* 2026,
+PMID 41883042). The six-week multimodal study reported effect sizes only, so it
+cannot be checked. **The one therapy result that clears its own reproducibility
+limit is in lymphedema, not lipedema** — complete decongestive therapy, −4.32
+mmol/L against the 3.82 RPC, with the adipose change (2.27) falling below its own
+larger RPC of 5.83. A within-cohort p of 0.001 can be a real group signal while
+being an unusable individual measurement; both can be true at once.
+
+**2. A ²³Na signal change does not prove a sodium content change.** After ankle
+flexion–extension exercise, calf **²³Na image intensity rose 34 ± 7%** while
+pulse-acquired spectra and the calculated sodium concentration **did not change**
+— the authors attributed it to a change in sodium–macromolecular interaction
+rather than content (Bansal N et al., *J Magn Reson Imaging* 2000, PMID 10813863).
+**A one-hour hands-on therapy is exactly the setting where that confound applies,
+and no lipedema study has excluded it.**
+
+**What every entry below therefore requires, and what we would reject a protocol
+for omitting:**
+
+- **Scan untreated participants twice first and publish the site's own
+  reproducibility coefficient**, before any therapy claim. A coefficient from
+  another site's sequence is indicative, not transferable.
+- **Power the trial against that coefficient**, not against the published effect.
+- **Pre-specify that a change below the RPC is a negative result**, however good
+  the p-value looks.
+- **Do not use absolute sodium thresholds across sites.** Control skin sodium is
+  reported as 11.9, 14.4 and 12.3 mmol/L in three studies whose case–control
+  *differences* are 3.0, 1.9 and 5.4 — the disagreement between studies is the
+  size of the effect.
+
+None of this touches the **case–control** elevation, which has replicated three
+times with the regional specificity intact (calf yes, forearm no, brain no) and
+should be trusted. It is the **therapy-response** claim that is fragile, and
+E-10 survives it best because its intervention is the one with a double-blind
+sodium result behind it.
+
+**The sample sizes on the two human therapy results are 15 and 5**, neither
+controlled. They are the reason to run a trial, not a reason to believe a
+mechanism.
 
 ---
 
@@ -158,6 +232,14 @@ distinguished from the Lundanes result it is built on.
 in the Crescenzi data, so a change there would indicate a global rather than
 regional effect, which is important and currently unmeasurable any other way.
 
+**Plus the two things the measurement caveat above makes mandatory:** scan a set
+of untreated participants twice on this site's own sequence and **publish the
+reproducibility coefficient before the trial reports**, and pre-specify that a
+change below it is negative. A 12-week dietary intervention is the setting where
+this is most affordable — the second control scan is cheap relative to the trial,
+and unlike a one-hour hands-on therapy there is no plausible acute
+sodium–macromolecular binding change to confound it.
+
 ### Primary readout
 
 **Change in calf subcutaneous tissue sodium concentration on ²³Na MRI.**
@@ -165,8 +247,9 @@ Co-primary: change in leg pain on a numerical rating scale.
 
 ### Succeeds if / Fails if
 
-**Succeeds** if tissue sodium falls significantly more in the intervention arm
-**and** pain falls by ≥1 point more. **Fails** if either misses — and the
+**Succeeds** if tissue sodium falls more in the intervention arm **by more than
+this site's published reproducibility coefficient** — not merely significantly —
+**and** pain falls by ≥1 point more. **Fails** if either misses, and the
 informative partial result is **sodium falling without pain falling**, which would
 show the mechanism is modifiable and not the symptom's cause, and would redirect a
 good deal of this field's reasoning.
@@ -290,13 +373,31 @@ primary one** — it is what the existing vibration literature used, it is the
 easiest thing to move with compression and positioning, and it is the least
 convincing.
 
+> **This entry is the one most exposed to the measurement problem above, and the
+> design has to answer it twice over.** Vibration is mechanical energy delivered
+> to the tissue, and the published confound is that **mechanical activity changed
+> the ²³Na signal by 34% with no change in sodium content** (PMID 10813863). So:
+> **scan no sooner than 24 hours after the last session in every arm**, publish
+> the site's reproducibility coefficient first, and treat a change below it as
+> negative. An eight-week endpoint measured immediately after a vibration session
+> would be close to uninterpretable, and that is a trap a well-meaning protocol
+> would walk straight into.
+
 ### Succeeds if / Fails if
 
 **Succeeds** if arm B is non-inferior to arm A on tissue sodium with a
-pre-specified margin **and** both beat sham on pain. **Fails** if B does not beat
-sham — in which case the Schneider result was the artefact its effect sizes
-suggest, and **the field should stop recommending vibration devices**, which it
-currently does informally and without evidence.
+pre-specified margin, **with both exceeding the site's reproducibility
+coefficient**, and both beat sham on pain. **Fails** if B does not beat sham — in
+which case the Schneider result was the artefact its effect sizes suggest, and
+**the field should stop recommending vibration devices**, which it currently does
+informally and without evidence.
+
+**A likely and awkward outcome to pre-specify for: neither arm clears the
+reproducibility coefficient.** On the only published yardstick, the MLD comparator
+itself did not. If that happens the trial has not shown vibration fails; it has
+shown that **this endpoint cannot answer the question at eight weeks**, and the
+answer moves to E-17's chemical measurement. Say so in the protocol rather than
+discovering it in the discussion section.
 
 ### Expected outcome
 
@@ -457,3 +558,130 @@ methods and published the stage–fibrosis relationship; the **NTNU group** has
 randomised trials recruiting now. This is an ask of the form "add two biopsies and
 a histology panel to the study you are already doing", which is the most likely
 collaboration request on this page to actually be accepted.
+
+---
+
+## E-17 — Measure sodium chemically in liposuction aspirate
+
+> **The best experiment in this directory, and among the cheapest.** It was added
+> after everything above, because examining the sodium literature turned up a hole
+> rather than an answer.
+
+### Question
+
+**Is there more sodium, and more glycosaminoglycan, in affected lipedema tissue
+than in the same patient's spared tissue — measured chemically rather than by
+MRI?**
+
+### Why it follows
+
+**Every sodium measurement that exists in lipedema is an MRI measurement.** Not
+one biopsy, not one aspirate, no ion chromatography, no dry ashing, and **no
+measurement of the tissue's glycosaminoglycan content by any method, ever.**
+
+That is a remarkable gap, because:
+
+- **The MRI signal has a known confound.** It can move 34% without sodium content
+  moving at all (PMID 10813863). Nobody has ever checked the imaging against a
+  chemical assay in this disease, so **nobody knows whether the entire lipedema
+  sodium literature is measuring sodium content or sodium–macromolecular
+  binding.**
+- **The GAG-store hypothesis has never been tested in this tissue.** The proposed
+  mechanism for regional sodium is storage on negatively charged GAG chains
+  (Titze 2004, PMID 14975935; human correlation Fischereder 2017, PMID 28446462),
+  and it is [CONTESTED] by a rat study that found sodium shifted intracellularly
+  instead (PMID 35377950). **Measuring GAG content in affected versus spared human
+  adipose would be the first direct test in the disease.**
+- **Our own transcriptional result predicts a specific answer.** XYLT1, the
+  rate-limiting GAG-initiation enzyme, is up in the affected depot — and up in
+  control women too. If the leg is a high-GAG-initiation depot positionally, then
+  **GAG content should be higher in femoral than abdominal tissue in everyone**,
+  and the disease-specific question becomes what loads the store rather than what
+  builds it. This experiment is the cheapest way to find out.
+
+**And the material is free.** Lipedema liposuction removes a mean **6,111 mL of
+the affected tissue per treatment course**. It is currently **discarded**. The
+chemical methods are century-old, cheap and available in any analytical
+laboratory.
+
+### Design
+
+Paired **femoral and abdominal** aspirate from the same patient, collected during
+a liposuction course that is happening anyway, n ≥ 15. Where a surgeon operates
+only the legs, pair against whatever spared-site tissue the procedure already
+yields and record the limitation.
+
+| Measurement | Method | Why this one |
+|---|---|---|
+| **Na⁺ and K⁺ per g dry weight** | Ion chromatography, or dry ashing with flame photometry | The reference methods, and the ones every biopsy study in this literature used |
+| **Water content** | Wet-to-dry weight | Sodium per dry weight and per wet weight answer different questions; report both |
+| **Total GAG** | Dimethylmethylene blue or uronic acid assay, with Alcian blue histology on a subsample | The first GAG quantification in lipedema tissue |
+| **GAG species** | Disaccharide analysis where affordable | Chondroitin/dermatan versus hyaluronan matters for the charge-density argument |
+| **Reference comparison** | **Pre-operative ²³Na MRI in the same patient, same limb, same region where feasible** | The whole point: does the imaging track the chemistry? |
+
+Add non-lipedema aspirate from cosmetic liposuction where consent allows — this
+is the only realistic route to a control arm, and it is usually available at the
+same centres.
+
+**Tumescent fluid is the obvious threat to validity and must be handled
+explicitly**: liposuction aspirate is diluted with litres of saline-based
+tumescent solution, which is itself a sodium load. The protocol needs a
+**pre-infiltration core or punch sample** as the primary specimen, with aspirate
+used for the GAG and matrix measures where dilution matters less, and the
+tumescent composition and volume recorded per site. **An analysis that ignores
+this will measure the surgeon's saline.** It is solvable and it is the reason this
+experiment needs a protocol rather than a cooler box.
+
+### Primary readout
+
+**Sodium per g dry weight, femoral versus abdominal, paired within patient.**
+Co-primary: total GAG content in the same samples. Secondary: correlation of
+tissue sodium with the same patient's pre-operative MRI-derived value.
+
+### Succeeds if / Fails if
+
+**Succeeds** if femoral tissue sodium exceeds abdominal within patients and
+correlates with the imaging. **Fails** if aspirate sodium does not differ by
+depot, or does not track the scan — **and that failure is the most valuable result
+available in this entire area**, because it would mean the imaging literature is
+reporting binding state rather than content, and every therapy-response claim
+built on it would need re-reading.
+
+### Expected outcome
+
+**We expect a depot difference in GAG content and we are genuinely unsure about
+sodium.** The honest position is that this experiment can embarrass the sodium
+hypothesis, embarrass the imaging, or confirm both, and that nobody can currently
+say which. **That is exactly why it should be first in the queue.**
+
+### What it cannot establish
+
+- **Not disease specificity, without a control arm.** Paired femoral-versus-
+  abdominal in lipedema patients alone cannot separate disease from positional
+  biology — which is this repository's single most-repeated lesson, and the
+  reason the design asks for cosmetic-surgery aspirate.
+- **Not causation, and nothing about pain.**
+- **Not what the intact tissue was doing.** Aspirate is mechanically disrupted,
+  diluted and partly lysed; it is a sample of composition, not of architecture.
+- **It cannot validate ²³Na MRI as a method**, only check whether it tracks
+  chemistry in one tissue in one disease.
+
+### Cost and resources
+
+**$10,000–30,000.** Ion chromatography and a DMMB assay are inexpensive per
+sample; there is no new procedure, no additional patient risk, and no drug.
+**The costs are ethics approval for research use of discarded tissue, a consent
+amendment, and somebody's time in theatre with sample tubes** — and consent for
+research use of surgical waste is among the most routine approvals there is.
+
+### Who could run it
+
+**Any lipedema liposuction centre with an analytical chemistry collaborator.** The
+German and Austrian centres operate at the volume where 15 paired samples is a
+few weeks of theatre lists. Pairing with Vanderbilt — who hold the imaging
+cohorts and published the reproducibility coefficient — would add the MRI
+comparison that makes it decisive.
+
+**If one experiment on this page gets run, we would like it to be this one.** It
+answers a question nobody has asked, on material that is thrown away, at a cost
+that does not need a grant.

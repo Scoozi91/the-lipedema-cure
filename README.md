@@ -46,7 +46,7 @@ SYNTHESIS.md      One standalone paper: what we found, what we concluded, the
                   experiment we want to run, and what either outcome teaches
 findings/         What we concluded, what we retracted, and what is still open
 proposed-experiments/
-                  Speculative, and labelled as such: 16 experiments nobody has
+                  Speculative, and labelled as such: 17 experiments nobody has
                   run, each with what it would settle, what would count as
                   failure, what it cannot establish, and what it would cost
 knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,

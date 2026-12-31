@@ -10,7 +10,7 @@ Licence: [CC BY 4.0](LICENSE). Not peer-reviewed. **Not medical advice.**
 > a published paper, with a working PubMed link in [§10](#10-references). Where a
 > number comes from our own re-analysis, the script that produced it is named.
 >
-> **Two of the five original analyses in this repository were retracted by our own
+> **Two of the six original analyses in this repository were retracted by our own
 > follow-up tests, and a third was reduced to nothing by a better method.** Those
 > negative results are given the same space here as the positive ones, because on
 > our assessment they are the more useful half of the work. If you read only one
@@ -39,12 +39,13 @@ Lipedema is a chronic, female-predominant disorder of subcutaneous adipose tissu
 affecting an estimated 10% of women. It has no diagnostic test, no animal model,
 no validated biomarker, and — as of 2026 — exactly one therapy with Level 1
 evidence, which is liposuction: the removal of the affected tissue rather than the
-treatment of the disease (Podda 2026 [1]). More than half of everything ever
-published on it appeared in the last three years.
+treatment of the disease (Podda 2026 [1]). Of the 810 PubMed records we indexed,
+**377 (46%) appeared in the last three years and 454 (56%) in the last four**
+([§3.1](#31-the-corpus)).
 
 We assembled the published corpus (810 indexed PubMed records, 93 registered
 trials) into 18 referenced chapters, then re-analysed the public molecular data to
-test what could be tested without a laboratory. Five analyses were run. This is
+test what could be tested without a laboratory. Six analyses were run. This is
 what came out:
 
 | # | Analysis | Verdict |
@@ -158,9 +159,9 @@ no randomised data exists.
 
 One therapy has Level 1 evidence. **LIPLEG** (Podda 2026 [1], *Lancet*,
 PMID 42692034) randomised 410 women in Germany to liposuction or conservative
-therapy: 68.3% vs 7.6% achieved a ≥2-point pain reduction at 12 months, pooled
-OR 26.3 (13.2–52.6). It is tissue removal, with a 47% adverse-event rate and 8%
-serious adverse events. It is not disease modification, and the authors do not
+therapy: 68.3% vs 7.6% achieved a ≥2-point pain reduction at 12 months,
+**OR 26.2 (95% CI 13.1–52.5)** as the paper reports it. It is tissue removal, with
+a 47% adverse-event rate and 8% serious adverse events. It is not disease modification, and the authors do not
 claim it is.
 
 Full detail: [`knowledge-base/09-treatments.md`](knowledge-base/09-treatments.md),
@@ -318,9 +319,9 @@ speak to the timing question.
 | Stage | Liposuction responders | Conservative | OR (95% CI) |
 |---|---|---|---|
 | I | 61/90 (**67.8%**) | 4/42 (9.5%) | 20.0 (6.5–61.3) |
-| II | 69/95 (**72.6%**) | 3/45 (6.7%) | 37.2 (10.6–130.4) |
+| II | 69/95 (**72.6%**) | 3/45 (6.7%) | 37.2 (10.6–130.3) |
 | III | 60/93 (**64.5%**) | 3/45 (6.7%) | 25.5 (7.3–88.5) |
-| **Total** | 190/278 (68.3%) | 10/132 (7.6%) | **26.3 (13.2–52.6)** |
+| **Total** | 190/278 (68.3%) | 10/132 (7.6%) | **26.3 (13.2–52.6)**, ours; the paper reports **26.2 (13.1–52.5)** |
 
 - Woolf test for homogeneity of odds ratios: **χ² = 0.52, df = 2, *p* = 0.770.**
 - Response rates 67.8 / 72.6 / 64.5%: **χ² = 1.45, *p* = 0.484.**
@@ -332,21 +333,26 @@ considered in patients at all stages", and that is exactly what the data say.
 **Where patients end up does vary, and a forest plot of odds ratios conceals it
 completely.**
 
-| Stage | Baseline pain | Pain at 12 months | Change | Treatment difference (95% CI) |
-|---|---|---|---|---|
-| I | 5.5 | **1.8** | −3.7 | −4.24 (−4.99 to −3.49) |
-| II | 6.4 | 2.7 | −3.7 | −3.85 (−4.58 to −3.12) |
-| III | 6.8 | **3.1** | −3.7 | −3.98 (−4.87 to −3.09) |
+| Stage | Baseline pain | Pain at 12 months | Change (descriptive) | Change (MMRM) | Treatment difference (95% CI) |
+|---|---|---|---|---|---|
+| I | 5.5 | **1.8** | −3.87 | −3.76 | −4.24 (−4.99 to −3.49) |
+| II | 6.4 | 2.7 | −3.69 | −3.68 | −3.85 (−4.58 to −3.12) |
+| III | 6.8 | **3.1** | −3.67 | −3.41 | −3.98 (−4.87 to −3.09) |
 
-MMRM estimated marginal means at 12 months: 1.85 / 2.37 / 2.92.
+MMRM estimated marginal means at 12 months: 1.85 / 2.37 / 2.92; all-stage mean
+change −3.74.
 
-The pain *reduction* is constant to one decimal place: **−3.7 points at every
-stage.** The pain patients are *left with* is not: **1.8 at stage I, 3.1 at stage
-III**, because stage I patients start at 5.5 and stage III at 6.8. Liposuction
+The pain *reduction* is near-constant — **−3.87, −3.69 and −3.67 points by the
+trial's descriptive analysis, a spread of 0.2** (and −3.76 / −3.68 / −3.41 in the
+MMRM, where stage III is the *smallest* reduction, not the largest). The pain
+patients are *left with* is not constant: **1.8 at stage I, 3.1 at stage III**,
+because stage I patients start at 5.5 and stage III at 6.8. Liposuction
 subtracts a roughly fixed amount of pain; where you finish depends on where you
 started. A 1.3-point gap in residual pain is not a rounding error — the trial's own
 definition of success was a 2-point reduction, so this is most of a clinically
-meaningful unit, permanently.
+meaningful unit, permanently. (On the MMRM means the gap is 1.07 points, and the
+MMRM also shows stage III getting slightly *less* reduction, which strengthens
+rather than weakens the point.)
 
 **And treating late costs substantially more surgery for the same benefit.**
 
@@ -379,10 +385,10 @@ harm which needs no new biology to act on.
    stage I, most likely a floor effect. The case for early surgery should rest on
    pain and avoided surgical burden, not on quality-of-life claims.
 
-A secondary conclusion for trial design: **because the pain reduction is a
-near-constant 3.7 points regardless of stage, future primary endpoints should be
-residual pain, not pain reduction.** Reduction is blind to precisely the effect
-that matters.
+A secondary conclusion for trial design: **because the pain reduction is
+near-constant at roughly 3.7 points regardless of stage, future primary endpoints
+should be residual pain, not pain reduction.** Reduction is blind to precisely the
+effect that matters.
 
 Full analysis: [`findings/lipleg-by-stage.md`](findings/lipleg-by-stage.md).
 
@@ -527,9 +533,11 @@ depot data.
 | Mean \|interaction\| vs background | **0.191 vs 0.193** — indistinguishable |
 
 Of the 14 Morgan genes that are depot-differential, **10 show the same effect in
-control women**. The four flat in controls (TTL, RBMX, RRP7A, MAN1A1) have effect
-sizes of 0.15–0.20 log2 units and no plausible mechanism. The largest-effect
-Morgan genes (UNC5C −2.29, APOB −1.94, NWD2 −1.38, PCLO −1.24) are all equally
+control women**. The four flat in controls (ctrl *p* > 0.1) are **TTL, HMCN2, RBMX
+and RRP7A**; three of them move by only 0.15–0.20 log2 units, and HMCN2 — the one
+with a real effect size (+0.79) and the only one of the four carrying a HIGH-impact
+variant — has no plausible mechanism for a depot-restricted effect. The
+largest-effect Morgan genes (UNC5C −2.29, APOB −1.94, NWD2 −1.38, PCLO −1.24) are all equally
 depot-differential in controls. Morgan's three reported GO enrichments barely touch
 the expressed transcriptome.
 
@@ -572,9 +580,17 @@ identical.**
 | Carnitine shuttle | down | ❌ | ❌ |
 | Pentose phosphate pathway | up | ❌ | ❌ |
 
-**Zero of eight**, including all three that survived the floor sweep. No subsystem
-is over-represented among the reactions only one depot's transcriptome supports, at
-any threshold, at anything approaching significance. Flux contrasts at the loose
+**Zero of eight**, including all three that survived the floor sweep. **None of the
+eight predicted subsystems** is over-represented among the reactions only one
+depot's transcriptome supports, at any threshold, at anything approaching
+significance (smallest *p* across the eight: 0.19). Other subsystems do come up
+significant — at the strict threshold, bile acid biosynthesis (20 vs 1, OR 16.7,
+*p* = 1.4×10⁻⁴), vitamin E metabolism (0 vs 12, *p* = 4.3×10⁻⁵) and transport
+(*p* = 7.9×10⁻⁴); the full table is
+[`data-processed/metabolic-model/nofloor_structural_enrichment.csv`](data-processed/metabolic-model/nofloor_structural_enrichment.csv).
+We do not interpret them: they move between thresholds, they are not what the model
+was built to test, and the transport result below shows how the algorithm
+manufactures this kind of row. Flux contrasts at the loose
 threshold are negligible: glycolysis log2FC **+0.028**, OXPHOS **+0.010**, TCA
 **−0.093**. Biomass flux is **identical to thirteen decimal places** in both depots
 (89.12458667755466 vs 89.12458667755476).
@@ -959,10 +975,14 @@ the reasoning, in
 [`knowledge-base/17-what-the-experiment-costs.md`](knowledge-base/17-what-the-experiment-costs.md):
 **Prof. Rosalyn D. Abbott** (Biomedical Engineering and Materials Science &
 Engineering, Carnegie Mellon University) — senior author of the 2026 review of
-*in vitro* lipedema models [27] and builder of the silk adipose scaffold that keeps
-all four adipose cell types alive and metabolically active for three months
-(Abbott 2016 [30]); **Sara Al-Ghadban** (Plastic Surgery, Maxillofacial & Oral
-Health, University of Virginia) — the only group that has published lipedema ASC
+*in vitro* lipedema models [27] and builder of the silk adipose scaffold that
+sustains lipid-laden cells from liquefied human adipose tissue for more than three
+months, with triglyceride content and glycerol secretion maintained (Abbott 2016
+[30]; the paper does not show that every seeded cell type stays viable for three
+months — viability staining was at day 4, and
+[`knowledge-base/16`](knowledge-base/16-models-to-build-or-adopt.md) records what
+it does and does not establish); **Sara Al-Ghadban** (Plastic Surgery,
+Maxillofacial & Oral Health, University of Virginia) — the only group that has published lipedema ASC
 spheroids and the 2D-versus-3D estrogen reversal [31]; and **Eleni Priglinger** and
 **Karin Strohmeier** (Ludwig Boltzmann Institute for Traumatology, Vienna) — who
 produced the CDH5 endothelial barrier result [3]. The letters themselves are not
@@ -973,7 +993,7 @@ groups. The correction is kept visible in the chapter rather than silently fixed
 because getting a prospective collaborator's name and university wrong in the first
 line is the one error that guarantees no reply.
 
-### 8.7 The $0 and ~$200 steps that go alongside it
+### 8.7 The two no-cost steps that go alongside it
 
 **Send the protocol.** §8.2 is already a complete, specified, costed protocol with a
 success criterion and an offer to fund consumables. Sending it costs nothing and
@@ -981,7 +1001,10 @@ addresses the actual bottleneck. Most unsolicited research approaches fail becau
 they ask for something; this one arrives with the analysis done, the costs worked
 out, and its own weaknesses listed.
 
-**Propose the statin question to the people who already run patient surveys.** Mean
+**Propose the statin question to the people who already run patient surveys** — not
+run it ourselves, and not for "about $200", which is what an earlier version of
+[`knowledge-base/17`](knowledge-base/17-what-the-experiment-costs.md) wrongly
+costed it at. Mean
 age in the 2026 GLP-1 lipedema survey [16] was 52.4 — an age at which statin
 prescribing is common for ordinary cardiovascular reasons. A meaningful number of
 women with lipedema have been taking our top candidate for years, incidentally, and
@@ -1083,7 +1106,7 @@ rather than typed, is in
 22. Robinson JL, Kocabaş P, Wang H et al. An atlas of human metabolism. *Sci Signal* 2020. doi:10.1126/scisignal.aaz1482. [PMID 32209698](https://pubmed.ncbi.nlm.nih.gov/32209698/). *(Human-GEM, CC BY 4.0, SysBioChalmers.)*
 23. Vlassis N, Pacheco MP, Sauter T. Fast reconstruction of compact context-specific metabolic network models. *PLoS Comput Biol* 2014. doi:10.1371/journal.pcbi.1003424. [PMID 24453953](https://pubmed.ncbi.nlm.nih.gov/24453953/). *(FASTCORE.)*
 24. Kaftalli J, Donato K, Bonetti G et al. Aldo-keto reductase 1C2 (AKR1C2) as the second gene associated to non-syndromic primary lipedema. *Eur Rev Med Pharmacol Sci* 2023. doi:10.26355/eurrev_202312_34697. [PMID 38112953](https://pubmed.ncbi.nlm.nih.gov/38112953/).
-25. Kaftalli J, Donato K, Bonetti G et al. Author Correction to the above. *Eur Rev Med Pharmacol Sci* 2024. doi:10.26355/eurrev_202403_35776. [PMID 38567622](https://pubmed.ncbi.nlm.nih.gov/38567622/).
+25. Kaftalli J, Donato K, Bonetti G et al. Author Correction: Aldo-keto reductase 1C2 (AKR1C2) as the second gene associated to non-syndromic primary lipedema: investigating activating mutations. *Eur Rev Med Pharmacol Sci* 2024. doi:10.26355/eurrev_202403_35776. [PMID 38567622](https://pubmed.ncbi.nlm.nih.gov/38567622/).
 26. Felmerer G, Stylianaki A, Hollmén M et al. Increased levels of VEGF-C and macrophage infiltration in lipedema patients without changes in lymphatic vascular morphology. *Sci Rep* 2020. doi:10.1038/s41598-020-67987-3. [PMID 32616854](https://pubmed.ncbi.nlm.nih.gov/32616854/).
 27. Soni K, Abbott RD. New Frontiers in modeling the lipedema microenvironment in vitro. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.1816014. [PMID 42093722](https://pubmed.ncbi.nlm.nih.gov/42093722/).
 28. Cifarelli V, Smith GI, Gonzalez-Nieves S et al. Adipose Tissue Biology and Effect of Weight Loss in Women With Lipedema. *Diabetes* 2025. doi:10.2337/db24-0890. [PMID 39652636](https://pubmed.ncbi.nlm.nih.gov/39652636/).

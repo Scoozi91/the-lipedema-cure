@@ -95,7 +95,7 @@ After subtracting the control depot effect, a short candidate list remains — g
 lipedema whose depot effect is absent or opposite in controls. Full table in
 `lipedema_vs_control_depot_effect.csv`. The largest residuals:
 
-> ⚠️ **This residual list is retired.** See [the composition test](control-tests-and-retractions.md#2-does-anything-survive-as-lipedema-specific--almost-certainly-not--and-i-can-show-why):
+> ⚠️ **This residual list is retired.** See [the composition test](control-tests-and-retractions.md#2-does-anything-survive-as-lipedema-specific-almost-certainly-not--and-i-can-show-why):
 > PRG4 correlates at r = +0.84 with the myeloid composition shift and HS3ST2 at +0.58. Both are
 > artefacts of comparing whole tissue against isolated adipocytes.
 

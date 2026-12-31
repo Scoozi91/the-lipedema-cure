@@ -368,4 +368,5 @@ are preprints, non-indexed journals, or records added to PubMed after the corpus
 was built. Their details in the chapter text come from the source itself and have
 not been machine-verified against PubMed metadata.
 
+- PMID 27197588 — cited in: 16-models-to-build-or-adopt, 17-what-the-experiment-costs
 - PMID 35524558 — cited in: 16-models-to-build-or-adopt

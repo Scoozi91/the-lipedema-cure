@@ -6,8 +6,8 @@ re-analyses of the public data — including the ones that failed.**
 Lipedema affects an estimated 10% of women. It has no diagnostic test, no animal
 model, no validated biomarker, and one treatment with Level 1 evidence that
 removes tissue rather than treating disease. The literature is small, recent and
-contradictory: **more than half of everything ever published on it appeared in the
-last three years.**
+contradictory: **46% of everything ever indexed on it appeared in the last three
+years, and 56% in the last four** (377 and 454 of our 810 PubMed records).
 
 This repository is an attempt to put all of it in one place, state plainly what is
 known, and test what can be tested with public data. It is not produced by a lab,
@@ -71,10 +71,11 @@ endothelial barrier failure, raised tissue sodium, preserved-to-enhanced insulin
 sensitivity, metabolic inflexibility — but has **not established a single causal
 step**, has **no animal model**, and has **no validated biomarker**. One
 disease-modifying therapy now has Level 1 evidence (liposuction, LIPLEG,
-*Lancet* 2026: 68% vs 8% achieving a ≥2-point pain reduction), but it is tissue
-removal, not disease modification; **no pharmacological agent has been shown
-effective**, and in 86 years only three drug trials have ever been registered for
-lipedema or its close relative Dercum's disease. A cure effort therefore starts
+*Lancet* 2026: 68% vs 8% achieving a ≥2-point pain reduction, OR 26.2
+[13.1–52.5]), but it is tissue removal, not disease modification; **no
+pharmacological agent has been shown effective**, and in 86 years only three drug
+trials have ever been registered for lipedema or its close relative Dercum's
+disease. A cure effort therefore starts
 from an unusual position: a large, well-characterised patient population, a rich
 descriptive phenotype, and essentially no mechanistic or translational
 infrastructure.
@@ -90,9 +91,9 @@ Full detail, with every caveat, in **[findings/](findings/)**.
 - **Operating earlier does not make liposuction work better — but patients
   operated earlier end up better off, and cost far less to treat.** The LIPLEG
   treatment effect is statistically identical across stages I–III (Woolf
-  homogeneity **p = 0.770**), and the pain reduction is a near-constant −3.7
-  points at every stage. But residual pain lands at **1.8/10 in stage I and
-  3.1/10 in stage III**, and stage III patients needed all four liposuctions far
+  homogeneity **p = 0.770**), and the pain reduction is near-constant at −3.87 /
+  −3.69 / −3.67 points across stages I–III. But residual pain lands at **1.8/10 in
+  stage I and 3.1/10 in stage III**, and stage III patients needed all four liposuctions far
   more often (**OR 4.4, 95% CI 2.1–9.4, p = 6.6×10⁻⁵**) with **+4.8 L** more
   aspirate. That is an arithmetic case for early surgery, **not** evidence of
   disease modification. → [findings/lipleg-by-stage.md](findings/lipleg-by-stage.md)

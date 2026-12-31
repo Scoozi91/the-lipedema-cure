@@ -26,13 +26,15 @@ Publication-year distribution shows how recent this field is:
 | 2020 | 46 |
 | ≤2019 | ~225 |
 
-**More than half of all lipedema literature in existence was published in the last three years.**
+**Just under half of all indexed lipedema literature was published in the last three years** —
+377 of 810 records (46%) in 2024–2026, and 454 (56%) in 2023–2026. (One 2027-dated record is
+indexed ahead of print and is not in the table above.)
 This matters: anything learned about lipedema from training data or older reviews is likely to be
 out of date, and the 2026 cohort includes both the first Level-1 therapeutic trial and the first
 international diagnostic consensus.
 
 **ClinicalTrials.gov** (API v2, `query.cond=lipedema`): 93 studies, stored at
-[`data/clinicaltrials_lipedema.csv`](../literature/clinicaltrials-lipedema.csv).
+[`literature/clinicaltrials-lipedema.csv`](../literature/clinicaltrials-lipedema.csv).
 
 ## Triage
 
@@ -60,7 +62,7 @@ Full text was additionally read for:
    it is not in PubMed at all.
 3. **Grey literature excluded.** Patient-organisation registries (Lipedema Foundation, Lipoedema UK,
    LE&RN) hold substantial unpublished phenotype data — see
-   [gaps](11-open-questions-and-gaps.md#infrastructure-gaps).
+   [gaps](11-open-questions-and-gaps.md#114-methodological-and-structural-gaps).
 4. **No hand-search of reference lists** beyond the four full-text reviews.
 5. **Publication bias is severe in this field.** Liposuction outcome studies are overwhelmingly
    single-centre, retrospective, surgeon-reported, and conducted at clinics that sell the

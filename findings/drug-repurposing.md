@@ -34,7 +34,7 @@ that is actually relevant**. A much weaker claim, stated as such.
 
 That LINCS contains both HUVEC and **adipose-derived stem cells** is genuine luck:
 ASC is the exact cell type the entire in vitro lipedema literature uses
-([16 §2d](../knowledge-base/16-models-to-build-or-adopt.md)). The whole L1000 corpus
+([16 §2c](../knowledge-base/16-models-to-build-or-adopt.md#2c-the-review-that-maps-this-whole-landscape)). The whole L1000 corpus
 (25 GB, 591,697 signatures) was pulled from GEO rather than through clue.io.
 
 ## The artefact that had to be controlled for
@@ -150,7 +150,8 @@ the thing directly.
 
 In descending order of seriousness:
 
-1. **These are immortalised cells in 2D monolayer.** The 2026 Frontiers review
+1. **These are primary and immortalised cells in 2D monolayer** — ASC and HUVEC
+   are primary, THP1 is a leukaemia line. The 2026 Frontiers review
    (PMID 42093722) showed estrogen responses in lipedema ASCs are **absent or
    reversed** between 2D and 3D. Any hit here may invert in tissue. This alone
    makes every candidate hypothesis-generating only.

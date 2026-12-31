@@ -13,7 +13,7 @@ Three distinct goals get conflated in lipedema and they have different difficult
 | Goal | Definition | Current status |
 |---|---|---|
 | **Symptom control** | Reduce pain and limb volume | **Achieved, partially.** Liposuction: 68% pain response (LIPLEG, PMID 42692034). Invasive, 47% AE rate, not disease-modifying |
-| **Disease modification** | Halt or reverse the tissue lesion with a non-destructive intervention | **Not attempted.** Zero drug trials ever run |
+| **Disease modification** | Halt or reverse the tissue lesion with a non-destructive intervention | **Not seriously attempted.** Three drug trials have ever been registered for lipedema or Dercum's disease, and no randomised drug trial has been completed ([10](10-clinical-trials.md)); the only prospective drug data is a five-patient exenatide case series and a two-week open-label cromoglycate study |
 | **Cure / prevention** | Prevent onset, or reverse the tissue to normal | **Not conceivable yet** — requires knowing the cause |
 
 My position: **the realistic 5-year target is disease modification, not cure.** The realistic 10–15
@@ -206,6 +206,6 @@ four of the seven hard blockers.
 
 The reason this is achievable rather than fantasy is that lipedema has been **under-investigated
 rather than investigated and defeated**. There is no history of failed drug programmes to learn
-from, because there have been no drug programmes. More than half the literature is three years old.
+from, because there have been no drug programmes. Nearly half the literature is three years old or less ([00](00-method-and-corpus.md#search-strategy)).
 The field is at the stage where cheap, obvious, decisive experiments are still unperformed — and
 that is the most favourable position a disease can be in.

@@ -63,7 +63,7 @@ original cause. That is the attraction: it is cause-agnostic.
   tissue ex vivo (Wolf S et al., *Front Immunol* 2022, PMID 36605202).
 - **PIK3CG is elevated in the diseased depot in vivo** — +0.40 log2FC, p=0.0007, reproduced after
   weight loss, from my re-analysis of GSE274137
-  ([analysis](../findings/depot-paired-expression.md#2-pi3k--the-one-druggable-target-with-an-ex-vivo-reversal--is-elevated-in-the-affected-depot)).
+  ([analysis](../findings/depot-paired-expression.md#2-pi3kγ--the-one-druggable-target-with-an-ex-vivo-reversal--is-elevated-in-the-affected-depot)).
   Independent cohort, different method, same target.
 - **Capillary fragility exceeds BMI- and WHR-matched obesity** (Szolnoky G et al., *Lymphology*
   2017, PMID 30248725).

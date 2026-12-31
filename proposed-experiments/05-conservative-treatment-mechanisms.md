@@ -1,0 +1,459 @@
+# Conservative treatment mechanisms — E-10, E-11, E-16
+
+Almost every woman with lipedema is treated conservatively, worldwide, and
+**LIPLEG puts conservative therapy's 12-month pain-response rate at 8%** — after
+seven months of run-in, so it is a post-failure rate rather than conservative
+therapy's rate in naive patients, but it is still the most damning datum in the
+field. Meanwhile **two conservative interventions do reduce pain in controlled
+studies, and both plausibly act through the same mechanism, and that mechanism has
+never been tested directly.**
+
+That convergence is, on our reading, the strongest therapeutic mechanistic
+hypothesis currently available
+([09 §9.7](../knowledge-base/09-treatments.md#97-what-the-treatment-literature-implies-for-a-cure)).
+These three entries test it, from three
+directions: change the sodium input (E-10), substitute the therapy that moves it
+(E-11), and finally look at the tissue (E-16).
+
+> **Speculative.** Neither has been done. Nothing here is medical advice, and
+> nothing here is a reason to buy a device.
+
+---
+
+## The hypothesis these entries test
+
+Four findings, from four unrelated groups and four different methods:
+
+1. **Raised interstitial sodium is the single most distinctive measured property
+   of lipedema tissue.** ²³Na MRI shows it elevated in skin and subcutaneous fat,
+   **present in the calf and absent in the forearm**, correlating with **pain
+   ρ = 0.55 and stage ρ = 0.82** (Crescenzi 2018 PMID 29280322, 2020 PMID
+   32270924). The regional specificity is real, symmetrical, and unlike any other
+   fibrotic disease.
+2. **Manual lymphatic drainage lowers skin sodium and pain in the same session.**
+   Skin sodium **17.7 → 14.8 mmol/L (p = 0.001)** after one standardised hour,
+   with skin T2 56 → 43 ms, in 15 patients (Nöll E, Henkel A, Cornely ME,
+   Dinnendahl R et al., *Front Cell Dev Biol* 2026, PMID 42909292).
+3. **A second, independent group moved it with a different therapy on a different
+   timescale.** Nine visits of multimodal physical therapy over six weeks, five
+   women: **leg skin sodium d = −1.2, SAT sodium d = −0.9**, pain d = −2.5
+   (Donahue PMC, Crescenzi R, Petersen KJ et al., *Lymphat Res Biol* 2022,
+   PMID 34748408). Different protocol, different timescale, same direction.
+4. **Carbohydrate restriction reduces pain independently of weight loss** — a
+   properly randomised, **isocaloric** trial, n = 70: greater pain reduction by
+   **1.1 points, p = 0.009, with no association between pain change and weight
+   loss** (Lundanes J et al., *Obesity* 2024, PMID 38627016).
+
+**Sodium is the only measured tissue abnormality that any conservative therapy in
+lipedema has ever been shown to change.** Not fibrosis, not stiffness, not
+macrophage phenotype — nobody has measured those around a therapy at all, which is
+what [E-16](#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works) is for.
+
+### The mechanistic chain this points at, and how much of it is ours
+
+The non-renal sodium literature supplies a specific, falsifiable chain: skin and
+subcutaneous tissue store sodium partly on negatively charged
+glycosaminoglycans; **mononuclear phagocytes sense interstitial hypertonicity,
+activate TonEBP/NFAT5, and secrete VEGF-C**, which drives lymphatic hyperplasia
+and electrolyte clearance (Machnik A, Titze J et al., *Nat Med* 2009, PMID
+19412173; Wiig H et al., *J Clin Invest* 2013, PMID 23722907). Deleting TonEBP in
+myeloid cells, or blocking VEGFR3, **raises** tissue sodium.
+
+**That would join the two best-replicated observations in lipedema tissue —
+raised sodium and macrophage enrichment — and it has never been tested in the
+disease.** It also offers a reading of the field's most annoying contradiction:
+Cifarelli found *lower* VEGFC in thigh tissue while Felmerer found *higher* serum
+VEGF-C. On the Machnik model, **low tissue VEGFC in a sodium-loaded depot is the
+lesion that would allow sodium to accumulate** — a failure of local macrophage
+buffering rather than its activation.
+
+**Three honest discounts on that chain**, all of which the entries below are
+designed around rather than against:
+
+- **The macrophage–TonEBP–VEGF-C step rests entirely on published literature in
+  other tissues and other diseases. None of it is our data and none of it is
+  lipedema.** We can find no paper testing TonEBP/NFAT5 or the macrophage–VEGF-C
+  axis in lipedema tissue.
+- **The GAG-buffer model is not settled.** Thowsen IM, Wiig H et al., *J Physiol*
+  2022 (PMID 35377950) found sodium shifted **intracellularly** and *not*
+  osmotically inactivated by GAGs in two rat salt models. [CONTESTED], and this
+  repository should not treat it as decided.
+- **Our own re-analysis does not support an M2 macrophage skew.** In the depot
+  comparison CD163, MRC1 and CSF1R all move *more* in women without lipedema than
+  in patients (+0.83/+0.62/+0.53 against +0.41/+0.41/+0.25), giving negative
+  interactions, and the myeloid block is the part that attenuates by a median 49%
+  under composition correction. Whatever the macrophages are doing, our data does
+  not show a disease-specific polarisation
+  ([control tests](../findings/control-tests-and-retractions.md), [fibrotic matrix §1d](../findings/targeting-the-fibrotic-matrix.md#1d-corrected-against-a-single-cell-reference--and-it-changes-two-things)).
+  And there is **no sodium-handling transcriptional programme** either — SCNN1A
+  +0.12, SLC9A1 +0.01, NFAT5 −0.09, nothing significant. The imaging phenotype is
+  real and the tissue is not transcribing it, which fits a biophysical property
+  rather than a regulated one, and is also what a measurement artefact would look
+  like.
+
+**The sample sizes on the two human results are 15 and 5.** Neither is controlled.
+They are the reason to run a trial, not a reason to believe a mechanism.
+
+**What argues against it, and must be said:** our own depot analysis found **no
+sodium-handling transcriptional programme at all** — SCNN1A +0.12, SCNN1B −0.08,
+SLC9A1 +0.01, NFAT5 −0.09, SGK1 +0.42, ATP1A1 +0.14, nothing significant
+([fibrotic matrix §1c](../findings/targeting-the-fibrotic-matrix.md#1c-the-negatives-which-matter-as-much)).
+The imaging phenotype is real and the tissue is not transcribing it. That is
+consistent with a **biophysical** property rather than a regulated one, which is
+how we read it — but it is also exactly what you would see if the sodium story
+were a measurement artefact, and an honest reader should hold that possibility
+open.
+
+---
+
+## E-10 — Dietary sodium restriction with a sodium-MRI endpoint
+
+### Question
+
+**Does reducing dietary sodium reduce tissue sodium and pain in lipedema?**
+
+### Why it follows
+
+See above. It is the direct test of the convergence, it has never been done, and
+**dietary sodium restriction is already a mainstream, low-risk intervention with
+established delivery infrastructure in hypertension and renal medicine.**
+
+**The decisive import is from hypertension, and it is the strongest single
+argument on this page.** Alsouqi A, Crescenzi R, Ikizler TA et al., *J Am Heart
+Assoc* 2022, doi:10.1161/JAHA.121.022723, **PMID 35435017** — a **double-blind,
+placebo-controlled randomised trial** (n = 54 completers, early hypertension)
+in which **a low-sodium diet lowered skin sodium on ²³Na MRI and diuretics did
+not.** **[L1, wrong disease.]**
+
+So: **the only intervention ever shown in a randomised placebo-controlled human
+trial to reduce skin sodium is a low-sodium diet**, and the one class of drug the
+lipedema literature already and correctly says is not indicated — diuretics — was
+tested head-to-head in that trial and failed to move it. In a disease whose
+strongest imaging–symptom correlation is tissue sodium, whose two measured therapy
+responses are both sodium, and in which **no drug trial has ever been run at
+all**, this is as close to a pre-validated intervention as the field has. The
+supporting direction-of-effect evidence runs the other way too: seven days of salt
+loading raises skin Na⁺:K⁺ in humans (Selvarajah V et al., *Hypertension* 2017,
+PMID 28974570), and sodium restriction reversibly regresses lymphatic capillary
+density in animals (He L & McCluskey LP, 2018, PMID 29268631).
+
+It is listed as a no-regret move in
+[Route 13](../knowledge-base/13-three-routes-to-a-cure.md) and as the honest
+answer to the one phenotype our drug screen could not address at all — there is no
+transcriptional readout for interstitial sodium and no relevant cell model in
+LINCS, so [we declined to produce a ranked compound list for it](../findings/drug-repurposing.md#interstitial-sodium--not-addressable-and-not-faked).
+This is the experiment that tests the thing directly instead.
+
+### Design
+
+Randomised, parallel-group, **12 weeks**, n ≥ 60. Low-sodium diet (target
+< 2 g/day sodium, dietitian-supported, with **24-hour urinary sodium as the
+adherence measure** — self-report is not adequate for a sodium trial) against a
+usual-sodium control arm receiving identical dietitian contact time. **Hold
+carbohydrate intake constant and measure it**, otherwise this trial cannot be
+distinguished from the Lundanes result it is built on.
+
+**²³Na MRI of calf skin and subcutaneous fat at baseline and 12 weeks**, with the
+**forearm as a within-person negative control region** — the forearm is unaffected
+in the Crescenzi data, so a change there would indicate a global rather than
+regional effect, which is important and currently unmeasurable any other way.
+
+### Primary readout
+
+**Change in calf subcutaneous tissue sodium concentration on ²³Na MRI.**
+Co-primary: change in leg pain on a numerical rating scale.
+
+### Succeeds if / Fails if
+
+**Succeeds** if tissue sodium falls significantly more in the intervention arm
+**and** pain falls by ≥1 point more. **Fails** if either misses — and the
+informative partial result is **sodium falling without pain falling**, which would
+show the mechanism is modifiable and not the symptom's cause, and would redirect a
+good deal of this field's reasoning.
+
+### Expected outcome
+
+**We rate this the best-reasoned untested intervention in the disease, and we
+still expect a modest effect at best.** Sodium restriction is *known* to lower skin
+sodium in a double-blind trial, so the imaging endpoint has a good chance of
+moving. **The pain endpoint is the one we doubt** — the mechanism's claim is that
+sodium drives pain, and a 12-week diet is short for an interstitial compartment
+that took years to load. A sodium fall without a pain fall is the single most
+likely result, and it is the most informative one available.
+
+Add a mechanistic sub-study if any biopsy can be obtained: **TonEBP/NFAT5
+activation state and VEGF-C in tissue, before and after.** Nobody has measured
+that axis in lipedema at all, and this trial is the cheapest opportunity to.
+
+### What it cannot establish
+
+- **Not whether sodium causes the disease.** Lowering it and seeing pain fall
+  would still be compatible with sodium being a downstream amplifier.
+- **Not a mechanism for MLD or for carbohydrate restriction**, only consistency
+  with them.
+- Blinding is impossible for a diet. Pain is subjective. **The ²³Na endpoint is
+  what makes this trial worth running**, and it is the expensive part.
+
+### Cost and resources
+
+**$150,000–400,000**, dominated by scanner time: ²³Na MRI needs a 3T or 7T system
+with sodium capability and a dedicated coil, which exists at a modest number of
+centres. Dietitian support and urinary sodium assay are minor by comparison.
+
+### Who could run it
+
+A centre with both sodium-capable MRI and a lipedema caseload. **Vanderbilt
+(Crescenzi) has the imaging and the published cohorts; the Cologne group (Cornely,
+Dinnendahl, Nöll) has the patients and has now done sodium imaging around a
+conservative therapy.** The NTNU group behind the Lundanes diet trial already runs
+randomised dietary interventions in this population and would be the natural third
+partner.
+
+---
+
+## E-11 — Vibration therapy against manual lymphatic drainage, with an objective endpoint
+
+### Question
+
+**Does mechanical vibration applied to the affected limb reduce tissue sodium and
+pain — and does it do so as well as manual lymphatic drainage, which it could
+replace at a fraction of the cost?**
+
+### Why it follows
+
+This one starts from a practical observation rather than a molecular one. **Manual
+lymphatic drainage is the only conservative therapy linked to an objective
+biomarker and a symptom at the same time** (finding 2 above). It is also
+labour-intensive, clinician-delivered, expensive per session, and rationed
+accordingly. **A vibration device is a few hundred dollars and sits in the
+patient's home.** If the mechanism is mechanical mobilisation of a loaded
+interstitium, there is no obvious reason it must be a therapist's hands doing the
+mobilising — and that is a testable claim rather than a rhetorical one.
+
+**And the gap is exact: compression, exercise and vibration have never been
+measured against tissue sodium at all.** The two therapies that have been — manual
+drainage and multimodal physical therapy — both moved it. Vibration is the
+cheapest of the untested three and the only one that could plausibly substitute
+for the therapist's hands, which is why it is the one written up here.
+
+**What already exists, stated at its real strength:**
+
+| Evidence | What it shows | How much weight it carries |
+|---|---|---|
+| **Schneider R**, *Physiother Theory Pract* 2020;36(1):63–70, doi:10.1080/09593985.2018.1479474, **PMID 29847188** | Two-armed randomised pragmatic trial, **n = 30, lipedema stage 2–3**, six sessions of MLD against six of MLD **plus** vibrotherapy. Reported "very large superiority" for the combination: volume reduction effect sizes **1.1 < d < 3.2**, quality of life **d = 1.0** | **[L2], and weak for its level.** This is **the only randomised trial of vibration in lipedema that we can find**, and it is in this repository's PubMed corpus but was not written up in any chapter before this page. n = 30, single author, single site, unblinded, **volume rather than pain as the endpoint**, and **effect sizes of d = 3.2 are not credible in a six-session physiotherapy trial** — an effect that large usually means a measurement or allocation problem. **Never replicated.** Read it as a reason to run a proper trial, not as evidence of benefit |
+| **Hu K et al.**, *Ann Med* 2026;58(1):2752677, doi:10.1080/07853890.2026.2752677, **PMID 43146893** | Published protocol for an RCT (n = 74) replacing MLD with **cycloid vibration therapy** inside complete decongestive therapy, in cancer-related lower-limb lymphedema. The protocol states the group's earlier work found cycloid vibration **comparable to MLD** | **Protocol only — no results.** We could not locate the earlier comparability study in PubMed and have not verified it. Recorded because it shows a serious group is testing exactly the substitution this entry proposes, in an adjacent disease |
+| **Sun CY et al.**, *J Integr Neurosci* 2026;25(3):49920, **PMID 41914252** | Whole-body vibration (28 Hz, 0.3 mm) in mice after subarachnoid haemorrhage **enhanced meningeal lymphatic drainage capacity** via lymphangiogenesis | **[L5], and a long way from here** — wrong species, wrong tissue, wrong disease. It is nonetheless the only mechanistic evidence we found that vibration changes lymphatic drainage capacity at all, which is why it is listed rather than relied on |
+| **Piotrowska A & Czerwińska-Ledwig O**, *J Cosmet Dermatol* 2022;21:2130–9, **PMID 34370388** | Three weeks of local vibrotherapy reduced **cellulite grade** on the Nürnberger-Müller scale — **with no change in thigh or hip circumference** | A cautionary datum, not support. The subjective grade moved and the objective measure did not. **This is the pattern an unblinded vibration trial produces by default** |
+
+**And one finding that cuts the other way and makes the entry more interesting,
+not less.** Dinnendahl 2024 (PMID 38617100) found the **vibration detection
+threshold raised roughly 2.5× at the affected thigh**, with a normal hand — the
+affected tissue is measurably **less** sensitive to vibration. That is a real
+tension: either the stiffened, sodium-loaded interstitium transmits vibration
+differently, which is a mechanistic hypothesis worth measuring, or vibration is
+poorly coupled into exactly the tissue it is supposed to treat, which would be a
+reason to expect this trial to fail. **Nobody has measured mechanical transmission
+into lipedema tissue**, and a small physical sub-study would answer it.
+
+**The cautionary precedent belongs here too:** extracorporeal shockwave therapy —
+also a mechanical-energy therapy, also mechanistically plausible — was tested
+against CDT in a randomised trial and showed **no superiority**
+([09 §9.6](../knowledge-base/09-treatments.md#96-conservative-therapy-cdt-compression-mld-devices)).
+Mechanical energy being delivered is not the same as mechanical energy doing
+something.
+
+### Design
+
+Randomised, assessor-blinded, three arms, 8 weeks, n ≥ 90:
+
+| Arm | Content |
+|---|---|
+| **A** | Manual lymphatic drainage, standard schedule |
+| **B** | **Vibration therapy, matched session frequency and duration**, device-delivered, with frequency and amplitude **recorded and reported** — most of this literature does not report them, which makes it unreplicable |
+| **C** | **Sham vibration**: same device, same contact, sub-threshold amplitude | 
+
+All arms continue usual compression. **Assessor blinded to arm for every
+outcome.** Sham is what distinguishes this from everything in the table above, and
+it is feasible — a device at sub-therapeutic amplitude is sensed as a device.
+
+**Mandatory sub-study** on a subset (n ≈ 20): accelerometry at the skin and
+estimated transmission into the subcutaneous compartment by ultrasound-tracked
+tissue displacement, **in affected and unaffected regions of the same person**.
+This is what tests the Dinnendahl tension directly and it costs very little
+alongside the main trial.
+
+### Primary readout
+
+**Change in calf subcutaneous tissue sodium on ²³Na MRI**, baseline to 8 weeks.
+Co-primary: change in leg pain. **Limb volume is a secondary endpoint, not a
+primary one** — it is what the existing vibration literature used, it is the
+easiest thing to move with compression and positioning, and it is the least
+convincing.
+
+### Succeeds if / Fails if
+
+**Succeeds** if arm B is non-inferior to arm A on tissue sodium with a
+pre-specified margin **and** both beat sham on pain. **Fails** if B does not beat
+sham — in which case the Schneider result was the artefact its effect sizes
+suggest, and **the field should stop recommending vibration devices**, which it
+currently does informally and without evidence.
+
+### Expected outcome
+
+**Genuinely uncertain, which is rare on this page and is why the entry is here.**
+The mechanistic case is thin but coherent; the existing clinical evidence is one
+small unblinded trial with implausible effect sizes; and the transmission question
+could make it fail outright for physical reasons. **The reason to prioritise it
+despite that is deployability:** if it works at all, it is a home intervention at
+device cost in a disease whose standard conservative pathway is rationed,
+therapist-dependent and measured at an 8% response rate. Few interventions have
+that asymmetry between evidential uncertainty and practical reach.
+
+### What it cannot establish
+
+- **Not a mechanism.** Even a clean positive leaves open whether vibration
+  mobilises interstitial sodium, alters lymphatic propulsion, acts on
+  mechanoreceptors and central pain processing, or simply out-performs sham by
+  engagement. The sub-study narrows this; it does not resolve it.
+- **Not a lymphatic claim.** Lipedema lymphatics are **dilated with raised
+  propulsion and no dermal backflow** (Rasmussen 2022, PMID 35707862) — they are
+  working. "Improving lymph drainage" is the explanation most likely to be offered
+  for a positive result and it is the one the anatomy argues against.
+- **Nothing about devices sold to patients.** Platforms, local applicators and
+  percussive massagers differ in frequency, amplitude and coupling, and a result
+  for one is not a result for another. **This is the reason the design requires
+  frequency and amplitude to be reported**, and the reason no entry here names a
+  product.
+- **Nothing about long-term or disease-modifying effect.** Eight weeks measures a
+  symptom, not a course.
+
+### Cost and resources
+
+**$100,000–250,000.** The devices are trivial; **the ²³Na MRI is most of the
+budget**, exactly as in E-10. A volume-and-pain-only version without imaging would
+cost perhaps $40,000 — and would be a materially weaker trial, because without an
+objective endpoint it reproduces the design of the literature it is meant to
+improve on. **If the imaging cannot be funded, run it as a sub-study on a
+subset rather than dropping it.**
+
+**Running E-10 and E-11 at the same centre, sharing the imaging protocol and the
+control infrastructure, is substantially cheaper than running either alone**, and
+is how we would propose them.
+
+### Who could run it
+
+A physiotherapy or lymphology research group with access to sodium-capable MRI —
+the same small set of centres as E-10, which is the argument for combining them.
+The Cologne group has now published sodium imaging around manual drainage, which
+makes it the most natural home for the comparison. Nanjing Drum Tower Hospital is
+running the equivalent substitution in cancer-related lymphedema and would be a
+useful group to ask what their earlier comparability data actually showed.
+
+---
+
+## E-16 — A biopsy-endpoint trial of a therapy that already works
+
+### Question
+
+**Does any conservative therapy in lipedema change the tissue — fibrosis,
+macrophage content, matrix — or does it only move fluid, sodium and symptoms?**
+
+### Why it follows
+
+**No conservative-therapy study in lipedema has ever taken a biopsy.** Not once,
+by any group, for any therapy. Not for collagen, not for macrophage phenotype, not
+for stiffness beyond elastography. That is a remarkable gap for a field in which
+interstitial fibrosis is one of the few things every review agrees on, and in
+which complete decongestive therapy has been the standard of care for decades.
+
+It is also the cheapest serious experiment left, because **the hard part is
+already solved**: the interventions exist, they are in routine clinical use, they
+need no regulatory approval, no investigational product and no drug supply, and
+patients are already receiving them. What is missing is a needle and a
+pre-specified histology plan.
+
+The question matters because it decides what conservative therapy *is*. If six
+weeks of decongestive care lowers tissue sodium and pain
+([the two results above](#the-hypothesis-these-entries-test)) but leaves collagen,
+macrophage density and matrix composition untouched, then it is **symptom control
+acting on the fluid and electrolyte compartment**, and expecting it to alter
+disease course is a category error — which would explain LIPLEG's 8% rather
+neatly. If it does change the tissue, then a conservative therapy is
+disease-modifying and nobody noticed, which would be the most consequential
+finding in the field's therapeutic literature.
+
+### Design
+
+Attach a biopsy arm to a trial of an existing therapy rather than designing a new
+one. Randomised, n ≥ 40, 12 weeks: intensive decongestive therapy (or the
+intervention of E-10 or E-11) against usual care, with **paired punch or small
+incisional subcutaneous biopsies of the affected calf or thigh at baseline and at
+12 weeks, in both arms**, plus a baseline **abdominal** biopsy for the
+within-person depot contrast.
+
+Pre-specified histology and tissue panel:
+
+| Measure | Method | Why |
+|---|---|---|
+| **Collagen content** | Hydroxyproline per mg tissue, plus Sirius Red area | The quantitative and the comparable measure. Published lipedema values exist: Sirius Red 9.12 ± 1.68% vs 7.67 ± 1.42% in controls (von Atzigen 2023, PMID 37108757) |
+| **Macrophage density and phenotype** | CD68, CD163, CD206 immunohistochemistry with crown-like structure counts | CD68⁺/CD163⁺ are raised in lipedema specifically; and the M1/M2 question is [contradiction 1](../knowledge-base/11-open-questions-and-gaps.md) |
+| **Fibrosis index and adipocyte morphometry** | Standard scoring, as Kruppa 2023 | The one measure with a stage gradient to compare against |
+| **TonEBP/NFAT5 activation and VEGF-C** | IHC plus qPCR | The untested mechanistic step. See above |
+| **GAG content** | Alcian blue / dimethylmethylene blue | Tests the sodium-buffer model directly in human tissue |
+| Paired ²³Na MRI | As E-10 | Links tissue to imaging in the same person |
+
+### Primary readout
+
+**Change in hydroxyproline per mg tissue in the affected depot**, intervention
+versus control, as a paired within-person difference.
+
+### Succeeds if / Fails if
+
+**Succeeds** if collagen content falls significantly more in the intervention arm.
+**Fails** if it does not — and **the failure is the more valuable result**, because
+it would establish, with tissue rather than inference, that the dominant care
+pathway worldwide does not touch the structural pathology. That is a finding, and
+it is currently assumed in both directions by different parts of the field.
+
+### Expected outcome
+
+**We expect no change in collagen, and a measurable change in sodium and GAG
+content in the same tissue.** Twelve weeks is short for matrix turnover, the
+fibrosis in lipedema is a non-significant upward trend rather than a dramatic one
+to begin with, and nothing in our own data shows an active fibrosis programme to
+switch off. **A clean null here would be one of the more useful negatives
+available in this disease**, which is a sentence this repository has earned the
+right to write.
+
+### What it cannot establish
+
+- **Not whether a longer course would change the tissue.** Twelve weeks is a
+  pragmatic window, not a biological one, and a null is a null at twelve weeks.
+- **Not which component acts**, in a multimodal therapy. That is what E-11's sham
+  arm is for.
+- **Not the direction of any change it finds.** Less collagen after therapy could
+  be oedema resolution changing the denominator, which is why hydroxyproline is
+  normalised and why adipocyte morphometry is on the panel.
+
+### Cost and resources
+
+**$80,000–200,000** if run as a standalone trial; **$20,000–50,000 as a biopsy and
+histology arm bolted onto a trial that is already funded and recruiting** — and
+that is how it should be done. Several conservative-therapy and exercise trials in
+lipedema are running now ([10](../knowledge-base/10-clinical-trials.md)), including
+the NTNU endurance-training RCTs. **Adding paired biopsies to one of them is the
+single cheapest way to answer a question the field has never asked.**
+
+Ethics is the real constraint, not money: repeat biopsies in a non-malignant,
+non-life-threatening condition need a careful justification and a good consent
+process, and some committees will refuse. That is a reason to design it properly,
+not a reason to skip it.
+
+### Who could run it
+
+Any group already running a conservative-therapy or exercise trial in lipedema,
+with a pathology collaborator. **Kruppa and colleagues** have the histology
+methods and published the stage–fibrosis relationship; the **NTNU group** has
+randomised trials recruiting now. This is an ask of the form "add two biopsies and
+a histology panel to the study you are already doing", which is the most likely
+collaboration request on this page to actually be accepted.

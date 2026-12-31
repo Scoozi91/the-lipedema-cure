@@ -142,6 +142,16 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   argument for it. The experiment is specified and costed at ~$8,300 in
   consumables.
   → [knowledge-base/17-what-the-experiment-costs.md](knowledge-base/17-what-the-experiment-costs.md)
+- **Why does conservative therapy help, when it helps?** Only one mechanism
+  connects any conservative therapy to a measured abnormality in lipedema tissue:
+  **sodium.** Manual lymphatic drainage (n=15) and multimodal physical therapy
+  (n=5) both lowered skin and subcutaneous sodium on ²³Na MRI while pain fell, and
+  the sodium store is kept by **macrophages** via TonEBP→VEGF-C — a direct link
+  between the field's two best-replicated tissue findings that **nobody has tested
+  in lipedema.** Meanwhile **no** conservative-therapy study in lipedema has ever
+  measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
+  records on whole-body vibration in lipedema and **zero** on hyaluronan.
+  → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
 
 ---
 

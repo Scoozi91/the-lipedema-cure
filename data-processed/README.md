@@ -11,6 +11,7 @@ running the corresponding script; nothing here is hand-edited.
 | [`morgan-cross/`](morgan-cross/) | The Morgan 469 family genes with their depot-differential statistics | [`methods/morgan-cross`](../methods/morgan-cross/) |
 | [`metabolic-model/`](metabolic-model/) | Reaction content, fluxes, subsystem summaries and the prediction audit, for both the superseded E-Flux model and the no-floor reconstruction | [`methods/metabolic-model`](../methods/metabolic-model/) |
 | [`repurposing/`](repurposing/) | Every compound × phenotype score, per-signature detail, and the shortlist annotated with trial counts | [`methods/repurposing`](../methods/repurposing/) |
+| [`conservative-coverage/`](conservative-coverage/) | How many of the 810 corpus records name each conservative therapy in their title — a lower bound, used only to show which therapies are absent entirely | [`methods/conservative-coverage`](../methods/conservative-coverage/) |
 
 ## Reading these honestly
 

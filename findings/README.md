@@ -17,6 +17,7 @@ the analysis that produced it and the code that can reproduce it.
 | [Metabolic model, no floor](metabolic-model.md) | **Zero of eight predictions survive** | [`methods/metabolic-model`](../methods/metabolic-model/) | [`metabolic-model`](../data-processed/metabolic-model/) |
 | [Metabolic model, original E-Flux](metabolic-model-superseded-eflux.md) | **Superseded.** Kept so the parameter problem is documented | same | same |
 | [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
+| [Targeting the fibrotic matrix](targeting-the-fibrotic-matrix.md) | **No usable address exists.** The leg-fat gradient is HOX genes, ~2-fold at best, and FAP is flat | [`methods/depot-surfaceome`](../methods/depot-surfaceome/) | [`depot-surfaceome`](../data-processed/depot-surfaceome/) |
 
 ---
 
@@ -55,6 +56,20 @@ then testing it.
 Two GEO series (GSE274137, n=34; GSE138579, n=12), one PRIDE proteomics deposit,
 and 36 SRA runs. That is the whole public molecular record of a disease affecting
 an estimated 10% of women. **That scarcity is itself a finding.**
+
+### Positional identity in leg fat is real, reproducible — and undruggable
+
+Asking the retracted depot analysis the opposite question — where do lipedema and
+control women *agree* — gives **109 concordant depot markers, 29 of them
+leg-enriched**, of which **10 are myeloid markers and so probably sample
+composition**. The largest reproducible leg enrichment in the transcriptome is
+**2.9-fold**. Tightened to FDR in both cohorts, **eight genes survive and every
+one is a HOX or zinc-finger transcription factor.** The same HOXA/HOXC code
+distinguishes leg muscles from one another (Abbassi-Daloii, *eLife* 2023,
+PMID 36744868). **There is no leg-restricted surface protein to aim a drug at**,
+and the one stromal antigen with a mature targeting toolbox, FAP, is flat
+(log2FC −0.12, FDR 0.63) and barely expressed in this tissue.
+→ [targeting-the-fibrotic-matrix.md](targeting-the-fibrotic-matrix.md)
 
 ---
 
@@ -118,6 +133,8 @@ attractive story available and the data does not support it.
 | **Is OXPHOS up or down?** | **Respirometry** (Seahorse or Oroboros) on paired depot biopsies | **Not resolvable from expression data.** Two re-analyses now say so |
 | **Does anything reduce adipose fibrosis?** | A 3D spheroid assay with hydroxyproline and a viability co-readout | Specified and costed: ~$8,300 consumables, $30k–75k to have run. [17](../knowledge-base/17-what-the-experiment-costs.md) |
 | **Is the macrophage phenotype M1 or M2?** | One stage × depot immunophenotyping study | Contradiction 1 in [11](../knowledge-base/11-open-questions-and-gaps.md); probably dissolves once stage is specified |
+| **Does the matrix contain a lipedema-specific protein?** | **ECM mass spectrometry, lipedema vs non-diseased** | Funded and running: Huang (Stanford) & Bunnell (UNTHSC), Lipedema Foundation LF5522. No results yet. The single study most likely to change [targeting-the-fibrotic-matrix](targeting-the-fibrotic-matrix.md) |
+| **Is α2δ-1 (CACNA2D1) relevant to lipedema pain?** | Correlate CACNA2D1 against the existing sodium-MRI pain cohorts; a gabapentinoid arm in any pain trial | **Untouched.** Leg-enriched ~2-fold in both cohorts, abundantly expressed, and absent from the entire lipedema literature |
 | **Do ASCs have raised or reduced adipogenic capacity?** | A multi-site protocol standardisation exercise | Three papers, three answers. Protocol heterogeneity, not biology |
 
 ---

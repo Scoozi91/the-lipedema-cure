@@ -69,8 +69,11 @@ if missing:
     lines.append('## Cited but not in the PubMed corpus\n')
     lines.append('These are cited in the text but are not present in the 810-record corpus — most')
     lines.append('are preprints, non-indexed journals, or records added to PubMed after the corpus')
-    lines.append('was built. Their details in the chapter text come from the source itself and have')
-    lines.append('not been machine-verified against PubMed metadata.\n')
+    lines.append('was built, and some are deliberately outside the field — papers on related adipose')
+    lines.append('disorders or on non-lipedema tissue, cited for comparison. This script cannot check')
+    lines.append('them because its only metadata source is the lipedema corpus; each was instead')
+    lines.append('checked by hand against its PubMed record (author list, year, journal, DOI, title)')
+    lines.append('when it was cited.\n')
     for pmid in sorted(missing):
         where = ', '.join(sorted(d.replace('.md', '') for d in cited[pmid]))
         lines.append(f'- PMID {pmid} — cited in: {where}')

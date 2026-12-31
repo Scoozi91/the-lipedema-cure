@@ -20,7 +20,7 @@ different difficulty.
 | A leg-fat-restricted cell-surface protein exists | **No.** Nothing in either cohort exceeds ~3-fold, and the only genes significant in both are HOX and zinc-finger transcription factors |
 | The affected depot runs a transcriptional fibrosis programme vs the spared depot | **Not detectable.** No collagen, no lysyl oxidase, no hyaluronan synthase is up at FDR < 0.05 |
 | FAP — the standard stromal address — is depot-enriched | **No.** log2FC −0.12, FDR 0.63, and barely expressed (mean log2CPM 3.5) |
-| Anything on the surface is reproducibly leg-enriched | **One candidate: CD248/endosialin.** +1.6-fold in both cohorts, highly expressed. A gradient, not an address |
+| Anything on the surface is reproducibly leg-enriched | **No.** CD248/endosialin was the one candidate and it **does not survive composition correction** (p 0.0002 → 0.065) |
 | Leg muscle has markers distinguishing it from other muscle | **Only HOX genes**, and between-person variation exceeds between-muscle variation |
 | Matrix-targeted delivery is a real clinical technology | **Partly.** Hyaluronidase and FAP radioligands are in clinics; collagen-binding peptides are preclinical |
 
@@ -58,7 +58,7 @@ direction, and expressed at mean log2CPM > 3.
 | **PLA2G2A** | +1.75 | +1.18 | 5.8 | Secreted phospholipase A2 |
 | **CACNA2D1** | +1.10 | +0.88 | **8.2** | α2δ-1 — **the gabapentin/pregabalin binding site** |
 | PTGFR | +0.95 | +0.96 | 4.6 | Prostaglandin F receptor (GPCR) |
-| **CD248** | +0.70 | +0.58 | **8.6** | Endosialin/TEM1 — perivascular and activated-fibroblast surface antigen |
+| ~~CD248~~ | +0.70 | +0.58 | **8.6** | Endosialin/TEM1 — **falls to p = 0.065 once composition is corrected (§1d). Retired.** |
 | MSR1, CLEC7A, CYBB, HAVCR2, FPR3, LILRB3/5, P2RY13, PIK3R5 | +0.4 to +0.9 | +0.4 to +1.0 | 3–7 | **All myeloid.** See the caveat below |
 
 **The largest reproducible leg enrichment anywhere in the transcriptome is 2.9-fold
@@ -78,20 +78,92 @@ spinal cord injury (Roy D et al., *Cell Rep Med* 2024,
 doi:10.1016/j.xcrm.2024.101525, PMID 38663398). **We can find no mention of
 CACNA2D1, α2δ-1 or gabapentinoids anywhere in the lipedema literature, and none
 in this repository before this page.** Given that the cardinal symptom is regional
-pain in exactly the depot where this gene is enriched, and that gabapentinoids are
-cheap, generic and already used empirically for neuropathic limb pain, this is the
-most actionable observation the analysis produced — as a mechanistic lead and a
-trial-design question, not as a targeting strategy. It should be treated as a
-single-gene observation in a 9-woman dataset until someone checks it against the
-pain correlations in Crescenzi's sodium-MRI cohorts.
+pain in exactly the depot where this gene is enriched, it is the observation on
+this page most worth someone else's attention — **as a mechanistic lead, and as a
+question about what to measure next.** It survives composition correction and
+strengthens under it (§1d), which is the opposite of what the artefactual
+candidates do.
+
+> ### ⚠️ This is not a reason for anyone to take a gabapentinoid
+>
+> **It is a difference in messenger RNA, in nine women, in one dataset, measured
+> in fat rather than in nerve.** The distance from here to "a drug that helps" is
+> enormous and every step of it is unwalked:
+>
+> - **No protein has been measured.** Transcript abundance does not establish that
+>   α2δ-1 protein is present, located where it would matter, or functional.
+> - **No link to symptoms has been tested.** Nobody has correlated CACNA2D1 with
+>   pain in a single patient. That correlation could be zero.
+> - **Enrichment in fat is not a drug target.** α2δ-1 is broadly expressed in the
+>   nervous system; gabapentinoids act centrally, and nothing here says a
+>   peripheral depot gradient changes how they behave.
+> - **Gabapentinoids are not benign.** They carry sedation, dependence,
+>   withdrawal and respiratory-depression risks, and they have failed in several
+>   pain indications where the mechanistic story looked at least this good.
+>
+> **Nothing in this repository is medical advice, and this paragraph least of
+> all.** What it justifies is measuring α2δ-1 protein in lipedema tissue and
+> testing CACNA2D1 against the pain correlations in Crescenzi's sodium-MRI
+> cohorts. It does not justify a prescription, a self-experiment, or a claim that
+> lipedema pain is neuropathic.
 
 **Composition caveat, quantified: 10 of the 29 leg-enriched genes are myeloid
 markers.** Cases are whole tissue and controls are isolated adipocytes, so any
 gene a macrophage makes can look depot-differential for reasons of sample
 preparation. This is the same confound that
-[retired the earlier candidate list](control-tests-and-retractions.md), and it
-applies here too. The myeloid block in the table should be read as *probably
-composition*, not *probably biology*.
+[retired the earlier candidate list](control-tests-and-retractions.md). §1d
+corrects for it properly and reports what survives.
+
+### 1d. Corrected against a single-cell reference — and it changes two things
+
+The caveat above was then tested rather than left standing.
+`build_reference.py` streams the **human adipose single-cell atlas**
+(GSE176171; Emont MP et al., *Nature* 2022, doi:10.1038/s41586-022-04518-2,
+PMID 35296864) — 257 million non-zero entries, from which the **57,599
+subcutaneous cells** present in the published barcode matrix are summed into a
+14-cell-type pseudobulk profile.
+`deconvolve_and_adjust.py` estimates each GSE274137 sample's composition against
+it by non-negative least squares, then re-fits the paired depot model with the
+adipocyte and total-myeloid fraction shifts as covariates.
+
+**The composition shift the earlier work suspected is real and large.** Femoral
+samples contain, relative to each woman's own abdominal sample:
+
+| Compartment | Femoral − abdominal, percentage points |
+|---|---|
+| Adipocyte | **−3.8** (SD 4.4) |
+| Myeloid, total | **+8.1** (SD 6.3) |
+| Endothelial | −4.6 (SD 6.9) |
+
+**The correction behaves as a valid correction should.** Of the 29 leg-enriched
+genes, the 10 flagged as myeloid attenuate by a **median 49%** and 7 of them lose
+significance. The 19 non-myeloid genes **do not attenuate at all** (median −15%,
+i.e. they hold or strengthen). A correction that selectively removes the genes it
+was designed to remove, and leaves the rest, is working.
+
+**18 of 29 survive at p < 0.05.** The two individual results that matter:
+
+| Gene | Raw log2FC | Composition-adjusted | Verdict |
+|---|---|---|---|
+| **CD248** | +0.72 (p = 0.00021) | **+0.48 (p = 0.065)** | **Attenuates 34% and loses significance.** The one surface candidate was substantially the stromal and myeloid shift |
+| **CACNA2D1** | +1.12 (p = 7.3×10⁻⁵) | **+1.53 (p = 0.00094)** | **Strengthens.** Not composition |
+| HOXC10 | +0.90 | +0.58 (p = 0.019) | Attenuates 35%, survives |
+| HOXA5 | −2.13 | −2.20 (p = 2.1×10⁻⁵) | Unchanged. Positional identity is not composition |
+
+**So the deconvolution makes this page's conclusion stronger, not weaker: it
+removes the only cell-surface candidate that was left.** CD248 should be read as
+a marker of the leg depot's stromal and myeloid content rather than a property of
+leg tissue, and nothing should be built on it.
+
+**Two caveats on the adjustment itself.** With 9 patients and 2 covariates there
+are **6 residual degrees of freedom**, so an adjusted estimate that is *larger*
+than the raw one should not be read as a true increase — collinearity between the
+covariates and the depot contrast inflates both the coefficient and its error.
+The direction of the attenuation is the interpretable part; the magnitude of a
+negative attenuation is not. Second, a linear NNLS does not reliably split
+macrophages from monocytes and dendritic cells — it places an implausible ~19% of
+the tissue in dendritic cells — which is why the myeloid compartment is used as a
+total and why these fractions should not be quoted as cell counts.
 
 ### 1b. The only genes significant in *both* cohorts at FDR < 0.05
 
@@ -217,16 +289,17 @@ Ranked by how close each is to being usable in a lipedema patient.
    PMID 42010292). **The most conceptually attractive option on this list**, and
    entirely preclinical. It also depends on there being denatured collagen to
    bind, which in lipedema has never been measured.
-5. **CD248/endosialin.** The only surface protein that came out of our analysis
-   with both reproducible leg enrichment and high expression. It is a real
+5. ~~**CD248/endosialin.**~~ **Retired by §1d.** It was the only surface protein
+   with both reproducible leg enrichment and high expression, it is a real
    pericyte and activated-fibroblast antigen with a fibrosis literature
    (Chang-Panesso M & Kalluri R, *Nephron* 2015, doi:10.1159/000440890,
    PMID 26673786; Cipriani P et al., *Rheumatology* 2023,
    doi:10.1093/rheumatology/keac377, PMID 35916713), and antibodies against it
-   have been through oncology trials. **But 1.6-fold is not selectivity**, and it
-   is widely expressed in stroma throughout the body. Worth measuring at protein
-   level in lipedema versus control tissue; not worth building an agent around on
-   present evidence.
+   have been through oncology trials. **But its leg enrichment was substantially
+   the depot's stromal and myeloid content**: correcting against a single-cell
+   reference attenuates it by 34% and takes it to p = 0.065. 1.6-fold was already
+   not selectivity; 1.4-fold at p = 0.065 is nothing. **Nothing should be built on
+   it.**
 
 ### Tier 3 — cautionary precedent
 
@@ -292,9 +365,9 @@ Ranked by yield per unit effort. Nothing here needs a lab or a grant.
 
 | # | Analysis | Data | Cost | What it would settle |
 |---|---|---|---|---|
-| 1 | **Deconvolve GSE274137 properly** (CIBERSORTx or BayesPrism against a public adipose scRNA-seq reference) and re-run the depot contrast on adipocyte-adjusted expression | GEO, free | hours | Whether *any* of §1a survives composition correction, or whether the whole leg-enriched list is macrophage content. This is the one analysis that could change the ranking above |
+| 1 | ~~Deconvolve GSE274137 properly~~ — **done, see §1d.** Streamed the Emont atlas, NNLS deconvolution, composition-adjusted paired model | GEO, free | hours | **Settled.** 18 of 29 survive; the myeloid block attenuates by a median 49% and CD248 is retired, while CACNA2D1 and the HOX code hold |
 | 2 | **Matrisome enrichment on the existing tables** against the MatrisomeDB core/associated gene sets | already in-repo | hours | Whether the matrix programme as a *set* is shifted even though no single gene is. A set-level test has far more power than 1,000 individual ones |
-| 3 | **Cross-tissue specificity audit of every candidate** against GTEx — how leg-enriched is CD248 relative to heart, kidney, lung? | GTEx API | hours | Kills or keeps CD248 immediately. If it is expressed at the same level in kidney, the adipotide precedent says stop |
+| 3 | **Cross-tissue specificity audit of the survivors** against GTEx — how leg-restricted is CACNA2D1, and anything else in §1a, relative to brain, heart, kidney and lung? | GTEx API | hours | Whether the survivors are regionally restricted at all, or merely leg-enriched within fat. CACNA2D1 is broadly expressed in the nervous system, which §1a's observation has to survive |
 | 4 | **Re-analyse PXD058489** (the only public lipedema proteomics deposit) for matrisome proteins | PRIDE, free | days | The *only* way to get at matrix protein abundance before the Huang/Bunnell study reports. Transcription is a poor proxy for a long-lived structural protein, which is a real weakness of everything in §1 |
 | 5 | **Test the sodium–GAG axis in the existing tables as a set**: TonEBP/NFAT5 targets, SGK1 targets, GAG-sulfation enzymes | already in-repo | hours | §1c says nothing is up individually. The pathway-level question is still open and is the one with imaging support behind it |
 | 6 | **GTEx HOX positional audit across depots and muscles** | GTEx | hours | Quantifies how sharp the leg boundary actually is. GTEx samples gastrocnemius for muscle, so it cannot compare leg to arm muscle — a limit worth recording |
@@ -343,20 +416,31 @@ does not need an address, it needs a payload worth injecting — and
 [spheroid assay](../knowledge-base/17-what-the-experiment-costs.md) are both
 pointed at that question already.
 
-The two things on this page worth carrying forward are **CACNA2D1** — the
-gabapentinoid binding site, leg-enriched 2-fold in both cohorts and abundantly
-expressed, which is a mechanistic observation about regional pain rather than a
-delivery target, and which as far as we can find nobody has noted in lipedema —
-and the **matrisome and deconvolution analyses in §5**, which cost an afternoon
-and could retire most of §1 or rescue it.
+**The composition correction in §1d made this conclusion stronger.** It was run
+because it was the analysis most likely to overturn the page, and it removed the
+last cell-surface candidate instead: CD248 was substantially the leg depot's
+stromal and myeloid content. What is left on the surface is nothing.
+
+One thing survived and strengthened: **CACNA2D1**, the gabapentinoid binding
+site, leg-enriched in both cohorts, abundantly expressed, and absent from the
+lipedema literature. It is **not** a delivery target and **not** a treatment
+suggestion — read the warning in §1a before quoting it. It is a reason to measure
+α2δ-1 protein and to test the gene against the existing pain cohorts, and nothing
+more than that.
 
 ---
 
 ## Reproduce
 
 ```bash
+# the depot analysis: reads only tables already in data-processed/
 python3 -I methods/depot-surfaceome/depot_surface_targets.py
+
+# the composition correction: needs the raw counts and the atlas reference
+bash data-raw/fetch_geo.sh raw
+python3 -I methods/depot-surfaceome/build_reference.py        # streams ~738 MB
+python3 -I methods/depot-surfaceome/deconvolve_and_adjust.py
 ```
 
-Reads only tables already in [`data-processed/depot-paired/`](../data-processed/depot-paired/);
-no raw data download required.
+`build_reference.py` streams the atlas matrix from NCBI and writes only a
+14-column pseudobulk profile to `raw/ref/`; the atlas itself is never stored.

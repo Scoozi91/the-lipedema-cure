@@ -17,7 +17,7 @@ the analysis that produced it and the code that can reproduce it.
 | [Metabolic model, no floor](metabolic-model.md) | **Zero of eight predictions survive** | [`methods/metabolic-model`](../methods/metabolic-model/) | [`metabolic-model`](../data-processed/metabolic-model/) |
 | [Metabolic model, original E-Flux](metabolic-model-superseded-eflux.md) | **Superseded.** Kept so the parameter problem is documented | same | same |
 | [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
-| [Targeting the fibrotic matrix](targeting-the-fibrotic-matrix.md) | **No usable address exists.** The leg-fat gradient is HOX genes, ~2-fold at best, and FAP is flat | [`methods/depot-surfaceome`](../methods/depot-surfaceome/) | [`depot-surfaceome`](../data-processed/depot-surfaceome/) |
+| [Targeting the fibrotic matrix](targeting-the-fibrotic-matrix.md) | **No usable address exists.** The leg-fat gradient is HOX genes, ~2-fold at best; FAP is flat, and the one surface candidate died under composition correction | [`methods/depot-surfaceome`](../methods/depot-surfaceome/) | [`depot-surfaceome`](../data-processed/depot-surfaceome/) |
 
 ---
 
@@ -64,7 +64,11 @@ control women *agree* — gives **109 concordant depot markers, 29 of them
 leg-enriched**, of which **10 are myeloid markers and so probably sample
 composition**. The largest reproducible leg enrichment in the transcriptome is
 **2.9-fold**. Tightened to FDR in both cohorts, **eight genes survive and every
-one is a HOX or zinc-finger transcription factor.** The same HOXA/HOXC code
+one is a HOX or zinc-finger transcription factor.** Deconvolving the samples
+against the Emont human adipose atlas and re-fitting with composition as a
+covariate leaves **18 of the 29**: the myeloid-flagged genes attenuate by a median
+**49%** while the rest do not attenuate at all, and **CD248/endosialin — the only
+cell-surface candidate — falls from p = 0.0002 to p = 0.065 and is retired.** The same HOXA/HOXC code
 distinguishes leg muscles from one another (Abbassi-Daloii, *eLife* 2023,
 PMID 36744868). **There is no leg-restricted surface protein to aim a drug at**,
 and the one stromal antigen with a mature targeting toolbox, FAP, is flat

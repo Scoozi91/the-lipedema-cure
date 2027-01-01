@@ -1,0 +1,21 @@
+panel,gene,in_table,lipedema_log2FC,lipedema_p,lipedema_fdr,control_log2FC,control_p
+thyroid hormone receptor / transport / activation,THRA,True,-0.172,0.0087,0.103,-0.327,0.156
+thyroid hormone receptor / transport / activation,THRB,True,-0.2,0.00841,0.102,-0.28,0.296
+thyroid hormone receptor / transport / activation,SLC16A2,True,-0.142,0.107,0.341,-0.045,0.83
+thyroid hormone receptor / transport / activation,DIO1,False,,,,,
+thyroid hormone receptor / transport / activation,DIO2,True,0.654,0.0228,0.16,0.355,0.222
+thyroid hormone receptor / transport / activation,TSHR,False,,,,,
+thyroid hormone responsive,KLF9,True,-0.316,0.0177,0.141,-0.323,0.181
+thyroid hormone responsive,THRSP,True,0.292,0.00388,0.0722,0.207,0.364
+thyroid hormone responsive,HR,True,0.514,0.0348,0.196,0.135,0.546
+thyroid hormone responsive,ME1,True,-0.183,0.123,0.363,-0.282,0.281
+hyaluronan synthesis,HAS1,False,,,,,
+hyaluronan synthesis,HAS2,True,0.505,0.0159,0.133,0.0347,0.914
+hyaluronan synthesis,HAS3,True,-0.392,0.0538,0.241,-0.237,0.174
+hyaluronan breakdown,HYAL1,True,-0.346,0.046,0.223,-0.182,0.53
+hyaluronan breakdown,HYAL2,True,-0.414,0.0479,0.228,-0.564,0.116
+hyaluronan breakdown,CEMIP,False,,,,,
+hyaluronan breakdown,CEMIP2,True,-0.0304,0.671,0.84,-0.445,0.171
+sulphated GAG initiation (NOT the myxedema GAG),XYLT1,True,0.592,6.62e-05,0.015,0.431,0.0695
+elastic fibre,ELN,True,-0.655,0.000198,0.0221,-0.58,0.0609
+elastic fibre,FBN1,True,-0.0775,0.3,0.566,-0.344,0.175

@@ -13,3 +13,5 @@ knowledge-base/03-pathophysiology.md	SCN7A	Lists the genes Streubel 2024 reporte
 knowledge-base/03-pathophysiology.md	TREM2	Lists the genes Streubel 2024 reported; that study has its own comparison.
 knowledge-base/11-open-questions-and-gaps.md	CD163	States the published M1-versus-M2 positions, not our measurement.
 knowledge-base/12-cure-strategy.md	AKR1C1	A target-table row on the variant hypothesis; makes no depot claim.
+methods/whole-tissue-control/PRESPECIFIED.md	HOXA5	Used as a label check for which depot a sample came from; expected in all women.
+methods/whole-tissue-control/PRESPECIFIED.md	HOXC10	Used as a label check for which depot a sample came from; expected in all women.

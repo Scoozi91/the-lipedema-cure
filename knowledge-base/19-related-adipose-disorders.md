@@ -199,7 +199,8 @@ the same way.
 in humans — and even there, OXPHOS failure is not the explanation.** This is the
 most useful transferable fact in the chapter, and it cuts against a hypothesis
 this repository has already had to abandon once. The OXPHOS question in lipedema
-is [CONTESTED] — Straub reports respiratory capacity up, Santella reports it down
+is [CONTESTED] — Straub reports respiratory genes up, Santella's abstract reports them down, though
+[its own gene table shows them up](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)
 ([03 §3.6](03-pathophysiology.md#36-metabolism-and-mitochondria--contested)) — and
 this repository's own metabolic model, rebuilt without its hand-tuned floor,
 retracted all eight of its predictions

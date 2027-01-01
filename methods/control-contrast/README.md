@@ -54,4 +54,7 @@ while GSE274137 is whole tissue, so magnitudes are not strictly comparable and
 the composition confound documented in
 [the control tests](../../findings/control-tests-and-retractions.md#2-does-anything-survive-as-lipedema-specific-almost-certainly-not--and-i-can-show-why)
 applies to anything that appears to survive. A matched whole-tissue control
-cohort would replace this check with a real one.
+cohort would replace this check with a real one. *(One has since been found:
+[PRJNA940039](../../findings/whole-tissue-control.md), six paired control women. Its full gene table is
+in [`data-processed/whole-tissue-control/gene_table.csv`](../../data-processed/whole-tissue-control/gene_table.csv);
+this check does not use it yet.)*

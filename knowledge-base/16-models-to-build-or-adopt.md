@@ -22,7 +22,7 @@ is adoptable, what has to be built, and what needs a lab.
 |---|---|
 | **[Depot-contextualised GEM](../findings/metabolic-model.md)** | Human-GEM (12,677 reactions), contextualised to the affected and spared depots of the same lipedema patients — first with E-Flux, then rebuilt by FASTCORE model extraction with no numerical floor |
 | Result | **Zero of eight predictions survive**, including the three that survived the original floor sweep. At the loose threshold the two depots' networks are 96% identical (Jaccard 0.961) and biomass flux matches to thirteen decimal places |
-| Conclusion | The Straub/Santella OXPHOS contradiction is **not resolvable from expression data** — it needs respirometry. Worth knowing before someone spends three years on another omics study |
+| Conclusion | The Straub/Santella OXPHOS contradiction is **not resolvable from expression data** — it needs respirometry. Worth knowing before someone spends three years on another omics study. *(1 January 2027: Santella's own gene table shows OXPHOS up, so [the contradiction itself is doubtful](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought).)* |
 | Cost | £0, two sessions, no licence |
 
 It also surfaced a methodological trap that would silently corrupt any flux analysis of this
@@ -127,8 +127,9 @@ study, a model registry with nothing relevant in it, and a tool that does not ap
 - **No animal model of lipedema.** Still true ([07](07-models-and-experimental-systems.md)).
 - **No lipedema cell line.**
 - **No lipedema-specific computational model** — other than the one now in this repo.
-- **No whole-tissue paired-depot control cohort**, which is the gap that just refuted our own
-  analysis.
+- ~~**No whole-tissue paired-depot control cohort**, which is the gap that just refuted our own
+  analysis.~~ **Corrected 1 January 2027: one exists**, six women in PRJNA940039
+  ([results](../findings/whole-tissue-control.md)).
 
 ---
 
@@ -158,7 +159,7 @@ Three consequences for modelling:
 
 | Priority | Action | Where | Cost |
 |---|---|---|---|
-| **1** | **Get whole-tissue control paired-depot data.** Ask the groups who have it before paying for biopsies — GSE143448, GSE176020 and GSE224770 show this material exists in several labs | Free to ask | £0 → £400k only if refused |
+| **1** | *(Partly met 1 January 2027: six control women are public in PRJNA940039, [now analysed](../findings/whole-tissue-control.md).)* **Get whole-tissue control paired-depot data.** Ask the groups who have it before paying for biopsies — GSE143448, GSE176020 and GSE224770 show this material exists in several labs | Free to ask | £0 → £400k only if refused |
 | **2** | **Re-run both our models with the control arm in place.** The code is written and waiting | This repo | £0 |
 | **3** | **Port tINIT/ftINIT** to replace E-Flux — better contextualisation than bound-scaling | This repo | £0 |
 | **4** | **Build the stromal-loop ABM** in PhysiCell, parameterised from published adipose and fibrosis models | This repo | £0 |

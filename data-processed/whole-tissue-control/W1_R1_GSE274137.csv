@@ -1,0 +1,6 @@
+test,dropped,women,genes,n_p01,null_median,perm_p,fdr05,genes_compared,r_control,same_direction
+W1 time x depot,,8,18119,113.0,125.5,0.6016,0,,,
+W1 time x depot,LIP-12 LIP-16,6,17633,167.0,152.0,0.4062,0,,,
+R1 depot effect v GSE143448 controls,,9,18215,,,,530,469.0,0.9153,0.9019
+R1 depot effect v GSE143448 controls,LIP-12,8,18215,,,,629,561.0,0.919,0.8307
+R1 depot effect v GSE143448 controls,LIP-11 LIP-12,7,18215,,,,149,134.0,0.9446,0.8881

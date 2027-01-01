@@ -249,7 +249,9 @@ discovery to an approved drug (alpelisib) in about a decade.
   *Front Cell Dev Biol* 2026, PMID 42148303).
 - **AKT1 promoter hypomethylation** in late-stage tissue, with >5,000 differentially methylated CpGs
   (Santella B et al., *J Transl Med* 2026, PMID 41580786). **Germline AKT1 mutation causes Proteus
-  syndrome, a mosaic overgrowth disorder.**
+  syndrome, a mosaic overgrowth disorder.** *(Weakened 1 January 2027: the study's controls were breast
+  and abdominal fat, and AKT1 expression is not raised in the site-matched cohort. See
+  [the details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought).)*
 - **The largest family study found no causative gene** — 31 individuals, 9 families, 469 candidates,
   explicit conclusion of genetic heterogeneity (Morgan S et al., *Lymphat Res Biol* 2024,
   PMID 38407896). That is exactly the result you get when inherited susceptibility needs a somatic

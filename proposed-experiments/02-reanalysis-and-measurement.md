@@ -212,6 +212,9 @@ Foundation ([LF5522](https://lipedema.org/lf5522)) — is running and has publis
 nothing. **Until it reports, re-analysing PXD058489 is the only way to get at
 matrix protein abundance at all.**
 
+> **Blocked as of 1 January 2027.** The PRIDE record does not say which file belongs to which woman, so no
+> lipedema-versus-control comparison is possible until the authors supply that key.
+
 ### Design
 
 Pull the PRIDE deposit, re-search against a human database with matrisome
@@ -407,7 +410,7 @@ and E-13 and E-12 cheap, and nobody has built one.**
 
 ---
 
-## E-15 — The dataset that does not exist: whole-tissue paired-depot controls
+## E-15 — Whole-tissue paired-depot controls, collected to match
 
 ### Question
 
@@ -425,7 +428,13 @@ tissue**. That mismatch is not a nuisance — it is what let a cell-composition
 shift masquerade as a residual disease signature, and it took a single-cell
 deconvolution to demonstrate
 ([control tests §2](../findings/control-tests-and-retractions.md#2-does-anything-survive-as-lipedema-specific-almost-certainly-not--and-i-can-show-why)).
-**That dataset does not appear to exist publicly.**
+~~That dataset does not appear to exist publicly.~~
+
+> **Corrected 1 January 2027. A small version exists**: six control women in PRJNA940039, now
+> [analysed](../findings/whole-tissue-control.md). No lipedema-specific gene survived, which is what this
+> entry predicted. The experiment is still worth running, for a different reason: those control samples carry
+> 9 to 18 times more blood than the lipedema ones, the thigh libraries contain mouse RNA, and six
+> women can only reveal large effects. **Collect both groups the same way, at the same time.**
 
 ### Design
 

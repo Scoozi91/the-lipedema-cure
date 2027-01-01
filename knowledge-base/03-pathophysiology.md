@@ -230,10 +230,17 @@ Two high-quality multi-omics studies point in opposite directions.
 |---|---|---|
 | Citation | Straub LG, Funcke JB, Joffin N et al., *Metabolism* 2025, doi:10.1016/j.metabol.2025.156191, PMID 40097137 | Santella B, Salvati A, Papp A et al., *J Transl Med* 2026, doi:10.1186/s12967-026-07726-w, PMID 41580786 |
 | Inflammation | **Down** | Dysregulated |
-| OXPHOS / mitochondrial respiration | **Up** | **Profoundly down** |
-| TCA cycle, β-oxidation, sirtuin signalling | — | **Down** |
+| OXPHOS / mitochondrial respiration | **Up** | Abstract: **profoundly down**. Its own gene table: **up** |
+| TCA cycle, β-oxidation | — | Abstract: **down**. Its own gene table: **up** |
+| Sirtuin signalling | — | **Down** |
 | Epigenetics | — | **>5,000 differentially methylated CpGs; AKT1 promoter hypomethylation** |
 | Stage | Mixed/earlier | Explicitly **late-stage** |
+
+> **Corrected 1 January 2027.** This comparison is not like for like. Santella's controls were abdominal
+> and breast fat against arm and upper-leg lipedema fat, a limit its authors state. And although its
+> abstract says OXPHOS is down, its Table S2 lists every significant OXPHOS gene as *higher* in lipedema, and our
+> re-analysis of its reads agrees. The stage hypothesis below therefore no longer has this evidence
+> behind it ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 
 **The reconciliation hypothesis, and it is testable:** lipedema has a metabolic trajectory —
 early compensatory mitochondrial upregulation in a hypertrophying but metabolically healthy depot,
@@ -326,7 +333,8 @@ and a sodium-MRI/QST co-registration — and none has been done.
   That convergence between an unbiased transcriptome and the sodium-MRI phenotype is one of the few
   genuinely cross-validated signals in the field.
 - **>5,000 differentially methylated CpGs** with AKT1 promoter hypomethylation in late-stage disease
-  (Santella 2026, PMID 41580786). **[L3]**
+  (Santella 2026, PMID 41580786). **[L3]** Controls were breast and abdominal fat, so body site and
+  disease are confounded ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 - **Small extracellular vesicle miRNAs**: down — miR-16-5p, miR-24-3p, miR-29a-3p, miR-454-3p;
   up — miR-144-5p, miR-130a-3p, let-7c-5p (Priglinger E, Strohmeier K, Weigl M et al.,
   *Sci Rep* 2020, PMID 32350368). **[L3]** miR-29a is a canonical anti-fibrotic miRNA; its

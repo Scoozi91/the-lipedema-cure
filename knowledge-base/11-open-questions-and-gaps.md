@@ -100,7 +100,7 @@ between onset and first measurement.
 | # | Contradiction | Positions | Most likely resolution |
 |---|---|---|---|
 | 1 | **Macrophage polarity** | M2/CD163⁺ enriched (Wolf 2022, PMID 36605202; Kruppa 2023, PMID 37575263) **vs** more M1-like (Cifarelli 2025, PMID 39652636) | **Stage.** Kruppa shows M2 polarisation is transient and early. Cifarelli's cohort was not stage-stratified. Settled by one stage × depot immunophenotyping study |
-| 2 | **Mitochondrial function** | OXPHOS **up**, inflammation **down** (Straub 2025, PMID 40097137) **vs** OXPHOS, TCA, β-oxidation and sirtuin signalling **profoundly down** in late-stage disease (Santella 2026, PMID 41580786) | **Stage.** A metabolic trajectory — early compensatory upregulation, late collapse — reconciles both and is directly testable |
+| 2 | **Mitochondrial function** | OXPHOS **up**, inflammation **down** (Straub 2025, PMID 40097137) **vs** OXPHOS, TCA, β-oxidation and sirtuin signalling **profoundly down** in late-stage disease (Santella 2026, PMID 41580786) | **Stage.** A metabolic trajectory — early compensatory upregulation, late collapse — reconciles both and is directly testable. **Corrected 1 January 2027:** probably **not a contradiction in the gene data at all**. Santella's abstract says down, but its own gene table and public reads show these genes up. Its controls were also breast and abdominal fat, not limb fat ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)) |
 | 3 | **ASC adipogenic capacity** | Impeded (Bauer 2019, PMID 31461015) **vs** increased (Al-Ghadban 2020, PMID 32059474) **vs** no difference (Ernst 2023, PMID 36912938) | **Protocol heterogeneity.** No standardised ASC protocol exists. Requires a multi-site standardisation exercise, not a new finding |
 | 4 | **VEGF-C direction** | Serum **raised** (Felmerer 2020, PMID 32616854) **vs** thigh tissue **lowered** (Cifarelli 2025) | Compartment difference, possibly real and informative. VEGF-C bridges the lymphatic and metabolic hypotheses, so this matters more than its citation count suggests |
 
@@ -113,7 +113,10 @@ between onset and first measurement.
 > Settling it requires respirometry (Seahorse or Oroboros) on paired depot
 > biopsies, not another re-analysis.
 
-**The pattern is unmistakable: three of the four dissolve once stage and depot are specified.**
+~~**The pattern is unmistakable: three of the four dissolve once stage and depot are specified.**~~
+**Corrected 1 January 2027:** that was our inference, not a result, and for contradiction 2 the evidence has
+gone ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)). Stage
+remains a plausible explanation for contradiction 1.
 A stage-stratified, depot-paired multi-omics study is the highest-value descriptive experiment
 remaining in lipedema.
 

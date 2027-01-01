@@ -31,14 +31,17 @@ needs control women, and without them it measures normal gluteofemoral fat biolo
 | **GSE274137** | **34 RNA-seq samples, 9 lipedema women, paired abdominal + femoral SAT, pre/post 9% weight loss** | ✅ **Downloaded and analysed — see [analysis](../findings/depot-paired-expression.md)** |
 | **GSE138579** | 12 samples: miRNA from lipedema SVF supernatants, small EVs and conditioned medium (Priglinger 2020, PMID 32350368) | ✅ Reachable, not yet analysed |
 | **PXD058489** | Proteomics, Orbitrap Fusion Lumos — *"Defining lipedema's molecular hallmarks by multi-omics"* (Straub 2025, PMID 40097137) | ✅ Reachable via PRIDE, COMPLETE submission |
-| **PRJNA940039** | **36 SRA runs** — sequencing arm of the same multi-omics study | ✅ Metadata reachable |
+| **PRJNA940039** | **36 SRA runs** — sequencing arm of the same multi-omics study, **including 7 control women, 6 with both depots** | ✅ **Analysed — see [results](../findings/whole-tissue-control.md)**, including its blood and mouse-RNA problems |
+| **PRJEB94074** | 8 adipose RNA-seq samples, 4 v 4 (Santella 2026, PMID 41580786) | ✅ Analysed, same page. Controls are not from the leg |
+| **PRJNA946154** | 6 cultured stem-cell RNA-seq samples, 3 v 3 | ✅ Hotspot scan only, same page |
+| **PRJEB57984** | 10 CD11b⁺ immune-cell RNA-seq samples, 5 v 5 (Wolf 2022, PMID 36605202) | Reachable, too small to re-test |
 | GWAS Catalog | Klimentidis 2023 (PMID 36385154), Grigoriadis 2022 (PMID 36227936) | ⚠️ Summary statistics may need an author request |
 | GTEx | Reference adipose expression (subcutaneous, visceral) | ✅ Open summary data; ⚠️ protected individual-level data needs an application |
 | ClinicalTrials.gov | All 93 lipedema studies | ✅ In repo: [`literature/clinicaltrials-lipedema.csv`](../literature/clinicaltrials-lipedema.csv) |
 | PubMed | 810-record corpus | ✅ In repo: `literature/pubmed-corpus.json` |
 
-**That is the entire public molecular data footprint of this disease: two GEO series, one
-proteomics submission, one SRA project.** For comparison, a single common cancer has thousands. The
+**That is the entire public molecular data footprint of this disease that we can find: two GEO series, one
+proteomics submission, four other sequencing projects.** For comparison, a single common cancer has thousands. The
 scarcity is itself the finding.
 
 ### What can be done with it immediately
@@ -50,16 +53,19 @@ scarcity is itself the finding.
    transcriptome**, stage-stratified. This directly tests the
    [metabolic trajectory hypothesis](11-open-questions-and-gaps.md#112-the-four-direct-contradictions)
    — early OXPHOS up, late OXPHOS collapse — which is the single reconciliation that would dissolve
-   three of the field's four contradictions. **Nothing stands in the way of doing this now.**
+   three of the field's four contradictions. ~~**Nothing stands in the way of doing this now.**~~
+   **Corrected 1 January 2027:** two things do. The proteomics record does not say which file is which
+   woman or stage, and Santella's controls are not site-matched. The late "collapse" half of the hypothesis has
+   also lost its evidence ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 3. **Deconvolve cell composition** from GSE274137 bulk RNA-seq (CIBERSORTx / MuSiC against a
    reference adipose single-cell atlas) to separate "more macrophages" from "differently polarised
    macrophages" — which is the crux of contradiction 1 and which my marker analysis already suggests
    is a composition effect.
-4. **Mine the SRA runs for somatic variants.** PRJNA940039 is tissue RNA-seq; RNA-seq variant
+4. ✅ **Done, nothing found, limited sensitivity** ([results](../findings/whole-tissue-control.md#5-overgrowth-mutations-nothing-found-and-limited-power-to-find-it)).
+   Original entry: **Mine the SRA runs for somatic variants.** PRJNA940039 is tissue RNA-seq; RNA-seq variant
    calling is noisy, but a recurrent hotspot (PIK3CA H1047R, AKT1 E17K) would be visible and would
    constitute a free, immediate partial test of
    [Route C](13-three-routes-to-a-cure.md#route-c--find-the-somatic-lesion-and-treat-lipedema-as-a-mosaic-overgrowth-disorder).
-   **This is the highest-value remaining in-silico experiment and it costs nothing but compute.**
 5. **Ligand–receptor / secretome inference** on the depot-paired data to shortlist candidates for
    the unidentified endothelial-permeabilising factor in
    [Route A](13-three-routes-to-a-cure.md#route-a--break-the-self-reinforcing-stromal-loop).
@@ -136,7 +142,8 @@ gluteofemoral biology, and that two-by-two is what retracted our own finding.
 > without lipedema is **already public and free** (GSE143448, GSE193812 and five others), and
 > `methods/depot-paired/control_comparison_v2.py` runs the comparison at no cost. The remaining
 > gap is not money — it is that no public control series uses **whole tissue** prepared like
-> GSE274137, and that dataset does not appear to exist.
+> GSE274137, and that dataset does not appear to exist. **Corrected again 1 January 2027: it does, in
+> PRJNA940039, and [the comparison has been run](../findings/whole-tissue-control.md).**
 
 ### 2. Humanised xenograft (12–18 months to build)
 
@@ -209,8 +216,9 @@ For building it anyway, in this order:
 ```
 TIER 0  in silico, now, free
    ├─ depot-paired DE ..................... ✅ DONE -> RETRACTED on control test
-   ├─ somatic hotspots in SRA RNA-seq ..... ← do next, free, partial test of Route C
-   ├─ multi-omics stage trajectory ........ ← dissolves 3 of 4 contradictions
+   ├─ somatic hotspots in SRA RNA-seq ..... ✅ DONE, none found, limited sensitivity
+   ├─ whole-tissue control comparison ..... ✅ DONE, no lipedema-specific gene
+   ├─ multi-omics stage trajectory ........ ✗ blocked: no public stage or sample key
    ├─ cell-type deconvolution ............. ← settles M1/M2
    ├─ LINCS target-direction screen ....... ✅ DONE (not CMap signature reversal)
    └─ AKR1C1 variant structure ............ ← de-risks a conflicted claim

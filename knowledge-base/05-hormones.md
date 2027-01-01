@@ -130,6 +130,13 @@ strength of evidence, 72.1% of experts calling for more evidence**). Patton L et
 (*Int J Mol Sci* 2024, PMID 38338878) reported higher chronic autoimmune thyroiditis than general
 population rates in n=360. **[L3]** Unmatched comparison; thyroid autoimmunity is common in women.
 
+Recorded hypothyroidism runs at a median of 21% across 15 lipedema cohorts, against about 9% of
+women in general, and one survey comparison gives an odds ratio of 2.21 (Vaquero-Ramiro E et al.,
+*Phlebology* 2026, PMID 41886595). **No study has measured antibodies in both lipedema patients and
+matched controls**, so a link specific to Hashimoto's is unproven, and the myxedema mechanism does
+not fit our tissue data. Full assessment:
+[findings/thyroid-and-lipedema.md](../findings/thyroid-and-lipedema.md).
+
 ### PCOS
 
 Reported above general-population frequency in the same cohort (Patton 2024). Mechanistically

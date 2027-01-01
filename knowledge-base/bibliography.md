@@ -104,7 +104,7 @@ python3 -I methods/bibliography/build_bibliography.py
 - Uğur AE, Soyupek F, Özçakar L. Ultrasonographic Evaluations of Tendons/Fascia in Lower Limb Lymphedema and Lipedema. *Am J Phys Med Rehabil* 2026. doi:10.1097/PHM.0000000000003118. PMID 42576190.  
   <sub>Cited in: 18-musculoskeletal-and-physical-function</sub>
 - Vaquero-Ramiro E, Puentes-Gutiérrez AB, Morandeira-Rivas A et al. Prevalence of comorbidities associated with lipedema. A comparative study with the general population. *Phlebology* 2026. doi:10.1177/02683555261435120. PMID 41886595.  
-  <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
+  <sub>Cited in: 05-hormones, 06-comorbidities-and-metabolic-phenotype</sub>
 - Varghese RT, Varghese DG. Lipoedema and Obesity Misclassification: A Phenotype Based Approach to Cardiometabolic Risk Beyond Body Mass Index. *Clin Obes* 2026. doi:10.1111/cob.70115. PMID 42767624.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype, 11-open-questions-and-gaps</sub>
 - Vengoechea JAA, Gagliardi RC, Martín MIM et al. Safety and Efficacy of Surgical Techniques in Treating Lipedema: Systematic Review. *Aesthet Surg J Open Forum* 2026. doi:10.1093/asjof/ojag039. PMID 41884178.  

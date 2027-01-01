@@ -12,6 +12,7 @@ running the corresponding script; nothing here is hand-edited.
 | [`metabolic-model/`](metabolic-model/) | Reaction content, fluxes, subsystem summaries and the prediction audit, for both the superseded E-Flux model and the no-floor reconstruction | [`methods/metabolic-model`](../methods/metabolic-model/) |
 | [`repurposing/`](repurposing/) | Every compound × phenotype score, per-signature detail, and the shortlist annotated with trial counts | [`methods/repurposing`](../methods/repurposing/) |
 | [`sodium-handling/`](sodium-handling/) | The pre-specified sodium/osmotic/GAG gene panel with depot statistics at both timepoints and the control cohort's effect for each gene | [`methods/sodium-handling`](../methods/sodium-handling/) |
+| [`thyroid/`](thyroid/) | Published thyroid prevalence per lipedema cohort with intervals, the two comparisons with counts, and the thyroid and hyaluronan gene panel | [`methods/thyroid`](../methods/thyroid/) |
 | [`conservative-coverage/`](conservative-coverage/) | How many of the 810 corpus records name each conservative therapy in their title — a lower bound, used only to show which therapies are absent entirely | [`methods/conservative-coverage`](../methods/conservative-coverage/) |
 | [`coverage-audit/`](coverage-audit/) | Per-topic corpus counts against citations in this repository's own prose, with the snapshot taken before chapters 18–20 were written | [`methods/coverage-audit`](../methods/coverage-audit/) |
 

@@ -1,0 +1,16 @@
+study,pmid,k,n,count_source,percent,ci_low,ci_high,counted,ascertainment
+Bauer 2019,31764671,75,209,reported,35.9,29.7,42.6,hypothyroidism,patient survey
+Dudek 2021,33446179,31,98,reported,31.6,23.3,41.4,hypothyroidism,patient survey
+Hamatschek 2022,35628962,160,511,from percentage,31.3,27.4,35.5,hypothyroidism,surgical clinic questionnaire
+Patton 2024,38338878,105,360,reported,29.2,24.7,34.1,"hypothyroidism, current or past","clinic, history and blood tests"
+Amato 2025,41542013,179,637,reported,28.1,24.7,31.7,hypothyroidism,patient survey
+Wright 2023,38046224,49,189,reported,25.9,20.2,32.6,hypothyroidism,surgical clinic records
+Chachaj 2023,37101701,12,51,from percentage,23.5,14.0,36.8,treated hypothyroidism,angiology clinic
+Kodim 2023,37314596,37,178,from percentage,20.8,15.5,27.3,hypothyroidism,surgical clinic records
+Falck 2022,36401222,49,245,from percentage,20.0,15.5,25.5,hypothyroidism,patient association survey
+Arslan 2026,42453672,15,86,reported,17.4,10.9,26.8,hypothyroidism,self-report or records
+Alosaimi 2024,39296611,19,115,reported,16.5,10.8,24.4,hypothyroidism,clinic
+Luta 2025,40111978,45,381,reported,11.8,8.9,15.4,hypothyroidism,university hospital records
+Romeijn 2018,29748843,19,163,reported,11.7,7.6,17.5,thyroid disease,patient survey
+Kunzova 2025,40778367,3,43,reported,7.0,2.4,18.6,hypothyroidism,patient survey
+Hersant 2026,40397828,4,191,reported,2.1,0.8,5.3,hypothyroidism,surgical clinic records

@@ -125,8 +125,8 @@ This is a **live, unresolved contradiction between two recent multi-omics
 papers**: Straub 2025 (PMID 40097137) reports OXPHOS up, Santella 2026
 (PMID 41580786) reports it down. Both are expression-based.
 
-> **Updated 1 January 2027.** The contradiction is weaker than stated: Santella's controls were breast and
-> abdominal fat, and its public reads show OXPHOS up in our hands
+> **Updated 1 January 2027.** The contradiction is weaker than stated: Santella's abstract says down, but
+> its own gene table and public reads show OXPHOS genes up, and its controls were breast and abdominal fat
 > ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)). The case for
 > measuring respiration directly is unchanged.
 

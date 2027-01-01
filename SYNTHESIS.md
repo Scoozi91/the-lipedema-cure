@@ -174,8 +174,8 @@ load-bearing observations, each independently reported:
 of any kind. Every causal claim rests on cross-sectional human tissue. Four direct
 contradictions sit unresolved in the literature, of which the sharpest looked to be whether
 oxidative phosphorylation is up (Straub 2025 [14]) or profoundly down
-(Santella 2026 [15]). That one is weaker than it looks: Santella's controls were breast and abdominal
-fat, not limb fat ([details](findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)) **[C‑17]**.
+(Santella 2026 [15]). That one is doubtful: Santella's abstract says down, but its own gene table and public
+reads show these genes up, and its controls were breast and abdominal fat, not limb fat ([details](findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)) **[C‑17]**.
 
 Full detail: [`knowledge-base/03-pathophysiology.md`](knowledge-base/03-pathophysiology.md),
 [`knowledge-base/11-open-questions-and-gaps.md`](knowledge-base/11-open-questions-and-gaps.md).
@@ -1507,7 +1507,7 @@ in its own row rather than edited away.
 
 | **C‑15** | 31 Dec 2026 | §1 | Factual fix | "18 referenced chapters" → **21**. A coverage audit of the repository against its own corpus found three areas it had never covered and added chapters on musculoskeletal burden and physical function, the rare-adipose-disorder family, and patient-reported experience and access. The analyses in this paper are unchanged by them | [`knowledge-base/18`](knowledge-base/18-musculoskeletal-and-physical-function.md), [`19`](knowledge-base/19-related-adipose-disorders.md), [`20`](knowledge-base/20-patient-experience-and-access.md) |
 | **C‑16** | 1 Jan 2027 | §1, §3, §5.2, §7.3, §7.4, §10 | **Retraction** | "No whole-tissue paired-depot control cohort exists" is withdrawn. PRJNA940039, which we listed as unused, holds seven control women, six with both depots. Tested to a plan fixed in advance: no gene shows a lipedema-specific depot effect at FDR < 0.05, and control women reproduce the GSE274137 depot effect at r = 0.72. The list of public data was also missing three sequencing projects | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
-| **C‑17** | 1 Jan 2027 | §2, §7.3 | Downgrade | The OXPHOS contradiction is weaker than we said. Santella 2026 compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state, and its public reads show OXPHOS higher in lipedema when we re-quantify them | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
+| **C‑17** | 1 Jan 2027 | §2, §7.3 | Downgrade | The OXPHOS contradiction is doubtful. Santella 2026's abstract reports downregulation, but its Table S2 lists all 49 significant OXPHOS genes as higher in lipedema, and our re-quantification of its reads agrees (r = 0.93). It also compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
 
 ### 11.2 On names, and what was verified
 

@@ -22,7 +22,7 @@ is adoptable, what has to be built, and what needs a lab.
 |---|---|
 | **[Depot-contextualised GEM](../findings/metabolic-model.md)** | Human-GEM (12,677 reactions), contextualised to the affected and spared depots of the same lipedema patients — first with E-Flux, then rebuilt by FASTCORE model extraction with no numerical floor |
 | Result | **Zero of eight predictions survive**, including the three that survived the original floor sweep. At the loose threshold the two depots' networks are 96% identical (Jaccard 0.961) and biomass flux matches to thirteen decimal places |
-| Conclusion | The Straub/Santella OXPHOS contradiction is **not resolvable from expression data** — it needs respirometry. Worth knowing before someone spends three years on another omics study |
+| Conclusion | The Straub/Santella OXPHOS contradiction is **not resolvable from expression data** — it needs respirometry. Worth knowing before someone spends three years on another omics study. *(1 January 2027: Santella's own gene table shows OXPHOS up, so [the contradiction itself is doubtful](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought).)* |
 | Cost | £0, two sessions, no licence |
 
 It also surfaced a methodological trap that would silently corrupt any flux analysis of this

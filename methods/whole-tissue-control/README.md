@@ -15,6 +15,7 @@ Plan, committed before the data were examined: [`PRESPECIFIED.md`](PRESPECIFIED.
 | `hotspots.py` | T7, overgrowth mutations |
 | `gse274137_secondary.py` | W1, R1 |
 | `followups.py`, `mouse_check.py`, `contamination.py` | **Post hoc.** Attempts to break what passed; blood and mouse RNA |
+| `published_table_check.py` | **Post hoc.** Compares our PRJEB94074 result with the paper's own Table S2 |
 
 ## Running it
 

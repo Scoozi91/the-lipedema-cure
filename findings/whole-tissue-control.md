@@ -22,7 +22,7 @@ result but cannot establish one.
 | **T2** Does lipedema thigh fat differ from control thigh fat? | Yes (p = 0.005), **and so does the spared abdomen** (p = 0.005) | **Not depot disease.** Blood content explains much of it, below |
 | **T3** Was our retraction right once tissue type is matched? | Control women reproduce the GSE274137 depot effect at **r = 0.72**; lipedema women, resampled to the same n, at 0.65 (0.59–0.70) | **Retraction confirmed** |
 | **T4** Twelve genes this repository has argued about | None; smallest unadjusted p = 0.18, every Holm p = 1 | **Negative** |
-| **T5** OXPHOS up or down? | Up in both cohorts before adjustment; not robust | **Unresolved, but "down" is not supported** (§4) |
+| **T5** OXPHOS up or down? | Up in both cohorts before adjustment; not robust | **Both studies' gene data say up**; whether that is lipedema is unresolved (§4) |
 | **T6** Myeloid content | Thigh lower in lipedema (p = 0.0015), interaction p = 0.030 | **Passed its threshold, then failed to replicate** (§2) |
 | **T7** Overgrowth hotspot mutations | None called in 36 tissue or 6 stem-cell libraries | **Nothing found; small clones not excluded** (§5) |
 | **W1** Does leg fat respond differently to weight loss? 8 women, GSE274137 | 113 genes against 125.5 expected, p = 0.60 | **Negative** |
@@ -84,7 +84,8 @@ inflammation. We tried to break it *post hoc* and it broke:
 
 ## 3. Two quality problems in PRJNA940039
 
-Both are *post hoc* findings about the public files. We do not know whether the
+Both are *post hoc* findings about the public files. There may be an ordinary explanation in how the samples were
+collected or processed. We do not know whether the
 authors detected or corrected for either, and we have not been able to read the full paper.
 
 **Control samples contain far more blood.** Haemoglobin transcripts are about 9-fold
@@ -123,16 +124,23 @@ from abdomen (4) and breast (5), and lipedema tissue from arm (6) and upper leg 
 authors name this as a limitation. We had missed it. The public sample records
 (PRJEB94074) call all eight sequenced samples "leg". Lower-limb HOX genes (HOTAIR, HOXC11–13) are at
 or near zero in **three of four controls and two of four lipedema samples**, so most of
-those labels look wrong. So the study's expression and methylation
+them are probably not leg fat. The study's expression and methylation
 differences, including the AKT1 finding, compare different parts of the body as well as
 different diagnoses.
 
-**We could not reproduce the direction.** Re-quantified from the public reads, OXPHOS
-genes are **higher** in the lipedema samples: all 78 measured, mean +0.99 log2, with the
-TCA cycle (+0.90) and β-oxidation (+0.72) the same way. Labels are not
-swapped, because AKT1 is up in lipedema here as the paper reports. The strength depends on
-normalisation (75 of 79 genes up but p = 0.11 by plain library size). We do
-not know why this disagrees with the paper's abstract, and the authors are the people to ask.
+**The paper's own results table shows OXPHOS up.** Its abstract and discussion describe
+"downregulation" of OXPHOS, the TCA cycle and β-oxidation, and our chapters repeated that. But its
+Table S2, the list of genes that differ between the groups, gives a positive lipedema-versus-control
+fold change for **all 49** OXPHOS genes it lists, all 7 TCA genes and all 4 β-oxidation genes in our sets.
+Its Figure 3B likewise plots those pathways with positive scores. The sign is not in doubt, because the
+same table gives AKT1 as +0.76, which the text describes as increased.
+
+Our re-quantification of the public reads agrees with that table: r = 0.93 over 849 genes, with 845 in the
+same direction. OXPHOS is higher in lipedema for all 78 genes we measured (mean +0.99 log2), with the TCA cycle
+(+0.90) and β-oxidation (+0.72) the same way. The strength depends on normalisation (75 of 79 genes up but
+p = 0.11 by plain library size). We may be misreading how the abstract uses "downregulation", and only the
+authors can say. *(Found 1 January 2027, after the first version of this page, which said we could not explain
+the difference. Check: [`published_table_check.py`](../methods/whole-tissue-control/published_table_check.py).)*
 
 **In PRJNA940039 OXPHOS is also up**, in the thigh (p = 0.047) and more clearly in the
 *spared* abdomen (p = 0.003), with no thigh-specific component (p = 0.82; of the four covariate sets we tried afterwards, only
@@ -140,7 +148,7 @@ blood plus mouse gave p < 0.05, at 0.045). The thigh
 effect disappears once adipocyte content is taken into account (p = 0.55); the abdominal
 one weakens but stays (p = 0.029), then goes when blood is adjusted for (p = 0.12).
 
-So no cohort we can re-analyse shows OXPHOS going down in lipedema, and neither upward signal can be
+So no cohort we can re-analyse shows OXPHOS genes going down in lipedema, and neither upward signal can be
 separated from tissue composition or sampling site. The stage-trajectory explanation has
 lost its evidence. Respirometry is still what would settle it.
 

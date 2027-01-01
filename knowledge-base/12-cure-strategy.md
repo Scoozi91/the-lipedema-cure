@@ -80,6 +80,10 @@ not an established model.**
          └──────► feeds back to stromal activation
 ```
 
+> **Corrected 1 January 2027.** The late-stage "mitochondrial collapse" step rested on one abstract
+> (Santella 2026), whose own gene table shows those genes *higher* in lipedema
+> ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)). Treat that step as unsupported.
+
 **What makes this model worth betting on:** it accounts for depot specificity, female restriction,
 the three onset windows, male cases under hyperestrogenism, the metabolic paradox (the depot is
 healthy fat behaving badly, not sick fat), the stage-dependent omics contradictions, the pain

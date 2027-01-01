@@ -155,9 +155,9 @@ through in place rather than deleted.
 - **Does the affected depot make its own estrogen?** Still plausible, still
   untested. It must be tested on **tissue steroid concentrations against matched
   controls**, not on depot expression — which is what we got wrong.
-- **Is OXPHOS up or down?** Straub says up, Santella says down, but Santella's controls
-  were breast and abdominal fat, and its public reads show OXPHOS *up* when we re-quantify
-  them. **Expression data cannot settle this**; it needs respirometry on paired biopsies.
+- **Is OXPHOS up or down?** Straub says up and Santella's abstract says down, but
+  Santella's own gene table and public reads show it *up*, against breast and abdominal
+  control fat rather than leg fat. **Expression data cannot settle this**; it needs respirometry on paired biopsies.
 - **Can the fibrotic compartment be targeted?** **Not by recognising it.** The
   reproducible leg-versus-abdomen difference is **2.9-fold at most**, and the only
   genes significant in both cohorts are **HOX and zinc-finger transcription

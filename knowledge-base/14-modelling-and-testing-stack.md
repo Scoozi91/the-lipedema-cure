@@ -55,7 +55,8 @@ scarcity is itself the finding.
    — early OXPHOS up, late OXPHOS collapse — which is the single reconciliation that would dissolve
    three of the field's four contradictions. ~~**Nothing stands in the way of doing this now.**~~
    **Corrected 1 January 2027:** two things do. The proteomics record does not say which file is which
-   woman or stage, and Santella's controls are not site-matched.
+   woman or stage, and Santella's controls are not site-matched. The late "collapse" half of the hypothesis has
+   also lost its evidence ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 3. **Deconvolve cell composition** from GSE274137 bulk RNA-seq (CIBERSORTx / MuSiC against a
    reference adipose single-cell atlas) to separate "more macrophages" from "differently polarised
    macrophages" — which is the crux of contradiction 1 and which my marker analysis already suggests

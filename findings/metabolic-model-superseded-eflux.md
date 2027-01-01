@@ -17,6 +17,7 @@ seconds, with no licensed software.
 It exists to turn the field's second-biggest contradiction into something falsifiable:
 **Straub 2025 reports OXPHOS *up* in lipedema; Santella 2026 reports OXPHOS, TCA and β-oxidation
 *profoundly down* in late-stage disease** ([11 §11.2](../knowledge-base/11-open-questions-and-gaps.md#112-the-four-direct-contradictions)).
+*(1 January 2027: [Santella's own gene table shows them up](whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought).)*
 
 ## What it is
 

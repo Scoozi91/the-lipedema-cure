@@ -167,4 +167,4 @@ authors name this as a limitation. Consequently:
 - **T0 failed one pair**, UA0469. It was kept in the main tests, and T1, T2, T4, T5 and T6 were repeated without it. T3 was
   not: the control correlation does not involve this woman, who has lipedema.
 - **PRJNA946154 was scanned for hotspots only**, not quantified, since no expression test was planned.
-- **Everything in `followups.py`, `mouse_check.py` and `contamination.py` is post hoc.** Those scripts exist to weaken what passed.
+- **Everything in `followups.py`, `mouse_check.py`, `contamination.py` and `published_table_check.py` is post hoc.** Those scripts exist to weaken what passed.

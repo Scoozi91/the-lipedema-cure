@@ -138,7 +138,7 @@ Given discarded tissue from existing surgical practice, with no new recruitment 
 > barrier assay.
 
 That single protocol would simultaneously test: somatic mosaicism, the stage-dependent OXPHOS
-trajectory, the M1/M2 contradiction, the intracrine hormone hypothesis, the hypoxia assumption,
+trajectory ([now without evidence behind it](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)), the M1/M2 contradiction, the intracrine hormone hypothesis, the hypoxia assumption,
 the microfibril hypothesis, and the identity of the endothelial-permeabilising factor.
 
 **Seven of the field's open questions, one tissue collection, no new clinical risk.**

@@ -753,6 +753,13 @@ that the contradiction "is probably not resolvable from expression data." This
 strengthens it: **it is not resolvable from expression data.** Settling it needs
 respirometry — Seahorse or Oroboros — on paired depot biopsies.
 
+> **The contradiction itself may not exist. [C‑17]** Santella's abstract and discussion say OXPHOS genes are
+> down. The same paper's Table S2 lists all 49 significant OXPHOS genes as higher in lipedema, and our
+> re-analysis of its public reads agrees with the table. So the conflict may lie between one paper's abstract and
+> its own results, rather than between two studies. We cannot be sure which of the two its authors
+> intended. Higher expression is also not proof of higher respiration, so the measurement is still needed
+> ([details](findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
+
 Both versions are kept: [`findings/metabolic-model.md`](findings/metabolic-model.md)
 and [`findings/metabolic-model-superseded-eflux.md`](findings/metabolic-model-superseded-eflux.md),
 so the parameter problem is documented rather than quietly fixed.
@@ -1507,7 +1514,7 @@ in its own row rather than edited away.
 
 | **C‑15** | 31 Dec 2026 | §1 | Factual fix | "18 referenced chapters" → **21**. A coverage audit of the repository against its own corpus found three areas it had never covered and added chapters on musculoskeletal burden and physical function, the rare-adipose-disorder family, and patient-reported experience and access. The analyses in this paper are unchanged by them | [`knowledge-base/18`](knowledge-base/18-musculoskeletal-and-physical-function.md), [`19`](knowledge-base/19-related-adipose-disorders.md), [`20`](knowledge-base/20-patient-experience-and-access.md) |
 | **C‑16** | 1 Jan 2027 | §1, §3, §5.2, §7.3, §7.4, §10 | **Retraction** | "No whole-tissue paired-depot control cohort exists" is withdrawn. PRJNA940039, which we listed as unused, holds seven control women, six with both depots. Tested to a plan fixed in advance: no gene shows a lipedema-specific depot effect at FDR < 0.05, and control women reproduce the GSE274137 depot effect at r = 0.72. The list of public data was also missing three sequencing projects | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
-| **C‑17** | 1 Jan 2027 | §2, §7.3 | Downgrade | The OXPHOS contradiction is doubtful. Santella 2026's abstract reports downregulation, but its Table S2 lists all 49 significant OXPHOS genes as higher in lipedema, and our re-quantification of its reads agrees (r = 0.93). It also compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
+| **C‑17** | 1 Jan 2027 | §2, §5.4, §7.3 | Downgrade | The OXPHOS contradiction is doubtful. Santella 2026's abstract reports downregulation, but its Table S2 lists all 49 significant OXPHOS genes as higher in lipedema, and our re-quantification of its reads agrees (r = 0.93). It also compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
 
 ### 11.2 On names, and what was verified
 

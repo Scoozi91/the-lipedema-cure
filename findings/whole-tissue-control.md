@@ -119,6 +119,11 @@ knew. The T1 result is unchanged when mouse and blood levels are added as covari
 We described Straub (up) against Santella (profoundly down, PMID 41580786) as a real
 contradiction, probably explained by disease stage. Both halves need correcting.
 
+**In short: the conflict may be between one paper's abstract and its own results table, not between
+two studies.** At the level of gene expression, both studies' data show OXPHOS up. We cannot be sure which of the
+two, the abstract or the table, states what the Santella authors intended. Until they say, "OXPHOS is down in
+lipedema" should not be cited as an established result, and neither should our reading of it.
+
 **Santella has no site-matched control.** The paper's Table 1 gives control tissue
 from abdomen (4) and breast (5), and lipedema tissue from arm (6) and upper leg (6). The
 authors name this as a limitation. We had missed it. The public sample records

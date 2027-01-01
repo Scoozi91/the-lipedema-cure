@@ -1,5 +1,7 @@
 # Drug repurposing against the lipedema phenotypes we can actually defend
 
+**[Read this as a website](https://scoozi91.github.io/the-lipedema-cure/findings/drug-repurposing.html)**
+
 **Bottom line: the search is worth having run, and the honest yield is small.
 One phenotype — fibrosis in adipose stem cells — gives a short list with real
 candidates, led by pravastatin. One phenotype — endothelial barrier failure —

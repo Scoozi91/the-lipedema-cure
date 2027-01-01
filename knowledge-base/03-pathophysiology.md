@@ -176,7 +176,8 @@ anywhere might break the cycle. The missing piece is the identity of the secrete
 **Note on what this does *not* show.** None of this is visible as transcription in
 the only paired-depot dataset that exists: no collagen, lysyl oxidase, hyaluronan
 synthase or epithelial-sodium-channel gene is raised in the affected depot at
-FDR<0.05, and COL8A1 is lower. The matrix and sodium phenotype is a property of
+FDR<0.05, and COL8A1 is lower (−1.55 in the ten control women as well, so that
+part is leg-fat biology). The matrix and sodium phenotype is a property of
 the interstitium rather than of an active biosynthetic programme at the time of
 biopsy — which also means there is no surface protein in it to aim a drug at.
 See [findings/targeting-the-fibrotic-matrix.md](../findings/targeting-the-fibrotic-matrix.md).

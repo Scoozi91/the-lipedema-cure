@@ -49,8 +49,10 @@ proposed-experiments/
                   Speculative, and labelled as such: 17 experiments nobody has
                   run, each with what it would settle, what would count as
                   failure, what it cannot establish, and what it would cost
-knowledge-base/   18 referenced chapters: definition, epidemiology, mechanism,
-                  genetics, hormones, treatment, trials, gaps, strategy, costs
+knowledge-base/   21 referenced chapters: definition, epidemiology, mechanism,
+                  genetics, hormones, treatment, trials, gaps, strategy, costs,
+                  musculoskeletal burden, related adipose disorders, and what
+                  patients themselves report
 literature/       810 PubMed records, 93 registered trials, and the papers and
                   supplements whose licences permit redistribution
 data-raw/         Accession numbers and fetch scripts. No bulk data is rehosted
@@ -129,6 +131,22 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   → [findings/metabolic-model.md](findings/metabolic-model.md)
 - **The Src-inhibitor hypothesis** in our drug screen: strongly anti-fibrotic in
   adipose stem cells, but *negative* in endothelium.
+- **CD248/endosialin**, the last cell-surface candidate for a delivery address,
+  **retired under single-cell composition correction** (p 0.0002 → 0.065) — and
+  not one survivor of that correction ranks first in leg fat across GTEx's 54
+  tissues. → [findings/targeting-the-fibrotic-matrix.md](findings/targeting-the-fibrotic-matrix.md)
+- **The matrix programme**, tested as a set over all 1,021 matrisome genes: the
+  core matrix is flat (p = 0.95), the only shift is larger in women *without*
+  lipedema, and it dies under composition correction.
+- **Our "blunted VEGF-C buffering" reading of the sodium phenotype.** VEGF-C is
+  down in the affected depot and down as far in control women, which makes the
+  sodium story **positional rather than pathological**.
+  → [findings/the-sodium-observation.md](findings/the-sodium-observation.md)
+
+**Every one of these corrections, with its date, its reason and what it was
+checked against, is in the synthesis paper's changelog:
+[SYNTHESIS.md §11](SYNTHESIS.md#11-changelog).** Superseded wording is struck
+through in place rather than deleted.
 
 ### Open, and tractable
 
@@ -145,8 +163,11 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   genes significant in both cohorts are **HOX and zinc-finger transcription
   factors** — positional identity, inside the nucleus. FAP, the one stromal
   antigen with a mature targeting toolbox, is **flat and barely expressed** here.
-  What remains live is **local delivery into a compartment a needle already
-  reaches**. → [findings/targeting-the-fibrotic-matrix.md](findings/targeting-the-fibrotic-matrix.md)
+  Three analyses were run to overturn that and all three reinforced it: no
+  surface candidate survives composition correction, **no survivor ranks first in
+  leg fat across GTEx's 54 tissues**, and a set-level test over all 1,021
+  matrisome genes finds **no matrix programme at all**. What remains live is
+  **local delivery into a compartment a needle already reaches**. → [findings/targeting-the-fibrotic-matrix.md](findings/targeting-the-fibrotic-matrix.md)
 - **Does anything reduce fibrosis in a 3D adipose model?** Our screen puts
   **pravastatin** forward, and PI3K appears independently of the mechanistic
   argument for it. The experiment is specified and costed at ~$8,300 in

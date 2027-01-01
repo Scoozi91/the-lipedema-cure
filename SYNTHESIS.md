@@ -15,6 +15,19 @@ Licence: [CC BY 4.0](LICENSE). Not peer-reviewed. **Not medical advice.**
 > negative results are given the same space here as the positive ones, because on
 > our assessment they are the more useful half of the work. If you read only one
 > section, read [§5](#5-what-we-refuted-including-our-own-work).
+>
+> **How to read this version.** This paper was first written on the morning of
+> 31 December 2026. Later the same day, four further analyses and a
+> repository-wide accuracy audit changed several of its claims. Rather than
+> quietly replace the old wording, this version shows the move: a superseded
+> claim is left ~~struck through~~ with the corrected statement beside it, tagged
+> with a changelog ID such as **[C‑4]**. A simple factual fix — a miscount, a
+> wrong title, a number read off the wrong row — is corrected in the text and
+> recorded in the changelog **without** a strikethrough, because a sentence
+> interrupted by a crossed-out digit is harder to read and the argument does not
+> turn on it. Every change, with its date, its reason, and what it was checked
+> against, is in [§11](#11-changelog). A re-dive of the datasets is in progress,
+> so §11 is written to be appended to rather than rewritten.
 
 ---
 
@@ -30,6 +43,7 @@ Licence: [CC BY 4.0](LICENSE). Not peer-reviewed. **Not medical advice.**
 8. [The experiment we want to run](#8-the-experiment-we-want-to-run)
 9. [Limitations of this whole body of work](#9-limitations-of-this-whole-body-of-work)
 10. [References](#10-references)
+11. [Changelog: what changed in this paper, when, and why](#11-changelog)
 
 ---
 
@@ -44,9 +58,11 @@ treatment of the disease (Podda 2026 [1]). Of the 810 PubMed records we indexed,
 ([§3.1](#31-the-corpus)).
 
 We assembled the published corpus (810 indexed PubMed records, 93 registered
-trials) into 18 referenced chapters, then re-analysed the public molecular data to
-test what could be tested without a laboratory. Six analyses were run. This is
-what came out:
+trials) into 21 referenced chapters, then re-analysed the public molecular data to
+test what could be tested without a laboratory. ~~Six analyses were run.~~
+**Ten analyses have now been run** — the six this paper was first written around,
+and four more the same evening, which are rows 7–10 below. **[C‑1]** An eleventh
+followed on 1 January 2027, in row 11. **[C‑16]** This is what came out:
 
 | # | Analysis | Verdict |
 |---|---|---|
@@ -56,11 +72,25 @@ what came out:
 | 4 | **Cross-check of the Morgan 469-gene family list** against depot expression | **No enrichment.** Fisher OR 1.49, *p* = 0.181 |
 | 5 | **Genome-scale metabolic model of the two depots** | **Zero of eight predictions survive.** Rebuilt without the hand-tuned parameter the first version required, the two depots' networks are 96% identical and biomass flux matches to thirteen decimal places |
 | 6 | **LINCS L1000 drug repurposing screen** | **One productive panel of four.** Anti-fibrotic candidates in adipose stem cells, led by pravastatin. Endothelial-barrier and macrophage panels failed |
+| 7 | **Search for a delivery address on the leg depot's surface** (added after first publication) | **No address exists.** The only genes reproducible at FDR in both cohorts are eight HOX and zinc-finger transcription factors; the one surface candidate, CD248, dies under single-cell composition correction (*p* 0.0002 → 0.065); and **not one** survivor ranks first in leg fat across GTEx's 54 tissues ([§5.6](#56-cd248-the-last-surface-candidate--retired-under-composition-correction)) |
+| 8 | **Set-level test of the matrix programme** over all 1,021 NABA matrisome genes (added after first publication) | **Absent.** The core matrisome is flat (*p* = 0.95); the only shift is in matrisome-*associated* genes, it is **larger in women without lipedema**, and it dies under composition correction ([§5.7](#57-the-matrix-programme-tested-as-a-set-and-absent)) |
+| 9 | **Coverage audit of conservative therapies** against the molecular findings (added after first publication) | **One bridge only: sodium.** No conservative-therapy study in lipedema has ever taken a biopsy; whole-body vibration has **zero** lipedema records ([§4.5](#45-what-conservative-care-is-and-is-not-known-to-do)) |
+| 10 | **Pre-specified 67-gene sodium-handling panel** in the depot contrast (added after first publication) | **No coordinated programme**, and the two genes that do move (XYLT1 up, VEGFC down) move the same way in control women — which makes the sodium story **positional rather than pathological** ([§5.8](#58-the-blunted-vegf-c-buffering-reading--withdrawn)) |
+| 11 | **The depot question against control women in matched whole tissue**, PRJNA940039, pre-specified (added after first publication) | **No lipedema-specific gene.** Control women reproduce the depot effect at *r* = 0.72, so row 2's retraction holds. Six control pairs can show only large effects ([results](findings/whole-tissue-control.md)) |
 
 **What we concluded.** The public molecular footprint of lipedema is close to
-exhausted. We first wrote that no whole-tissue control data existed; **that was wrong**.
-It was public in PRJNA940039, and testing it gave a third negative: no lipedema-specific gene
-survives ([results](findings/whole-tissue-control.md)). The questions that remain are all wet-lab
+exhausted; ~~a further re-analysis of it is not worth doing.~~ **four further
+re-analyses were run the same evening and three of them were worth running** —
+they retired the last cell-surface candidate, showed there is no matrix
+programme to target, and turned the sodium story from a disease mechanism into a
+positional one. What is exhausted is the *disease-versus-depot* question, not the
+data. **[C‑2]** Depot-paired expression
+analysis specifically is a dead method in this disease until ~~whole-tissue control
+data exists, which it does not~~ **a whole-tissue paired-depot control cohort
+exists; paired-depot control data itself is public and free (GSE143448,
+GSE193812), and it is what refuted our own signature** **[C‑3]**. **That cohort does exist: six
+control women in PRJNA940039. We had missed it, and testing it confirmed the refutation in matched tissue
+([results](findings/whole-tissue-control.md)). [C‑16]** The questions that remain are all wet-lab
 questions, and the cheapest of them is whether any of three mechanistically
 distinct anti-fibrotic candidates reduces actual collagen in three-dimensional
 adipose-stromal tissue.
@@ -116,9 +146,13 @@ load-bearing observations, each independently reported:
   mechanistic result in the field, because it means the disease is carried by
   something secreted and identifiable, and because it is a screenable assay.
 - **One drug already reverses a lipedema cellular phenotype.** PI3Kγ inhibition
-  (IPI-549 / eganelisib) repolarised macrophages and normalised adipogenic lipid
-  accumulation in lipedema tissue *ex vivo* (Wolf 2022 [4]). The compound is
-  clinical-stage with human safety data.
+  (IPI-549 / eganelisib) was applied to the stromal vascular fraction of lipedema
+  tissue, and conditioned medium from the treated fraction normalised lipid
+  accumulation in differentiating adipose-derived stem cells (Wolf 2022 [4]). The
+  compound is clinical-stage with human safety data. *(An earlier wording of this
+  bullet said the drug was applied to "lipedema tissue ex vivo"; the readout is
+  conditioned medium into an ASC differentiation assay — corrected against the
+  paper's own abstract, **[C‑12]**.)*
 - **Tissue sodium is the best-replicated quantitative abnormality.** ²³Na MRI
   shows raised skin and subcutaneous sodium (Crescenzi 2018 [5], 2020 [6]),
   correlating with pain (ρ = 0.55) and stage (ρ = 0.82), and it falls with manual
@@ -141,7 +175,7 @@ of any kind. Every causal claim rests on cross-sectional human tissue. Four dire
 contradictions sit unresolved in the literature, of which the sharpest looked to be whether
 oxidative phosphorylation is up (Straub 2025 [14]) or profoundly down
 (Santella 2026 [15]). That one is weaker than it looks: Santella's controls were breast and abdominal
-fat, not limb fat ([details](findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
+fat, not limb fat ([details](findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)) **[C‑17]**.
 
 Full detail: [`knowledge-base/03-pathophysiology.md`](knowledge-base/03-pathophysiology.md),
 [`knowledge-base/11-open-questions-and-gaps.md`](knowledge-base/11-open-questions-and-gaps.md).
@@ -302,6 +336,27 @@ What we did instead is weaker and is stated as such: for each defensible
 phenotype, name the genes that define it, fix the direction we want them moved,
 and ask which compounds move them that way in a relevant cell type.
 
+### 3.7 What was added after this paper was first written
+
+Four analyses were run the same evening, each against a resource this paper did
+not originally use. They are listed here so that the data trail stays complete.
+
+| Added analysis | Resource it leans on | Code |
+|---|---|---|
+| Surfaceome and delivery-address search; single-cell deconvolution of GSE274137 | **Human adipose single-cell atlas** GSE176171 (Emont 2022 [34]) — 57,599 subcutaneous cells summed into a 14-cell-type pseudobulk reference | [`methods/depot-surfaceome/`](methods/depot-surfaceome/) |
+| Set-level matrix test | **NABA matrisome** sets, 1,021 genes in ten divisions (Naba 2012 [35]), verified against Naba's own definitional relations on load | [`methods/depot-surfaceome/`](methods/depot-surfaceome/) |
+| Cross-tissue specificity audit | **GTEx**, 54 tissues. GTEx's "Adipose — Subcutaneous" *is* leg fat, sampled below the patella, which is what makes the audit possible and also what makes GTEx useless as a leg-versus-abdomen control | [`methods/depot-surfaceome/`](methods/depot-surfaceome/) |
+| Conservative-therapy coverage and a pre-specified 67-gene sodium panel | PubMed title counts over our own corpus, plus the ²³Na MRI literature and its reproducibility studies (Taylor 2026 [37], Bansal 2000 [39]) | [`methods/conservative-coverage/`](methods/conservative-coverage/), [`methods/sodium-handling/`](methods/sodium-handling/) |
+
+One further piece of infrastructure was added, and it is the reason this paper
+could be revised mechanically rather than by memory:
+[`methods/control-contrast/`](methods/control-contrast/) reads every gene symbol
+in every Markdown file in the repository and flags any passage that claims a
+depot effect which moves the same way in the ten control women without saying so.
+It exits non-zero, so it can gate a commit. It was written because twice a
+retracted result had been left reading as live in the middle of a document, with
+the retraction recorded only at the top of the file.
+
 ---
 
 ## 4. What stands
@@ -417,6 +472,57 @@ We state it here, in the "what stands" section, because it is the most
 transferable thing in this repository and it generalises beyond our own mistake:
 the uncontrolled within-patient depot design is common in the lipedema literature.
 
+### 4.4 Positional identity in leg fat is real and reproducible — and undruggable
+
+*Added after first publication; full analysis in
+[`findings/targeting-the-fibrotic-matrix.md`](findings/targeting-the-fibrotic-matrix.md).*
+
+Asking the retracted depot analysis the opposite question — **where do lipedema
+and control women agree?** — turns its failure into a result. A marker that is
+leg-enriched in everyone, before disease and independent of stage, is exactly
+what a delivery address would have to be.
+
+**109 genes agree in both cohorts; 29 are leg-enriched.** Tightened to FDR in
+both, **eight genes survive in the entire transcriptome, and every one is a HOX
+or zinc-finger transcription factor** (HOXC12 leg; HOXA5, HOXA3, HOXA6, HOXA7,
+HOXB8, ZNF676, ZNF728 abdomen). The largest reproducible leg enrichment anywhere
+is **2.9-fold**, against the 10- to 100-fold enrichment that antibody–drug
+conjugates need.
+
+The same HOXA/HOXC code distinguishes leg muscles from one another
+(Abbassi-Daloii 2023 [36]), where inter-individual variation also exceeded
+inter-muscle variation. **Positional identity is one shared, undruggable code
+across leg fat and leg muscle**, and it is written in the one class of molecule
+that cannot be read from outside a cell.
+
+This is why §5.6 and §5.7 matter: the targeting question was asked properly, and
+it came back negative three independent ways.
+
+### 4.5 What conservative care is and is not known to do
+
+*Added after first publication; full analysis in
+[`findings/why-current-treatments-help.md`](findings/why-current-treatments-help.md)
+and [`findings/the-sodium-observation.md`](findings/the-sodium-observation.md).*
+
+| Claim | Verdict |
+|---|---|
+| A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Reported twice, and weaker than it looks** — see §5.9 |
+| A conservative therapy has been shown to reduce fibrosis or collagen in lipedema | **No. Not once. No conservative-therapy study in lipedema has ever taken a biopsy** |
+| A conservative therapy has been shown to change macrophage phenotype in lipedema | **No. Not once, by any route** |
+| Compression's benefit rests on randomised evidence | **Partly.** Three small randomised trials; two of the three positive results carry a declared device-industry interest |
+| Manual lymphatic drainage adds to compression | **Not in lymphedema, where it has been dismantled properly** (PMID 42700942, 36209432, 43055979). Untested as a separable component in lipedema |
+| **Whole-body vibration has been studied in lipedema** | **No. Zero records** in our 810-paper corpus and zero on PubMed — in a therapy sold for this indication |
+
+The **case–control sodium elevation stands** and is the field's strongest
+quantitative imaging–symptom link: skin and subcutaneous sodium raised, **calf
+yes and forearm no**, brain normal, correlating with pain (ρ = 0.55) and stage
+(ρ = 0.82). What does not yet stand is the claim that therapy lowers it (§5.9).
+
+And the hole underneath all of it: **sodium has never been measured chemically in
+lipedema tissue.** Every sodium datum in this disease is an MRI measurement, in a
+disease where liposuction removes a mean 6,111 mL of the affected tissue per
+course and discards it.
+
 ---
 
 ## 5. What we refuted, including our own work
@@ -517,10 +623,29 @@ dividing stromal and immune cells that the control adipocyte preparation does no
 **What would actually settle it:** whole-tissue paired-depot transcriptomes from
 women without lipedema, prepared identically to GSE274137. GSE143448 is the best
 control available and it is still the wrong tissue preparation. ~~That dataset does
-not appear to exist publicly.~~ **Corrected 1 January 2027: it does, in PRJNA940039, and the
+not appear to exist publicly.~~ **[C‑16] Corrected 1 January 2027: it does, in PRJNA940039, and the
 result above holds in it.** Control women reproduce the lipedema depot effect at r = 0.72, no gene
 shows a lipedema-specific depot effect at FDR < 0.05, and none of twelve genes we had argued about
 does either ([results](findings/whole-tissue-control.md)).
+
+> **Two clarifications added after first publication. [C‑3], [C‑5]**
+>
+> 1. **"Does not exist" applies to the tissue preparation, not to controls.** *(Superseded by **[C‑16]**:
+>    six such control women are public, in PRJNA940039.)*
+>    Paired-depot data from women without lipedema is public and free — GSE143448,
+>    GSE193812 and others — and running it is what retracted our own signature.
+>    What does not exist is a *whole-tissue* paired-depot control cohort prepared
+>    like GSE274137. An earlier chapter of this project proposed buying control
+>    biopsies for "under $400k" as though no control data existed at all; that was
+>    wrong and is corrected across the repository.
+> 2. **The composition confound has since been measured rather than inferred.**
+>    Deconvolving GSE274137 against the human adipose single-cell atlas
+>    (GSE176171, Emont 2022 [34]) puts the femoral-minus-abdominal shift at
+>    **−3.8 percentage points of adipocyte, +8.1 of total myeloid, −4.6 of
+>    endothelial**. The correction behaves as a valid correction should: the
+>    myeloid-flagged genes attenuate by a median 49% while the others do not
+>    attenuate at all. It does not replace the missing dataset, and with 9
+>    patients and 2 covariates there are only 6 residual degrees of freedom.
 
 ### 5.3 The Morgan 469-gene family list — no enrichment
 
@@ -643,6 +768,140 @@ median (+2.16) but swings to −1.41 at its worst dose and is therefore not
 reproducible. **There is no Src convergence.** Recorded because we wanted it to be
 true.
 
+### 5.6 CD248, the last surface candidate — retired under composition correction
+
+*Added after first publication. **[C‑6]***
+
+Of the 29 reproducibly leg-enriched genes (§4.4), **CD248 / endosialin was the
+only cell-surface candidate**: a real pericyte and activated-fibroblast antigen,
+abundantly expressed (mean log2CPM 8.6), with a fibrosis literature and
+antibodies that have been through oncology trials.
+
+| Gene | Raw log2FC | Composition-adjusted | Verdict |
+|---|---|---|---|
+| ~~**CD248**~~ | +0.72 (*p* = 0.00021) | **+0.48 (*p* = 0.065)** | **Retired.** Attenuates 34% and loses significance; its leg enrichment was substantially the depot's stromal and myeloid content |
+| **CACNA2D1** | +1.12 (*p* = 7.3×10⁻⁵) | **+1.53 (*p* = 0.00094)** | **Strengthens.** Not composition |
+| HOXA5 | −2.13 | −2.20 (*p* = 2.1×10⁻⁵) | Unchanged. Positional identity is not composition |
+
+Then the harder test. **Of the 18 genes that survive composition correction, not
+one ranks first in leg fat across GTEx's 54 tissues.** Every one is more abundant
+somewhere else in the body, against ADIPOQ — rank 1, 4,664× the median tissue —
+as the calibrator for what restriction actually looks like. A systemic drug meets
+every tissue, so this is the bar an address has to clear, and nothing clears it.
+
+**On CACNA2D1, where we have to redline our own enthusiasm. [C‑7]** α2δ-1 is the
+binding site through which gabapentin and pregabalin act; it is leg-enriched
+~2-fold in **both** cohorts, abundantly expressed, stable across weight loss, and
+absent from the entire lipedema literature. ~~That made it the observation most
+worth someone else's attention.~~ The GTEx audit then measured what the
+enthusiasm had assumed: **CACNA2D1 ranks 12th of 54 tissues, sits at a third of
+skeletal muscle, and 34 of the 54 tissues express it at more than half the
+leg-fat level.** It is categorically **not an address**. What remains is a
+mechanistic question about regional pain — worth measuring α2δ-1 protein and
+correlating CACNA2D1 against the existing sodium-MRI pain cohorts — and
+**nothing in this repository is a reason for anyone to take a gabapentinoid**:
+it is messenger RNA, in nine women, in fat rather than nerve, with no protein
+measured and no link to symptoms tested.
+
+### 5.7 The matrix programme, tested as a set, and absent
+
+*Added after first publication. **[C‑8]***
+
+A gene-by-gene negative is weak evidence of absence: a coordinated 10% shift
+across 300 matrix genes would be invisible to a thousand separate *t*-tests and
+would still be real biology. So the set-level test that could have overturned it
+was run, over all **1,021 NABA matrisome genes** (Naba 2012 [35]) in ten
+divisions, competitively — is the set shifted *relative to the rest of the
+transcriptome*?
+
+| Set | Lipedema (*p*) | Control women (*p*) | Composition-adjusted (*p*) |
+|---|---|---|---|
+| Matrisome, all 1,021 | +0.045 (**0.0053**) | +0.089 (**2×10⁻¹⁵**) | −0.035 (0.0080) |
+| **Core matrisome** | +0.006 (**0.95**) | +0.038 (0.017) | −0.058 (0.023) |
+| Matrisome-associated | +0.063 (**0.00063**) | +0.112 (**2×10⁻¹⁵**) | −0.022 (**0.10**) |
+| ECM regulators | +0.066 (0.0079) | +0.082 (1×10⁻⁵) | −0.016 (**0.90**) |
+
+**Three independent things kill it.** The structural matrix — collagens,
+glycoproteins, proteoglycans, basement membrane — is flat (*p* = 0.95); the shift
+that exists is **larger in women without lipedema**, which is this repository's
+own documented failure mode recurring at set level; and it disappears under
+composition correction, because the apparent programme was myeloid cells
+secreting what myeloid cells secrete. And +0.045 log2FC is a **3%** difference
+anyway. Gene by gene the same answer: no fibrillar collagen up, **no
+crosslinking programme** (LOX −0.03, LOXL2 −0.10, TGM2 −0.18), no hyaluronan
+programme, and **FAP — the one stromal antigen with a mature targeting toolbox —
+flat and barely expressed** (log2FC −0.12, FDR 0.63, mean log2CPM 3.5).
+
+**This bears directly on §8.** The experiment we want to run is an anti-fibrotic
+one, and the affected depot does not run a transcriptional fibrosis programme
+*relative to the spared depot*. That is not a contradiction — the published
+case-versus-control histology does show interstitial fibrosis rising with stage
+(Kruppa 2023 [11]), and collagen accumulates in the thigh and not the abdomen —
+but it does mean the fibrosis §8 targets is a **case-versus-control** phenotype
+measured in tissue, not a depot contrast measured in transcripts. Anyone citing
+§8 should cite it that way.
+
+### 5.8 The blunted VEGF-C buffering reading — withdrawn
+
+*Added after first publication. **[C‑9]***
+
+The mouse chain is strong: interstitial sodium → mononuclear phagocytes →
+TonEBP/NFAT5 → VEGF-C → lymphatic clearance (Machnik 2009 [40]). Because
+Cifarelli found **lower** VEGF-C in thigh tissue while Felmerer [26] found
+**higher** serum VEGF-C, this project read low tissue VEGF-C in a sodium-loaded
+depot as **a lipedema-specific failure of macrophage buffering** — the lesion
+that would let sodium accumulate.
+
+~~That reading is a lipedema mechanism.~~ **It is not. [C‑9]** `VEGFC` is down in
+the affected depot (−0.65, FDR 0.020) **and down by the same amount in women
+without lipedema** (−0.72, *p* = 0.005). The same is true of the one GAG gene
+that moves: XYLT1, the rate-limiting enzyme of glycosaminoglycan initiation, is
+up in the affected depot (+0.62, FDR 0.012) and up in controls too (+0.43,
+*p* = 0.069).
+
+What replaces it is more interesting and fits the rest of this paper:
+**gluteofemoral fat is constitutionally a low-VEGF-C, high-GAG-initiation depot,
+in everyone.** If VEGF-C is the clearance arm and GAG chains are the store, the
+leg is the depot with the least clearance and the largest store *before any
+disease exists* — a **positional** explanation for why lipedema's sodium is
+regional (calf yes, forearm no, brain no). It is the same answer §4.4 reached
+about targeting, and it is a hypothesis from a post-hoc reading of a
+pre-specified panel, not a finding.
+
+Two further things the panel did **not** find: NFAT5 itself is flat (−0.07,
+FDR 0.31), and the TonEBP target set does not move together — SLC5A3 down,
+AKR1B1 up, AQP3 up, AQP1 flat. That is scatter, not an osmotic programme. TonEBP
+acts by nuclear translocation, so a transcript test is the wrong assay; staining
+nuclear NFAT5 in CD68⁺ cells against measured sodium is the right one.
+
+### 5.9 "Conservative therapy lowers tissue sodium" — reported, not established
+
+*Added after first publication. **[C‑10]***
+
+| Study | Disease | Change in skin sodium | Measurement limit | Clears it? |
+|---|---|---|---|---|
+| Nöll 2026 [7], one 1-hour MLD session, n = 15 | Lipedema | 17.7 → 14.8 = **−2.9 mmol/L** (*p* = 0.001) | **3.82 mmol/L** reproducibility coefficient (Taylor 2026 [37], same tissue, different site) | **No** |
+| Donahue 2022 [38], 6 weeks multimodal physical therapy, n = 5 | Lipedema | skin *d* = −1.2, SAT *d* = −0.9 | — | Cannot be checked — effect sizes only |
+| Taylor 2026 [37], ≥5 decongestive sessions, n = 11 | **Lymphedema** | **−4.32 mmol/L** (*p* = 0.027) | 3.82 mmol/L, measured in that study's own controls | **Yes, by design** |
+
+The only lipedema therapy effect published is **smaller than the only published
+reproducibility limit for the measurement**. A paired change can be reliable
+within a cohort while being unusable in an individual, and a reproducibility
+coefficient is not strictly transferable between sites — but it is the only
+yardstick published, and nobody has published one for the site that reported the
+effect.
+
+Worse, and 25 years old: after calf exercise, ²³Na **image intensity rose
+34 ± 7% while the calculated sodium concentration did not change at all**, which
+the authors attributed to a change in sodium–macromolecular interaction rather
+than in sodium content (Bansal 2000 [39]). **A one-hour hands-on intervention is
+exactly the setting where that confound applies, and no lipedema study has
+excluded it.**
+
+So: a hypothesis worth a trial, with the trial design already obvious — scan
+untreated participants twice to establish the limit *first*, then ask whether
+therapy exceeds it. Not an established fact.
+
 ---
 
 ## 6. The drug screen, and precisely what it can support
@@ -708,7 +967,12 @@ Two mechanism classes are worth more than their individual compounds:
   the mechanistic argument for PI3Kγ inhibition from Wolf 2022 [4]. **Two
   independent lines pointing at the same node is the most interesting thing in this
   analysis** — and it is still only transcriptional, in 2D, in cells from people
-  without lipedema.
+  without lipedema. **Two lines, not three. [C‑4]** A third line was once claimed:
+  PIK3CG raised in the affected depot, read as independent human corroboration of
+  the target. ~~That is independent corroboration.~~ The ten control women give
+  +0.27 (*p* = 0.136) against +0.40, so it is in line with normal leg fat and
+  corroborates nothing (§5.1). Wolf 2022's *ex vivo* result is untouched by this;
+  it never rested on depot expression.
 - **ROCK.** GSK-429286A scores +3.41 and is a tool compound, but ROCK inhibitors are
   approved (ripasudil and netarsudil as eye drops, fasudil in Japan and China) and
   ROCK inhibition is a textbook anti-fibrotic mechanism. The awkward fact, reported
@@ -813,6 +1077,25 @@ Our negatives constrain this picture in specific ways:
   (§5.4).
 - The barrier arm **cannot be screened from public data** and needs the
   conditioned-medium assay built properly (§6.2).
+- The sodium arm is **positional before it is pathological**: the leg is a
+  low-VEGF-C, high-GAG-initiation depot in everyone, so the disease-specific
+  question is what *loads* the store, not what builds it (§5.8). Settling it needs
+  sodium measured chemically in aspirate, which has never been done (§4.5).
+- The fibrotic arm is a **case-versus-control tissue phenotype, not a depot
+  one**, and there is no matrix programme or surface address to aim at (§5.6,
+  §5.7).
+
+Two things in this picture were corrected rather than constrained. **[C‑11]** The
+claim that rising macrophage content in the affected depot dissolves the M1
+-versus-M2 contradiction ~~follows from our own data~~ **does not**: CD163 rises
+*more* in control women (+0.83, *p* = 0.018) than in patients (+0.41,
+*p* = 0.030) in the same contrast, and every other macrophage marker behaves as
+the +8.1-point myeloid composition shift predicts. **Our depot data cannot speak
+to macrophage polarity at all.** The methodological point — that the marker panel
+a study picks decides whether it reports "M1" or "M2" — stands on its own logic,
+and the macrophage half of this model rests entirely on published histology and
+cytometry (Wolf 2022 [4], Felmerer 2020 [26], von Atzigen 2023 [41]), not on
+anything we computed.
 
 Every one of those is a wet-lab experiment. **That is the conclusion that decides
 what we do next.**
@@ -827,20 +1110,40 @@ Full strategy, with costings per route:
 |---|---|---|
 | **Is early intervention disease-modifying?** | A trial that randomises **timing** and follows for years | **[NCT05284266](https://clinicaltrials.gov/study/NCT05284266)** — The National Lipedema Study, Haraldsplass Deaconess Hospital, Norway, n = 220, randomised early vs late liposuction after a conservative-treatment phase. Active, not recruiting; primary completion estimated October 2026, full completion December 2027. **On our analysis it is the single most important lipedema trial running** |
 | **Does affected fat make its own estrogen?** | **Tissue steroid concentrations** vs matched controls by LC-MS/MS — not expression | Untested. Our expression attempt failed and is retracted |
-| **Is OXPHOS up or down?** | **Respirometry** on paired depot biopsies | Not resolvable from expression data. Three re-analyses now say so |
+| **Is OXPHOS up or down?** | **Respirometry** on paired depot biopsies | Not resolvable from expression data. Three re-analyses now say so **[C‑17]** |
 | **Is there a somatic driver?** | Paired tissue-vs-blood deep sequencing, ≥500×, n ≈ 50 | Never attempted at that depth in paired tissue and blood. [Our scan of public RNA-seq reads](findings/whole-tissue-control.md#5-overgrowth-mutations-nothing-found-and-limited-power-to-find-it) found no common overgrowth mutation but could miss small clones |
 | **Does anything reduce adipose fibrosis?** | **A 3D spheroid assay with hydroxyproline and a viability co-readout** | **Specified, costed, and the subject of §8** |
-| **Is the macrophage phenotype M1 or M2?** | One stage × depot immunophenotyping study | Probably dissolves once stage is specified |
+| **Is the macrophage phenotype M1 or M2?** | One stage × depot immunophenotyping study | Probably dissolves once stage is specified. **Our depot data cannot contribute** — the markers track the composition shift (§7.2, **[C‑11]**) |
 | **Do ASCs have raised or reduced adipogenic capacity?** | Multi-site protocol standardisation | Three papers, three answers. Protocol heterogeneity, not biology |
+| **Does the matrix contain a lipedema-specific protein?** | **ECM mass spectrometry, lipedema vs non-diseased tissue** | Funded and running: Huang (Stanford) & Bunnell (UNTHSC), Lipedema Foundation LF5522. No results published. **The single study most likely to overturn §5.7** |
+| **Is sodium in lipedema tissue actually elevated, chemically?** | Ion chromatography or dry ashing on paired aspirate, against the same patient's ²³Na MRI | **Never done.** The tissue is removed by the litre and discarded (§4.5) |
+| **Is α2δ-1 (CACNA2D1) relevant to lipedema pain?** | α2δ-1 protein in lipedema tissue; CACNA2D1 against the existing sodium-MRI pain cohorts | **Untouched by the literature.** A mechanistic question about regional pain, **not a target** — it ranks 12th of 54 GTEx tissues (§5.6) |
 
 ### 7.4 And one conclusion about this repository itself
 
-**We said a fourth re-analysis was not worth doing, and we were wrong about why.** We
-believed no whole-tissue control data existed. It did, and the fourth re-analysis
-[used it](findings/whole-tissue-control.md): a third negative for depot expression, this time in matched tissue,
-plus contamination in one public dataset and mismatched controls in another.
-**Depot-paired expression analysis is now finished on the public data that exists**, and that is the
-reason the next move is a wet-lab pilot rather than more computation.
+~~**A fourth re-analysis of public data is not worth doing.**~~ **This was written
+before four more were run, the same evening, and it was wrong as a general
+statement. [C‑2]** What the four showed is where the line actually falls.
+
+- **Asking the depot contrast a disease question is finished.** Two rounds, two
+  refutations, with the second explaining the first, and a third in matched tissue **[C‑16]**.
+- **Asking it a different question was worth it.** Inverting the filter to look
+  for agreement rather than residual produced §4.4, and the three tests that
+  could have overturned it — composition correction, the matrisome set test and
+  the GTEx audit — each came back negative independently (§5.6, §5.7). Three
+  independent negatives on one question is a settled question, which a single
+  negative is not.
+- **The limit is the data, not the appetite.** ~~The public molecular footprint of
+  this disease is two usable GEO series and one proteomics deposit. Every further
+  analysis has had to borrow its control arm from another tissue preparation,
+  another cohort or another atlas.~~ **That overlooked four sequencing projects, one with control women
+  in the same tissue. [C‑16]** We have [now tested it](findings/whole-tissue-control.md): no lipedema-specific gene,
+  blood and mouse-RNA contamination in that dataset, and no site-matched controls in another.
+
+**That is a useful thing to have established cheaply, and it is still the reason
+the next move is a wet-lab pilot rather than more computation** — not because
+computation is exhausted, but because the questions that remain need protein,
+tissue and a measurement that is not a transcript.
 
 ---
 
@@ -860,6 +1163,14 @@ middle-aged women.
 
 The question the screen cannot answer is the only one that matters: **does any of
 them reduce actual collagen in three-dimensional adipose-stromal tissue?**
+
+> **One qualification added after first publication. [C‑8]** The fibrosis this
+> experiment targets is the **case-versus-control** phenotype measured in tissue
+> (Kruppa 2023 [11]; collagen accumulating in the thigh and not the abdomen), not
+> a depot transcriptional programme — because §5.7 shows there is no such
+> programme. That does not change the experiment, which was always a
+> TGF-β1-driven fibrosis model rather than a lipedema-signature model, but it
+> changes what may be claimed for it.
 
 Three features of the problem fix the design.
 
@@ -1073,6 +1384,19 @@ themselves.
    and are flagged as such in [`PUBLICATION-AUDIT.md`](PUBLICATION-AUDIT.md).
 9. **Nothing here is medical advice**, and nothing in it should be used to make
    decisions about anyone's treatment.
+10. **The composition correction is underpowered as an estimator.** With 9
+    patients and 2 covariates there are 6 residual degrees of freedom, so the
+    *direction* of an attenuation is interpretable and the magnitude of a
+    *negative* attenuation is not; an adjusted estimate larger than the raw one
+    should not be read as a true increase. A linear deconvolution also does not
+    reliably split macrophages from monocytes and dendritic cells, which is why
+    myeloid content is used as a total and these fractions are not cell counts.
+    *(Added with §5.6.)*
+11. **GTEx answers one question and is routinely asked another.** Its "Adipose —
+    Subcutaneous" is leg fat and "Muscle — Skeletal" is gastrocnemius, so it can
+    test whether a gene is restricted to the leg within the body and **cannot** be
+    used for a leg-versus-abdomen contrast or as a control depot. Worth knowing
+    before anyone reaches for it. *(Added with §5.6.)*
 
 **If something here is wrong, please say so** — see
 [`CONTRIBUTING.md`](CONTRIBUTING.md). Corrections to this repository's own claims
@@ -1121,6 +1445,14 @@ rather than typed, is in
 31. Al-Ghadban S, Isern SU, Herbst KL et al. The Expression of Adipogenic Marker Is Significantly Increased in Estrogen-Treated Lipedema Adipocytes Differentiated from Adipose Stem Cells In Vitro. *Biomedicines* 2024. doi:10.3390/biomedicines12051042. [PMID 38791004](https://pubmed.ncbi.nlm.nih.gov/38791004/).
 32. Subramanian A, Narayan R, Corsello SM et al. A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles. *Cell* 2017. doi:10.1016/j.cell.2017.10.049. [PMID 29195078](https://pubmed.ncbi.nlm.nih.gov/29195078/). *(LINCS L1000.)*
 33. Faerber G, Cornely M, Daubert C et al. S2k guideline lipedema. *J Dtsch Dermatol Ges* 2024. doi:10.1111/ddg.15513. [PMID 39188170](https://pubmed.ncbi.nlm.nih.gov/39188170/).
+34. Emont MP, Jacobs C, Essene AL et al. A single-cell atlas of human and mouse white adipose tissue. *Nature* 2022. doi:10.1038/s41586-022-04518-2. [PMID 35296864](https://pubmed.ncbi.nlm.nih.gov/35296864/). *(GSE176171; the deconvolution reference.)*
+35. Naba A, Clauser KR, Hoersch S et al. The matrisome: in silico definition and in vivo characterization by proteomics of normal and tumor extracellular matrices. *Mol Cell Proteomics* 2012. doi:10.1074/mcp.M111.014647. [PMID 22159717](https://pubmed.ncbi.nlm.nih.gov/22159717/). *(The 1,021-gene matrisome sets.)*
+36. Abbassi-Daloii T, El Abdellaoui S, Voortman LM et al. A transcriptome atlas of leg muscles from healthy human volunteers reveals molecular and cellular signatures associated with muscle location. *eLife* 2023. doi:10.7554/eLife.80500. [PMID 36744868](https://pubmed.ncbi.nlm.nih.gov/36744868/).
+37. Taylor SL, Crain VN, Donahue PMC et al. Tissue Sodium Response to Complete Decongestive Therapy in Lower Extremity Lymphedema. *Lymphat Res Biol* 2026. doi:10.1177/15578585261419376. [PMID 41883042](https://pubmed.ncbi.nlm.nih.gov/41883042/). *(The reproducibility coefficients: 3.82 mmol/L skin, 5.83 adipose.)*
+38. Donahue PMC, Crescenzi R, Petersen KJ et al. Physical Therapy in Women with Early Stage Lipedema: Potential Impact of Multimodal Manual Therapy, Compression, Exercise, and Education Interventions. *Lymphat Res Biol* 2022. doi:10.1089/lrb.2021.0039. [PMID 34748408](https://pubmed.ncbi.nlm.nih.gov/34748408/).
+39. Bansal N, Szczepaniak L, Ternullo D et al. Effect of exercise on ²³Na MRI and relaxation characteristics of the human calf muscle. *J Magn Reson Imaging* 2000. [PMID 10813863](https://pubmed.ncbi.nlm.nih.gov/10813863/). *(Signal intensity moved 34% while concentration did not.)*
+40. Machnik A, Neuhofer W, Jantsch J et al. Macrophages regulate salt-dependent volume and blood pressure by a vascular endothelial growth factor-C-dependent buffering mechanism. *Nat Med* 2009. doi:10.1038/nm.1960. [PMID 19412173](https://pubmed.ncbi.nlm.nih.gov/19412173/).
+41. von Atzigen J, Burger A, Grünherz L et al. A Comparative Analysis to Dissect the Histological and Molecular Differences among Lipedema, Lipohypertrophy and Secondary Lymphedema. *Int J Mol Sci* 2023. doi:10.3390/ijms24087591. [PMID 37108757](https://pubmed.ncbi.nlm.nih.gov/37108757/).
 
 ### Data and trial records
 
@@ -1131,3 +1463,92 @@ rather than typed, is in
 - **[GSE92742](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742)** and **[GSE70138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138)** — LINCS L1000 Level 5, Phases 1 and 2.
 - **[NCT05284266](https://clinicaltrials.gov/study/NCT05284266)** — The National Lipedema Study (Haraldsplass Deaconess Hospital, Norway). Randomised, parallel, n = 220, early vs late liposuction. Active, not recruiting; primary completion estimated October 2026.
 - 93 registered lipedema trials, as a table: [`literature/clinicaltrials-lipedema.csv`](literature/clinicaltrials-lipedema.csv).
+
+---
+
+## 11. Changelog
+
+**What this section is.** This paper was first published on 31 December 2026 and
+revised the same day, after four further analyses and a repository-wide accuracy
+audit. Every change to a claim is recorded here with its date, what it was
+checked against, and why it was made. Two kinds of change are distinguished:
+
+- **Retraction / supersession** — a claim that was wrong or unsupported. The old
+  wording is left in the text, ~~struck through~~, with the corrected statement
+  beside it, because the reasoning move is part of the record.
+- **Factual fix** — a miscount, a wrong title, a mis-stated method, a number read
+  off the wrong row. Corrected in place and recorded here, **not** struck through,
+  because a sentence interrupted by a crossed-out digit is harder to read and the
+  argument does not turn on it.
+
+**This section is append-only.** A re-dive of the project's datasets is in
+progress and may change more. Later corrections are added to the end of the table
+with the next ID; nothing above is rewritten, and a superseded entry is marked
+in its own row rather than edited away.
+
+### 11.1 Changes in this revision
+
+| ID | Date | Where | Kind | What changed, and why | Checked against |
+|---|---|---|---|---|---|
+| **C‑1** | 31 Dec 2026 | §1 summary table | Factual fix | "Six analyses were run" → **ten**. Four more were run the same evening and are now rows 7–10. The original count was true when written and stale within hours | The repository's own [`findings/`](findings/) and [`methods/`](methods/) directories |
+| **C‑2** | 31 Dec 2026 | §1, §7.4 | **Retraction** | "A further re-analysis of public data is not worth doing" is withdrawn. Four were run and three were worth running: they retired the last surface candidate, showed there is no matrix programme, and made the sodium story positional. What is finished is the *disease-versus-depot* question, not the data. Replaced with where the line actually falls | Our own subsequent analyses, §5.6–§5.9 |
+| **C‑3** | 31 Dec 2026 | §1, §5.2 | **Retraction** of the loose wording | "until whole-tissue control data exists, which it does not" read as *no control data exists*. Paired-depot control data is public and free (GSE143448, GSE193812) and is what refuted our own signature; what is missing is the matching **tissue preparation**. An earlier chapter of this project proposed buying control biopsies for "under $400k" on the wrong version of this claim | [GSE143448](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143448), [GSE193812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193812); [`findings/control-tests-and-retractions.md`](findings/control-tests-and-retractions.md) |
+| **C‑4** | 31 Dec 2026 | §5.1 table, §6.2 | **Retraction** | **PIK3CG as corroboration of the PI3Kγ target is withdrawn.** The depot elevation (+0.40) is +0.27 (*p* = 0.136) in the ten control women, i.e. normal leg fat. The PI3K convergence is **two** lines (the LINCS pictilisib hit and Wolf 2022's *ex vivo* reversal), not three. Wolf 2022 is untouched: it never rested on depot expression | [`data-processed/depot-paired/lipedema_vs_GSE143448_control.csv`](data-processed/depot-paired/); Wolf 2022, [PMID 36605202](https://pubmed.ncbi.nlm.nih.gov/36605202/) |
+| **C‑5** | 31 Dec 2026 | §5.2 | Addition | The cell-composition confound is now **measured** rather than inferred: −3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points, femoral minus abdominal, by deconvolution against the human adipose single-cell atlas | GSE176171 (Emont 2022, [PMID 35296864](https://pubmed.ncbi.nlm.nih.gov/35296864/)); [`methods/depot-surfaceome/`](methods/depot-surfaceome/) |
+| **C‑6** | 31 Dec 2026 | §5.6 (new) | **Retraction** | **CD248 / endosialin is retired as a surface candidate.** Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065. 1.6-fold was already not selectivity; 1.4-fold at *p* = 0.065 is nothing | Composition-adjusted model in [`data-processed/depot-surfaceome/`](data-processed/depot-surfaceome/) |
+| **C‑7** | 31 Dec 2026 | §5.6 | **Retraction** of the framing, not the observation | **Our enthusiasm for CACNA2D1 is withdrawn.** It was called the observation most worth someone else's attention; the GTEx audit then measured what that assumed — rank **12 of 54** tissues, a third of skeletal muscle, 34 tissues above half the leg-fat level. It is not an address. The mechanistic question about regional pain survives, with no protein measured and no symptom link tested | GTEx v8 median TPM across 54 tissues; [`methods/depot-surfaceome/gtex_specificity.py`](methods/depot-surfaceome/) |
+| **C‑8** | 31 Dec 2026 | §5.7 (new), §8.1 | Addition + scope correction | The matrix programme was tested **as a set** over all 1,021 NABA matrisome genes and is absent: core matrisome flat (*p* = 0.95), the shift larger in control women, gone under composition correction. §8's anti-fibrotic premise is therefore a **case-versus-control tissue** phenotype, not a depot transcriptional one. The experiment is unchanged; what may be claimed for it is narrower | Naba 2012 ([PMID 22159717](https://pubmed.ncbi.nlm.nih.gov/22159717/)); Kruppa 2023 ([PMID 37575263](https://pubmed.ncbi.nlm.nih.gov/37575263/)) |
+| **C‑9** | 31 Dec 2026 | §5.8 (new), §7.2 | **Retraction** | **The "blunted VEGF-C buffering" reading is withdrawn.** VEGFC is down in the affected depot (−0.65, FDR 0.020) and down as far in women without lipedema (−0.72, *p* = 0.005); XYLT1 behaves the same way. The replacement is positional: gluteofemoral fat is a low-VEGF-C, high-GAG-initiation depot in everyone, which explains the *regionality* of the sodium phenotype rather than the disease | Pre-specified 67-gene panel, [`data-processed/sodium-handling/sodium_panel.csv`](data-processed/sodium-handling/); Machnik 2009 ([PMID 19412173](https://pubmed.ncbi.nlm.nih.gov/19412173/)) for the mouse chain |
+| **C‑10** | 31 Dec 2026 | §4.5, §5.9 (new) | Addition / downgrade | "Conservative therapy lowers tissue sodium" is downgraded to *reported, not established*: the only lipedema effect published (−2.9 mmol/L) is **smaller than the only published reproducibility coefficient** for skin sodium (3.82 mmol/L), and a 25-year-old control shows ²³Na signal intensity can move 34% with no change in concentration. The case–control elevation is unaffected and stands | Taylor 2026 ([PMID 41883042](https://pubmed.ncbi.nlm.nih.gov/41883042/)); Nöll 2026 ([PMID 42909292](https://pubmed.ncbi.nlm.nih.gov/42909292/)); Bansal 2000 ([PMID 10813863](https://pubmed.ncbi.nlm.nih.gov/10813863/)) |
+| **C‑11** | 31 Dec 2026 | §7.2, §7.3 | **Retraction** | **The M2 / macrophage reading drawn from our own depot data is withdrawn.** Rising macrophage content in the affected depot was read as dissolving the M1-versus-M2 contradiction; CD163 rises *more* in control women (+0.83) than in patients (+0.41) in the same contrast, and the rest of the panel tracks the +8.1-point myeloid composition shift. Our depot data cannot speak to macrophage polarity at all. The methodological point — the marker panel decides the label — stands on its own logic | Control contrast table; [`findings/control-tests-and-retractions.md`](findings/control-tests-and-retractions.md) |
+| **C‑12** | 31 Dec 2026 | §2.2 | Factual fix | Wolf 2022 was described as PI3Kγ inhibition "in lipedema tissue *ex vivo*". The experiment applied IPI-549 to the stromal vascular fraction and read out lipid accumulation in adipose-derived stem cells differentiated in conditioned medium from it. Corrected in place | The paper's own abstract, [PMID 36605202](https://pubmed.ncbi.nlm.nih.gov/36605202/) |
+| **C‑13** | 31 Dec 2026 | §3.7, §10 | Addition | New resources and references added for the four later analyses: the adipose single-cell atlas, the NABA matrisome sets, the GTEx audit, the leg-muscle transcriptome atlas, and the ²³Na reproducibility and physical-therapy literature (refs 34–41). Every added reference was checked against PubMed on 31 December 2026 — title, journal, year and author order read off the record rather than from memory, which caught one wrong author list in the draft of this revision (ref 36) | PubMed E-utilities, 31 Dec 2026 |
+| **C‑14** | 31 Dec 2026 | §9 | Addition | Two limitations added: the composition correction has 6 residual degrees of freedom and a linear deconvolution does not split myeloid subtypes; and GTEx's subcutaneous adipose *is* leg fat, so it can test body-wide restriction and cannot serve as a control depot | [`methods/depot-surfaceome/`](methods/depot-surfaceome/) and GTEx's own sampling notes, asserted at run time by the script |
+
+| **C‑15** | 31 Dec 2026 | §1 | Factual fix | "18 referenced chapters" → **21**. A coverage audit of the repository against its own corpus found three areas it had never covered and added chapters on musculoskeletal burden and physical function, the rare-adipose-disorder family, and patient-reported experience and access. The analyses in this paper are unchanged by them | [`knowledge-base/18`](knowledge-base/18-musculoskeletal-and-physical-function.md), [`19`](knowledge-base/19-related-adipose-disorders.md), [`20`](knowledge-base/20-patient-experience-and-access.md) |
+| **C‑16** | 1 Jan 2027 | §1, §3, §5.2, §7.3, §7.4, §10 | **Retraction** | "No whole-tissue paired-depot control cohort exists" is withdrawn. PRJNA940039, which we listed as unused, holds seven control women, six with both depots. Tested to a plan fixed in advance: no gene shows a lipedema-specific depot effect at FDR < 0.05, and control women reproduce the GSE274137 depot effect at r = 0.72. The list of public data was also missing three sequencing projects | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
+| **C‑17** | 1 Jan 2027 | §2, §7.3 | Downgrade | The OXPHOS contradiction is weaker than we said. Santella 2026 compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state, and its public reads show OXPHOS higher in lipedema when we re-quantify them | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
+
+### 11.2 On names, and what was verified
+
+**No personal name, institution or title was changed in this revision.** Every
+name this paper carries was checked, and the three that had been corrected
+earlier were re-checked at the source rather than taken on trust:
+
+| Name as it now stands | Earlier error, if any | Verified against |
+|---|---|---|
+| **Prof. Rosalyn D. Abbott**, Biomedical Engineering, Carnegie Mellon University, with a **courtesy** appointment in Materials Science and Engineering | Was "Rebecca Abbott (Rutgers)" — wrong on both name and institution; a later draft described the second appointment as joint rather than courtesy | Her CMU faculty page, and the department listing that states the appointment is courtesy |
+| **Sara Al-Ghadban**, Department of Plastic Surgery, Maxillofacial & Oral Health, **University of Virginia** | None; the affiliation was re-confirmed because her 2024 papers carry a different institution (UNT Health Science Center), and a stale affiliation in a first line is the error that guarantees no reply | PubMed affiliation on Poojari 2026 [29], [PMID 43201069](https://pubmed.ncbi.nlm.nih.gov/43201069/), December 2026 — the most recent record |
+| **Eleni Priglinger** (corresponding) and **Karin Strohmeier** (first author), Ludwig Boltzmann Institute for Traumatology, **Vienna** | Was "the Strohmeier / Salzburg group" — wrong city | Page 1 of the paper itself, reproduced in [`literature/papers/`](literature/papers/) |
+| **Morgan S et al.**, *A Family-Based Study of Inherited Genetic Risk in Lipedema*, *Lymphat Res Biol* 2024 | Attribution files gave "Morgan C et al." and an invented title — a licence-condition error, so the most serious kind | PubMed, [PMID 38407896](https://pubmed.ncbi.nlm.nih.gov/38407896/) |
+
+The rule this project now follows: **a name is changed only against a source that
+states it, and the changelog says which source.** Where a name is right, that is
+recorded too, because "checked and correct" and "not checked" are different
+states.
+
+### 11.3 Changes made before this revision, carried for completeness
+
+These were corrected in the repository on 30–31 December 2026 and are already
+reflected in the text above rather than struck through, since this paper either
+never carried the wrong version or was fixed in the same pass.
+
+| Claim as it was | Correction | Why it mattered |
+|---|---|---|
+| "More than half of everything ever published on lipedema appeared in the last three years" | **46% (377 of 810 records) in three years, 56% (454) in four** | Our own corpus contradicted it, and it is the statistic most likely to be quoted back at us |
+| The Abbott silk scaffold "keeps all four adipose cell types alive and metabolically active for three months" | The paper shows lipid-laden cells sustained for more than three months with triglyceride content and glycerol secretion maintained; **viability staining was at day 4** | Overstating a prospective collaborator's own paper to that collaborator |
+| "No subsystem is over-represented at any threshold" (metabolic model) | True only of the **eight predicted** subsystems; other rows are significant, one of which the paper itself reported two paragraphs later | Internal contradiction inside one section |
+| The statin survey costs "about $200" and the GLP-1 survey is the precedent for an individual running one | Ethics review and PROMIS licensing are not free to an unaffiliated person; every author of that survey is affiliated to the Lipedema Foundation, so it is evidence an **organisation** runs this design. The recommendation inverted to handing the instrument over | It changed the recommended action, not just a number |
+| Four Morgan genes flat in controls given as TTL, RBMX, RRP7A and MAN1A1, HMCN2 moving 0.15–0.20 | **TTL, HMCN2, RBMX, RRP7A**; HMCN2 moves 0.79 log2 units | Wrong gene in a list readers would check |
+
+### 11.4 How to add the next entry
+
+1. Give it the next **C‑n**, with the date.
+2. Say whether it is a **retraction** (strike the old wording in place, put the
+   correction beside it) or a **factual fix** (correct in place, no strikethrough).
+3. Name what it was checked against — a PMID, a file in this repository, a
+   script, or a page you read. "Checked" without a source is not checked.
+4. If the strikethroughs in a section start to make it unreadable, move the
+   detail into this changelog and leave a one-line pointer in the section. The
+   argument has to stay readable; the record has to stay complete; where those
+   conflict, the section gets the pointer and §11 gets the detail.

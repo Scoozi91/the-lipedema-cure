@@ -1,0 +1,3 @@
+study,pmid,comparator,k_lipedema,n_lipedema,k_comparator,n_comparator,odds_ratio,ci_low,ci_high,fisher_p
+Amato 2022,35677743,"general-population women, screen negative",6,31,23,222,2.07,0.63,5.92,0.141
+Chachaj 2023,37101701,"women with overweight/obesity, same clinic",12,51,10,31,0.65,0.21,1.99,0.445

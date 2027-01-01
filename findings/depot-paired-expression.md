@@ -179,6 +179,12 @@ predicts it up. Worth noting honestly.
 
 ## 2. PI3Kγ — the one druggable target with an ex-vivo reversal — is elevated in the affected depot
 
+> ⚠️ **Not disease-specific.** The ten control women give PIK3CG +0.27 (p = 0.136)
+> against +0.40 here, so the elevation is in line with normal gluteofemoral fat and
+> this is not independent corroboration of the target
+> ([the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
+> PI3Kγ still rests on the ex-vivo reversal in Wolf 2022, which this does not touch.
+
 | Gene | log2FC pre | p pre | log2FC post | p post |
 |---|---|---|---|---|
 | **PIK3CG** | **+0.40** | **0.0007** | **+0.44** | **0.035** |

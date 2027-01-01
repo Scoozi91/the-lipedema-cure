@@ -22,9 +22,10 @@ full technical detail, what we concluded, and the experiment we want to run — 
 | [Metabolic model, no floor](metabolic-model.md) | **Zero of eight predictions survive** | [`methods/metabolic-model`](../methods/metabolic-model/) | [`metabolic-model`](../data-processed/metabolic-model/) |
 | [Metabolic model, original E-Flux](metabolic-model-superseded-eflux.md) | **Superseded.** Kept so the parameter problem is documented | same | same |
 | [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
-| [Targeting the fibrotic matrix](targeting-the-fibrotic-matrix.md) | **No usable address exists.** The leg-fat gradient is HOX genes, ~2-fold at best; FAP is flat, and the one surface candidate died under composition correction | [`methods/depot-surfaceome`](../methods/depot-surfaceome/) | [`depot-surfaceome`](../data-processed/depot-surfaceome/) |
+| [Targeting the fibrotic matrix](targeting-the-fibrotic-matrix.md) | **No usable address exists**, on three independent tests. The leg-fat gradient is HOX genes; the surface candidate died under composition correction; no survivor is leg-restricted body-wide; and there is no matrix programme | [`methods/depot-surfaceome`](../methods/depot-surfaceome/) | [`depot-surfaceome`](../data-processed/depot-surfaceome/) |
 | [Why current treatments help](why-current-treatments-help.md) | **One real bridge: sodium.** Hands-on therapy moves tissue sodium in lipedema twice over; nothing in conservative care has been shown to change fibrosis or macrophages, and whole-body vibration has **zero** lipedema evidence | [`methods/conservative-coverage`](../methods/conservative-coverage/) | [`conservative-coverage`](../data-processed/conservative-coverage/) |
 | [The sodium observation, examined](the-sodium-observation.md) | **The case–control elevation stands; the therapy effect does not yet.** The MLD change is smaller than the only published reproducibility limit for skin sodium, the TonEBP→VEGF-C axis is a mouse chain with human fragments, and sodium has never been measured chemically in lipedema tissue | [`methods/sodium-handling`](../methods/sodium-handling/) | [`sodium-handling`](../data-processed/sodium-handling/) |
+| [Hashimoto's, hypothyroidism and lipedema](thyroid-and-lipedema.md) | **Unproven as a specific link.** Recorded hypothyroidism is about twice as common as in women generally, but no matched antibody study exists, and the myxedema mechanism does not fit | [`methods/thyroid`](../methods/thyroid/) | [`thyroid`](../data-processed/thyroid/) |
 
 ---
 
@@ -80,7 +81,16 @@ one is a HOX or zinc-finger transcription factor.** Deconvolving the samples
 against the Emont human adipose atlas and re-fitting with composition as a
 covariate leaves **18 of the 29**: the myeloid-flagged genes attenuate by a median
 **49%** while the rest do not attenuate at all, and **CD248/endosialin — the only
-cell-surface candidate — falls from p = 0.0002 to p = 0.065 and is retired.** The same HOXA/HOXC code
+cell-surface candidate — falls from p = 0.0002 to p = 0.065 and is retired.**
+Two further tests were then run because each could have overturned the result. A
+**set-level test over all 1,021 NABA matrisome genes** finds the core matrisome
+flat (p = 0.95); the only shift is in matrisome-*associated* genes, it is larger
+in women without lipedema, and it dies under composition correction. A **GTEx
+cross-tissue audit** finds that **not one of the 18 survivors ranks first in leg
+fat across 54 tissues** — every one is more abundant somewhere else in the body,
+against ADIPOQ at 4,664× the median tissue as a calibrator. GTEx also
+independently confirms the deconvolution: the genes it flagged as myeloid are the
+ones GTEx puts highest in whole blood and spleen. The same HOXA/HOXC code
 distinguishes leg muscles from one another (Abbassi-Daloii, *eLife* 2023,
 PMID 36744868). **There is no leg-restricted surface protein to aim a drug at**,
 and the one stromal antigen with a mature targeting toolbox, FAP, is flat
@@ -158,18 +168,23 @@ attractive story available and the data does not support it.
 
 ## 4. Methodological conclusions worth carrying elsewhere
 
-1. **Always run the control depot comparison.** Public paired-depot data from women
+1. **GTEx's "Adipose — Subcutaneous" is leg fat**, sampled beneath a skin sample
+   taken 2 cm below the patella, and "Muscle — Skeletal" is gastrocnemius. GTEx
+   can therefore test whether a gene is restricted to the leg within the body,
+   and can **not** be used for a leg-versus-abdomen or leg-versus-arm contrast.
+   Worth knowing before anyone reaches for it as a control depot.
+2. **Always run the control depot comparison.** Public paired-depot data from women
    without lipedema already exists free in GEO (GSE143448, GSE193812 and five
    others). `methods/depot-paired/control_comparison_v2.py` is the gate, and it
    should be run before anyone believes a depot signature — including ours.
-2. **Check cell-composition confounding before interpreting bulk tissue.** A gene
+3. **Check cell-composition confounding before interpreting bulk tissue.** A gene
    that tracks myeloid content is telling you about sample composition.
-3. **Future trials should use residual pain, not pain reduction.** Reduction is a
+4. **Future trials should use residual pain, not pain reduction.** Reduction is a
    near-constant 3.7 points regardless of stage, so it is blind to exactly the
    effect that matters.
-4. **A contextualised metabolic model that needs a hand-tuned parameter to stay
+5. **A contextualised metabolic model that needs a hand-tuned parameter to stay
    solvable is telling you something.** Ours was propping up the one pathway in
    dispute. Removing it removed the result.
-5. **Control for cytotoxicity before ranking compounds by a transcriptional panel.**
+6. **Control for cytotoxicity before ranking compounds by a transcriptional panel.**
    Protein-synthesis inhibitors push everything down, so any "reduce collagen"
    screen ranks poisons first. Ours did, until it was fixed.

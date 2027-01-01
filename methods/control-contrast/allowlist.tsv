@@ -1,0 +1,17 @@
+# Mentions the checker flags that are not depot claims. One per line:
+# path <TAB> symbol <TAB> why it is not a claim about the affected depot.
+# Add an entry only after reading the line. If a flag is real, fix the document.
+SYNTHESIS.md	JAK1	Names ruxolitinib's target in the LINCS compound table; not a depot measurement.
+findings/drug-repurposing.md	JAK1	Names ruxolitinib's target in the LINCS compound table; not a depot measurement.
+findings/metabolic-model.md	CPM	"CPM >= 50" is the counts-per-million threshold of the model sweep, not the gene CPM.
+SYNTHESIS.md	CPM	"CPM >= 50" is the counts-per-million threshold of the model sweep, not the gene CPM.
+knowledge-base/03-pathophysiology.md	FLT4	Reports Cifarelli 2025's lipedema-versus-control comparison, which has its own controls.
+knowledge-base/03-pathophysiology.md	SOX17	Reports Cifarelli 2025's lipedema-versus-control comparison, which has its own controls.
+knowledge-base/03-pathophysiology.md	VEGFC	Reports Cifarelli 2025 and Felmerer 2020 as published positions, not our depot contrast.
+knowledge-base/03-pathophysiology.md	LEP	Reports Al-Ghadban 2020's cultured-ASC result, not a depot contrast.
+knowledge-base/03-pathophysiology.md	SCN7A	Lists the genes Streubel 2024 reported; that study has its own comparison.
+knowledge-base/03-pathophysiology.md	TREM2	Lists the genes Streubel 2024 reported; that study has its own comparison.
+knowledge-base/11-open-questions-and-gaps.md	CD163	States the published M1-versus-M2 positions, not our measurement.
+knowledge-base/12-cure-strategy.md	AKR1C1	A target-table row on the variant hypothesis; makes no depot claim.
+methods/whole-tissue-control/PRESPECIFIED.md	HOXA5	Used as a label check for which depot a sample came from; expected in all women.
+methods/whole-tissue-control/PRESPECIFIED.md	HOXC10	Used as a label check for which depot a sample came from; expected in all women.

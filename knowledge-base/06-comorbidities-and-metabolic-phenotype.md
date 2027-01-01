@@ -118,6 +118,7 @@ has, as far as the corpus shows, never been quantified.**
 |---|---|---|
 | Vitamin D deficiency | **63.4%** | Vaquero-Ramiro 2026, PMID 41886595 |
 | Migraine | 43.1% | same |
+| Hypothyroidism | 2.1–35.9% across 15 cohorts, median 21%; about 9% in women generally | No matched antibody study exists. See [thyroid-and-lipedema](../findings/thyroid-and-lipedema.md) |
 | Selenium deficiency | **47.5%** | Pfister C, Dawczynski H, Schingale FJ, *Nutrients* 2020, doi:10.3390/nu12051211, PMID 32344864 |
 | Glucose-metabolism alterations | 34% of n=360 | Patton L et al., *Int J Mol Sci* 2024, PMID 38338878 |
 | Sarcopenia / dynapenia | elevated | Ozbek IC et al., *Phlebology* 2026, PMID 42102393 |

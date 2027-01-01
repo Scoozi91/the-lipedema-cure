@@ -62,7 +62,7 @@ trials) into 21 referenced chapters, then re-analysed the public molecular data 
 test what could be tested without a laboratory. ~~Six analyses were run.~~
 **Ten analyses have now been run** — the six this paper was first written around,
 and four more the same evening, which are rows 7–10 below. **[C‑1]** An eleventh
-followed on 1 January 2027, in row 11. **[C‑16]** This is what came out:
+followed on 1 January 2027, in row 11, **[C‑16]** and a twelfth in row 12. **[C‑19]** This is what came out:
 
 | # | Analysis | Verdict |
 |---|---|---|
@@ -77,6 +77,7 @@ followed on 1 January 2027, in row 11. **[C‑16]** This is what came out:
 | 9 | **Coverage audit of conservative therapies** against the molecular findings (added after first publication) | **One bridge only: sodium.** No conservative-therapy study in lipedema has ever taken a biopsy; whole-body vibration has **zero** lipedema records ([§4.5](#45-what-conservative-care-is-and-is-not-known-to-do)) |
 | 10 | **Pre-specified 67-gene sodium-handling panel** in the depot contrast (added after first publication) | **No coordinated programme**, and the two genes that do move (XYLT1 up, VEGFC down) move the same way in control women — which makes the sodium story **positional rather than pathological** ([§5.8](#58-the-blunted-vegf-c-buffering-reading--withdrawn)) |
 | 11 | **The depot question against control women in matched whole tissue**, PRJNA940039, pre-specified (added after first publication) | **No lipedema-specific gene.** Control women reproduce the depot effect at *r* = 0.72, so row 2's retraction holds. Six control pairs can show only large effects ([results](findings/whole-tissue-control.md)) |
+| 12 | **The Santella 2026 methylation signature against normal body-site differences** (added after first publication) | **Confounded.** Where normal gluteal and abdominal fat differ, 258 of 273 published sites point the same way; 763 others are unexplained. At AKT1 the study's controls are unusual, not its lipedema samples ([results](findings/methylation-body-site.md)) |
 
 **What we concluded.** The public molecular footprint of lipedema is close to
 exhausted; ~~a further re-analysis of it is not worth doing.~~ **four further
@@ -144,7 +145,9 @@ load-bearing observations, each independently reported:
   lipedema stromal vascular fraction makes *healthy* endothelial monolayers leaky
   and reduces VE-cadherin (Strohmeier 2022 [3]). This is the single most important
   mechanistic result in the field, because it means the disease is carried by
-  something secreted and identifiable, and because it is a screenable assay.
+  something secreted and identifiable, and because it is a screenable assay. **[C‑18]** It is
+  also small: three control and four lipedema donors (*p* = 0.015), with the study's lipedema women heavier
+  (mean BMI 29.5 against 23.3), so it needs repeating in matched donors.
 - **One drug already reverses a lipedema cellular phenotype.** PI3Kγ inhibition
   (IPI-549 / eganelisib) was applied to the stromal vascular fraction of lipedema
   tissue, and conditioned medium from the treated fraction normalised lipid
@@ -1515,6 +1518,8 @@ in its own row rather than edited away.
 | **C‑15** | 31 Dec 2026 | §1 | Factual fix | "18 referenced chapters" → **21**. A coverage audit of the repository against its own corpus found three areas it had never covered and added chapters on musculoskeletal burden and physical function, the rare-adipose-disorder family, and patient-reported experience and access. The analyses in this paper are unchanged by them | [`knowledge-base/18`](knowledge-base/18-musculoskeletal-and-physical-function.md), [`19`](knowledge-base/19-related-adipose-disorders.md), [`20`](knowledge-base/20-patient-experience-and-access.md) |
 | **C‑16** | 1 Jan 2027 | §1, §3, §5.2, §7.3, §7.4, §10 | **Retraction** | "No whole-tissue paired-depot control cohort exists" is withdrawn. PRJNA940039, which we listed as unused, holds seven control women, six with both depots. Tested to a plan fixed in advance: no gene shows a lipedema-specific depot effect at FDR < 0.05, and control women reproduce the GSE274137 depot effect at r = 0.72. The list of public data was also missing three sequencing projects | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
 | **C‑17** | 1 Jan 2027 | §2, §5.4, §7.3 | Downgrade | The OXPHOS contradiction is doubtful. Santella 2026's abstract reports downregulation, but its Table S2 lists all 49 significant OXPHOS genes as higher in lipedema, and our re-quantification of its reads agrees (r = 0.93). It also compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
+| **C‑18** | 1 Jan 2027 | §2.2 | Limitation added | The endothelial leak result we call the most important in the field rests on three control and four lipedema donors whose study groups differed in BMI. It is not withdrawn, but it had been presented without its size | Figure 6 legend and methods of [Strohmeier 2022](https://pubmed.ncbi.nlm.nih.gov/35625899/) |
+| **C‑19** | 1 Jan 2027 | §1 | Addition | Twelfth analysis: the Santella 2026 methylation signature against normal body-site differences. Partly body site, mostly unresolved, and at AKT1 the controls are the unusual group | [`findings/methylation-body-site.md`](findings/methylation-body-site.md) |
 
 ### 11.2 On names, and what was verified
 

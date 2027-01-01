@@ -251,7 +251,9 @@ discovery to an approved drug (alpelisib) in about a decade.
   (Santella B et al., *J Transl Med* 2026, PMID 41580786). **Germline AKT1 mutation causes Proteus
   syndrome, a mosaic overgrowth disorder.** *(Weakened 1 January 2027: the study's controls were breast
   and abdominal fat, and AKT1 expression is not raised in the site-matched cohort. See
-  [the details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought).)*
+  [the details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought).
+  A direct check then found the study's controls, not its lipedema samples, unusual at AKT1, so
+  [this no longer supports the route](../findings/methylation-body-site.md#2-akt1-the-controls-stand-out).)*
 - **The largest family study found no causative gene** — 31 individuals, 9 families, 469 candidates,
   explicit conclusion of genetic heterogeneity (Morgan S et al., *Lymphat Res Biol* 2024,
   PMID 38407896). That is exactly the result you get when inherited susceptibility needs a somatic

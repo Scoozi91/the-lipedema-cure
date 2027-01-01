@@ -13,7 +13,7 @@ don't rename them.
 | Item | Status |
 |---|---|
 | 1, 2 | **Done.** In [literature/supplementary](../literature/supplementary/README.md) |
-| 3, 4, 5 | **Supplementary files still needed.** Only the article PDFs arrived ([literature/papers](../literature/papers/README.md)) |
+| 3, 4, 5 | **Done 1 January 2027**, from PubMed Central's public archive. What they held: [chapter 15](../knowledge-base/15-what-i-need-from-you.md#1a-supplementary-files-from-otherwise-free-papers--this-is-the-real-ask) |
 | 6 | **Done.** In [GSE143448 notes](GSE143448-notes.md) |
 | 7 | **Done.** Main text and the full appendix, including the statistical analysis plan |
 | 8-13 | Not received |

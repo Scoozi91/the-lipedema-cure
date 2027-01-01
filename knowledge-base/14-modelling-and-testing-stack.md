@@ -100,7 +100,7 @@ specificity or causality.** Saying otherwise would be the standard way this fiel
 
 | System | Tests | Note |
 |---|---|---|
-| **Conditioned-medium → endothelial barrier assay** | The **transferable** phenotype: lipedema secretome makes healthy endothelium leaky, VE-cadherin falls (Strohmeier 2022, PMID 35625899) | **The single most valuable asset in the field.** It is the only system where a lipedema phenotype is *reproduced* rather than observed. Screenable. Build this first |
+| **Conditioned-medium → endothelial barrier assay** | The **transferable** phenotype: lipedema secretome makes healthy endothelium leaky, VE-cadherin falls (Strohmeier 2022, PMID 35625899) | **The single most valuable asset in the field.** It is the only system where a lipedema phenotype is *reproduced* rather than observed. Screenable. Build this first. **Caution:** the leak result rests on 3 control v 4 lipedema donors, not matched for BMI (study means 23.3 v 29.5), so repeat it with matched donors first |
 | Primary ASC / SVF culture | Adipogenesis, secretome collection | ⚠️ Three studies, three answers ([03 §3.7](03-pathophysiology.md#37-adipose-stem-cells--contested)). **Protocol standardisation is a prerequisite, not an afterthought** |
 | 3D spheroids | Hormone response with realistic architecture | Al-Ghadban 2024, PMID 38791004 |
 | CyTOF / scRNA-seq | Immune and stromal phenotyping, stage × depot | The experiment that settles contradiction 1 |

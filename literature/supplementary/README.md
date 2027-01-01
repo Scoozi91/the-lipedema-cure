@@ -20,7 +20,18 @@ covered by the article's licence, but this file does not say so, so its inclusio
 rests on an inference rather than a statement. If you need certainty, use the
 publisher's copy instead.
 
+Read but not stored here (1 January 2027):
+Strohmeier 2022 [`s001.zip`](https://pmc.ncbi.nlm.nih.gov/articles/PMC9138324/), which holds image-classification
+methods and one gene-expression figure; Kruppa 2023 [`Table_1.docx`](https://pmc.ncbi.nlm.nih.gov/articles/PMC10417720/), which holds
+primer sequences; and the Santella 2026 [tables](https://pmc.ncbi.nlm.nih.gov/articles/PMC12911300/), whose licence (CC BY-NC-ND) we
+link to rather than host.
+
 ## Notes for use
+
+- **Check the Kruppa 2023 primer table before reusing it.** As printed, the ACTB forward and CD163 reverse
+  primers are both identical to the CD68 reverse primer, and the CD163 forward primer matches no human
+  RefSeq transcript. This is probably a typing error in the table, not proof of what was used
+  in the laboratory. Ask the authors.
 
 - **Morgan Table S2 repeats variants.** The same variant appears once per family
   and inheritance model, so remove duplicates before counting. In 23 rows the gene

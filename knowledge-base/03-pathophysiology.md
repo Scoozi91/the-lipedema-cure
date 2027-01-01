@@ -134,7 +134,9 @@ proximate cause of the defining symptoms (pain, bruising, swelling).
   aromatase, ZNF423 and CD11c expression (Strohmeier K, Hofmann M, Jacak J et al., *Biomedicines*
   2022, doi:10.3390/biomedicines10051163, PMID 35625899). **[L4]** Crucially this is a **transferable,
   secreted** effect — the lipedema phenotype is carried in the secretome, not only in the cells.
-  That makes it tractable: the mediator is in principle identifiable and druggable.
+  That makes it tractable: the mediator is in principle identifiable and druggable. **It is also
+  small:** the leak test used medium from three control and four lipedema donors (p = 0.015), and
+  the study's lipedema women were heavier (mean BMI 29.5 against 23.3), so weight has not been ruled out.
 - **Ultrastructure.** Capillary wall thickening, endothelial and pericyte hyperplasia (Michelini 2025,
   PMID 40077894). **[L3]**
 - **Angiogenesis.** Lipedema ASC conditioned medium alters HUVEC tube formation (Al-Ghadban S et al.,
@@ -233,7 +235,7 @@ Two high-quality multi-omics studies point in opposite directions.
 | OXPHOS / mitochondrial respiration | **Up** | Abstract: **profoundly down**. Its own gene table: **up** |
 | TCA cycle, β-oxidation | — | Abstract: **down**. Its own gene table: **up** |
 | Sirtuin signalling | — | **Down** |
-| Epigenetics | — | **>5,000 differentially methylated CpGs; AKT1 promoter hypomethylation** |
+| Epigenetics | — | **>5,000 differentially methylated CpGs; AKT1 promoter hypomethylation** ([doubtful](../findings/methylation-body-site.md)) |
 | Stage | Mixed/earlier | Explicitly **late-stage** |
 
 > **Corrected 1 January 2027.** This comparison is not like for like. Santella's controls were abdominal
@@ -260,7 +262,9 @@ Supporting metabolic findings:
   doi:10.3389/fendo.2026.1857893, PMID 42325630). **[L3]** Consistent with a shift away from
   glycolysis.
 - **AKT1 promoter hypomethylation** (Santella 2026) is notable because AKT1 is a known driver of
-  somatic overgrowth syndromes — see [04](04-genetics.md).
+  somatic overgrowth syndromes — see [04](04-genetics.md). **Doubtful since 1 January 2027:** it is the study's
+  controls that read unusually high at these sites, while lipedema reads close to ordinary fat
+  ([details](../findings/methylation-body-site.md#2-akt1-the-controls-stand-out)).
 
 ### Hypoxia — asserted everywhere, measured nowhere
 
@@ -334,7 +338,8 @@ and a sodium-MRI/QST co-registration — and none has been done.
   genuinely cross-validated signals in the field.
 - **>5,000 differentially methylated CpGs** with AKT1 promoter hypomethylation in late-stage disease
   (Santella 2026, PMID 41580786). **[L3]** Controls were breast and abdominal fat, so body site and
-  disease are confounded ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
+  disease are confounded, and part of the signature matches normal body-site differences
+  ([details](../findings/methylation-body-site.md)).
 - **Small extracellular vesicle miRNAs**: down — miR-16-5p, miR-24-3p, miR-29a-3p, miR-454-3p;
   up — miR-144-5p, miR-130a-3p, let-7c-5p (Priglinger E, Strohmeier K, Weigl M et al.,
   *Sci Rep* 2020, PMID 32350368). **[L3]** miR-29a is a canonical anti-fibrotic miRNA; its

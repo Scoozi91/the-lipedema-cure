@@ -1,0 +1,21 @@
+site,role,dataset,n,min,median,max
+cg11916669,published,Santella controls (4),4,0.33,0.423,0.458
+cg11916669,published,Santella lipedema (4),4,0.07,0.11,0.151
+cg11916669,published,GSE162166 abdominal-surgery subcutaneous fat (19),19,0.135,0.217,0.279
+cg11916669,published,"GSE252182 normal fat, site not stated (6)",6,0.165,0.191,0.216
+cg11916669,published,GSE222595 isolated subcutaneous adipocytes (24),24,0.094,0.131,0.182
+cg18071894,published,Santella controls (4),4,0.417,0.511,0.55
+cg18071894,published,Santella lipedema (4),4,0.146,0.203,0.253
+cg18071894,published,GSE162166 abdominal-surgery subcutaneous fat (19),19,0.175,0.271,0.358
+cg18071894,published,"GSE252182 normal fat, site not stated (6)",6,0.15,0.182,0.222
+cg18071894,published,GSE222595 isolated subcutaneous adipocytes (24),24,0.113,0.156,0.218
+cg02313172,"AKT1 neighbour, unchanged",Santella controls (4),4,0.86,0.9,0.932
+cg02313172,"AKT1 neighbour, unchanged",Santella lipedema (4),4,0.842,0.871,0.903
+cg02313172,"AKT1 neighbour, unchanged",GSE162166 abdominal-surgery subcutaneous fat (19),19,0.809,0.853,0.889
+cg02313172,"AKT1 neighbour, unchanged","GSE252182 normal fat, site not stated (6)",6,0.843,0.864,0.87
+cg02313172,"AKT1 neighbour, unchanged",GSE222595 isolated subcutaneous adipocytes (24),24,0.771,0.838,0.896
+cg12100463,"AKT1 neighbour, unchanged",Santella controls (4),4,0.706,0.75,0.774
+cg12100463,"AKT1 neighbour, unchanged",Santella lipedema (4),4,0.806,0.823,0.895
+cg12100463,"AKT1 neighbour, unchanged",GSE162166 abdominal-surgery subcutaneous fat (19),19,0.711,0.755,0.827
+cg12100463,"AKT1 neighbour, unchanged","GSE252182 normal fat, site not stated (6)",6,0.732,0.76,0.783
+cg12100463,"AKT1 neighbour, unchanged",GSE222595 isolated subcutaneous adipocytes (24),24,0.642,0.69,0.721

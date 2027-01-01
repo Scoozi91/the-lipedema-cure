@@ -121,6 +121,9 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   (PRJNA940039). Testing it confirmed the retraction above and found **no
   lipedema-specific gene**. It also showed mouse RNA in that dataset's thigh samples and far more blood in
   its control samples. → [findings/whole-tissue-control.md](findings/whole-tissue-control.md)
+- **AKT1 methylation as evidence for a cause.** In the study that reported it, the control samples are
+  the unusual ones at AKT1, and part of its wider signature is normal body-site difference.
+  → [findings/methylation-body-site.md](findings/methylation-body-site.md)
 - **Our residual candidate gene list**, retired as a **cell-composition artefact**:
   30 of 40 candidates track myeloid or proliferation content.
 - **The Morgan 469-gene family list** shows no enrichment in depot-differential

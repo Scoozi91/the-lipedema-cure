@@ -1,0 +1,26 @@
+test,measure,value,note
+M0,sites deposited,853692,
+M0,published sites,1694,
+M0,published sites found in deposit,1694,
+M0,r published v recomputed,1,
+M0,largest absolute discrepancy,7.162e-10,
+M1,sites,1036,
+M1,r,0.5506,exact p = 7/64
+M1,same direction,0.6892,exact p = 7/64
+M1,sites with site difference >= 0.05,273,same direction 0.945
+M2,sites,929,
+M2,r,0.4368,exact p = 11/64
+M2,same direction,0.6598,exact p = 8/64
+M2,sites with site difference >= 0.05,182,same direction 0.918
+"background, all shared sites",sites,368544,
+"background, all shared sites",r,0.1459,exact p = 11/64
+"background, all shared sites",same direction,0.5116,exact p = 18/64
+"background, all shared sites",sites with site difference >= 0.05,17530,same direction 0.563
+M1,"site difference >= 0.05, same direction",258,
+M1,"site difference >= 0.05, opposite direction",15,
+M1,site difference < 0.05,763,
+M1b,women with r > 0,6/6,0.36 0.41 0.56 0.60 0.55 0.57
+M1b without positional genes,women with r > 0,6/6,0.14 0.21 0.43 0.53 0.42 0.49
+M3,AKT1 cg11916669,not on 450K,
+M3,AKT1 cg18071894,not on 450K,
+M3,AKT1 cg20043402,not on 450K,

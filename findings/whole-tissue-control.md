@@ -159,7 +159,8 @@ lost its evidence. Respirometry is still what would settle it.
 
 **AKT1** is not raised in PRJNA940039: thigh −0.02 log2 (p = 0.89), interaction −0.05
 (p = 0.72). A direct test of whether the published signature is simply a body-site signature (S2) was
-inconclusive: r = 0.11, permutation p = 0.24.
+inconclusive: r = 0.11, permutation p = 0.24. *(Added later on 1 January 2027: the same question asked of
+the study's DNA methylation gave [a clearer answer](methylation-body-site.md).)*
 
 ## 5. Overgrowth mutations: nothing found, and limited power to find it
 

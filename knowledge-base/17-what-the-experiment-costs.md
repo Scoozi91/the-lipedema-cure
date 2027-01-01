@@ -17,6 +17,8 @@ sign-in; those are honest estimates, not quotes. Nothing here is a quote.
 
 ## 1. The experiment
 
+**[Read this as a website](https://scoozi91.github.io/the-lipedema-cure/knowledge-base/17-what-the-experiment-costs.html#1-the-experiment)**
+
 ### What it tests
 
 The LINCS screen ([the repurposing screen](../findings/drug-repurposing.md))

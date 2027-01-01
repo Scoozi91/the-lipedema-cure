@@ -65,6 +65,9 @@ code { font-family: var(--mono); font-size: .86em; overflow-wrap: anywhere; }
 pre { background: var(--tint); border-radius: 4px; padding: .8rem 1rem; overflow-x: auto; line-height: 1.45; }
 pre code { overflow-wrap: normal; font-size: .8125rem; }
 
+/* "Read this as a website" links are only useful on github.com. */
+article p:has(> strong:only-child > a[href^="https://scoozi91.github.io/the-lipedema-cure/"]) { display: none; }
+
 /* Tables scroll inside their own box; cells keep a readable width. */
 .table {
   overflow-x: auto;

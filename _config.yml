@@ -1,0 +1,43 @@
+# Presentation only. GitHub Pages builds this site from the markdown as it
+# stands: no document needs front matter or any other change to appear here.
+# New .md files are picked up, and listed in their section, automatically.
+title: The Lipedema Research Commons
+repository: Scoozi91/the-lipedema-cure
+url: https://scoozi91.github.io
+baseurl: /the-lipedema-cure
+theme: null
+
+# GitHub's own markdown parser, so the site reads the files as github.com does.
+markdown: GFM
+
+optional_front_matter:
+  remove_originals: true
+readme_index:
+  remove_originals: true
+include:
+  - CONTRIBUTING.md
+
+# Only documents are published. Links to data, code and papers go to GitHub.
+exclude:
+  - "*.py"
+  - "*.sh"
+  - "*.c"
+  - "*.awk"
+  - "*.csv"
+  - "*.tsv"
+  - "*.json"
+  - "*.txt"
+  - "*.pdf"
+  - "*.docx"
+  - "*.xlsx"
+  - "*.gz"
+  - "*.cff"
+  - LICENSE
+  - LICENSE-CODE
+  - NOTICE
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

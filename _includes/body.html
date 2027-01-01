@@ -1,0 +1,73 @@
+{%- comment -%}
+Takes the rendered document and changes markup only, never text:
+  1. heading ids match github.com's, so existing #section links keep working
+  2. links to files the site does not publish go to the repository instead
+  3. tables get a wrapper that scrolls sideways on its own
+{%- endcomment -%}
+{%- assign punct = "&amp; &lt; &gt; &quot; &#39; . , : ; ! ? ( ) [ ] { } / \ | * + = < > ~ ` ' @ # $ % ^ & — – … → ← ↔ ↑ ↓ × ÷ ± ≥ ≤ ≈ ≠ ⁺ ⁻ § ° • · “ ” ‘ ’ « » † ‡ € £ ™ ⚠ ️ 🛑 ✅ ❌ ❗ ⭐" | split: " " -%}
+{%- assign seen = "|" -%}
+{%- assign toc = "" -%}
+{%- assign toc_count = 0 -%}
+{%- capture html -%}
+{%- assign parts = content | split: "<h" -%}
+{%- for part in parts -%}
+  {%- assign level = part | slice: 0 -%}
+  {%- assign tag = part | split: ">" | first -%}
+  {%- if forloop.first -%}{{ part }}
+  {%- elsif "123456" contains level and tag contains ' id="' -%}
+    {%- assign opening = tag | append: ">" -%}
+    {%- assign rest = part | remove_first: opening -%}
+    {%- assign inner = rest | split: "</h" | first -%}
+    {%- assign slug = inner | strip_html | downcase -%}
+    {%- for p in punct -%}{%- assign slug = slug | remove: p -%}{%- endfor -%}
+    {%- assign slug = slug | remove: '"' | replace: " ", "-" -%}
+    {%- assign key = "|" | append: slug | append: "|" -%}
+    {%- assign dup = seen | split: key | size | minus: 1 -%}
+    {%- if seen contains key -%}
+      {%- assign seen = seen | append: slug | append: "||" -%}
+      {%- if dup < 1 -%}{%- assign dup = 1 -%}{%- endif -%}
+      {%- assign slug = slug | append: "-" | append: dup -%}
+    {%- else -%}
+      {%- assign seen = seen | append: slug | append: "||" -%}
+    {%- endif -%}
+    {%- if level == "2" -%}
+      {%- assign toc_count = toc_count | plus: 1 -%}
+      {%- capture item -%}<li><a href="#{{ slug }}">{{ inner | strip_html }}</a></li>{%- endcapture -%}
+      {%- assign toc = toc | append: item -%}
+    {%- endif -%}
+    <h{{ level }} id="{{ slug }}">{{ rest }}
+  {%- else -%}<h{{ part }}
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+
+{%- assign file = page.path | split: "/" | last -%}
+{%- assign dir = page.path | split: file | first -%}
+{%- assign dirs = dir | split: "/" -%}
+{%- assign published = "|" -%}
+{%- for p in site.pages -%}{%- assign published = published | append: p.url | append: "|" -%}{%- endfor -%}
+{%- capture linked -%}
+{%- assign parts = html | split: '<a href="' -%}
+{%- for part in parts -%}
+  {%- if forloop.first -%}{{ part }}{%- continue -%}{%- endif -%}
+  {%- assign href = part | split: '"' | first -%}
+  {%- assign start = href | slice: 0 -%}
+  {%- assign ends = href | slice: -1 -%}
+  {%- assign local = true -%}
+  {%- if start == "#" or start == "/" or href contains ":" or href contains ".html" -%}{%- assign local = false -%}{%- endif -%}
+  {%- if local and ends == "/" -%}
+    {%- comment -%}A folder: stay on the site if it has a README, else go to GitHub.{%- endcomment -%}
+    {%- assign ups = href | split: "../" | size -%}
+    {%- assign down = href | remove: "../" | remove: "./" -%}
+    {%- assign up_len = href | size | minus: down.size | divided_by: 3 -%}
+    {%- assign keep = dirs.size | minus: up_len -%}
+    {%- assign target = "/" -%}
+    {%- for d in dirs limit: keep -%}{%- assign target = target | append: d | append: "/" -%}{%- endfor -%}
+    {%- assign target = target | append: down -%}
+    {%- assign key = "|" | append: target | append: "|" -%}
+    {%- if published contains key -%}{%- assign local = false -%}{%- endif -%}
+  {%- endif -%}
+  <a href="{% if local %}https://github.com/{{ site.repository }}/{% if ends == "/" %}tree{% else %}blob{% endif %}/main/{{ dir }}{% endif %}{{ part }}
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign body = linked | replace: "<table>", '<div class="table" role="region" aria-label="Table" tabindex="0"><table>' | replace: "</table>", "</table></div>" -%}

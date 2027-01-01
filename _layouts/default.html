@@ -1,0 +1,84 @@
+{%- include body.html -%}
+{%- assign section = page.path | split: "/" | first -%}
+{%- unless page.path contains "/" -%}{%- assign section = "" -%}{%- endunless -%}
+{%- assign prefix = section | append: "/" -%}
+{%- if toc_count > 2 and section != "" -%}
+  {%- capture contents -%}</h1><details class="toc"><summary>On this page</summary><ul>{{ toc }}</ul></details>{%- endcapture -%}
+  {%- assign body = body | replace_first: "</h1>", contents -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title | strip_html }} · {{ site.title }}{% endif %}</title>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="bar">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/SYNTHESIS.html' | relative_url }}"{% if page.path == "SYNTHESIS.md" %} aria-current="true"{% endif %}>Synthesis</a>
+      <a href="{{ '/findings/' | relative_url }}"{% if section == "findings" %} aria-current="true"{% endif %}>Findings</a>
+      <a href="{{ '/knowledge-base/' | relative_url }}"{% if section == "knowledge-base" %} aria-current="true"{% endif %}>Chapters</a>
+      <a href="{{ '/proposed-experiments/' | relative_url }}"{% if section == "proposed-experiments" %} aria-current="true"{% endif %}>Proposed experiments</a>
+      <a href="{{ '/SYNTHESIS.html#11-changelog' | relative_url }}">Changelog</a>
+    </nav>
+  </div>
+</header>
+{%- assign prev = nil -%}{%- assign next = nil -%}{%- assign found = false -%}
+{%- capture listing -%}
+{%- if section != "" -%}
+  {%- assign pages = site.pages | sort: "path" -%}
+  {%- for p in pages -%}
+    {%- assign top = p.path | split: "/" | first -%}
+    {%- assign name = p.path | split: "/" | last -%}
+    {%- if top != section or name == "README.md" and p.path == page.path -%}{%- continue -%}{%- endif -%}
+    {%- assign root = section | append: "/README.md" -%}
+    {%- if p.path == root -%}{%- continue -%}{%- endif -%}
+    <li><a href="{{ p.url | relative_url }}"{% if p.path == page.path %} aria-current="page"{% endif %}>{{ p.title | strip_html }}</a></li>
+    {%- if p.path == page.path -%}{%- assign found = true -%}
+    {%- elsif found and next == nil -%}{%- assign next = p -%}
+    {%- elsif found == false -%}{%- assign prev = p -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- endcapture -%}
+<div class="page">
+<main id="main">
+<article>
+{{ body }}
+</article>
+{%- if found and section == "knowledge-base" or found and section == "proposed-experiments" %}
+<nav class="steps" aria-label="Previous and next">
+  {% if prev %}<a href="{{ prev.url | relative_url }}"><span>Previous</span>{{ prev.title | strip_html }}</a>{% endif %}
+  {% if next %}<a class="next" href="{{ next.url | relative_url }}"><span>Next</span>{{ next.title | strip_html }}</a>{% endif %}
+</nav>
+{%- endif %}
+</main>
+<aside>
+{%- if section != "" and listing != "" %}
+<nav aria-label="In this section"><h2><a href="{{ '/' | append: prefix | relative_url }}">In this section</a></h2><ul>{{ listing }}</ul></nav>
+{%- elsif toc_count > 2 %}
+<nav class="contents" aria-label="On this page"><h2>On this page</h2><ul>{{ toc }}</ul></nav>
+{%- endif %}
+</aside>
+</div>
+<footer>
+  <nav aria-label="More">
+    <a href="{{ '/methods/' | relative_url }}">Methods</a>
+    <a href="{{ '/literature/' | relative_url }}">Literature</a>
+    <a href="{{ '/data-processed/' | relative_url }}">Derived data</a>
+    <a href="{{ '/data-raw/' | relative_url }}">Raw data</a>
+    <a href="{{ '/outreach/' | relative_url }}">Patient survey</a>
+    <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Corrections</a>
+    <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">This page on GitHub</a>
+  </nav>
+  <p>Not peer-reviewed. Not medical advice. Text licensed <a href="https://github.com/{{ site.repository }}/blob/main/LICENSE">CC BY 4.0</a>.</p>
+</footer>
+</body>
+</html>

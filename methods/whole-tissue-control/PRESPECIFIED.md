@@ -152,3 +152,19 @@ authors name this as a limitation. Consequently:
   PRJNA940039. *Negative if p >= 0.05; confidence intervals reported.*
 - T5 is reported for PRJEB94074 as planned, but its direction can no longer be read as
   an effect of lipedema.
+
+**Deviations found while running it (1 January 2027).**
+
+- **S1's cut-off was wrong.** HOXC10 is not near zero in abdominal fat (median 12 CPM in control women and 17 in lipedema), so "HOXC10 < 1"
+  cannot separate abdomen from leg. The result reported uses the summed CPM of HOTAIR and HOXC11–13,
+  calibrated on the known sites of PRJNA940039. That choice is post hoc.
+- **S2's second gene set is uninformative.** Only 3 depot genes reach FDR < 0.05 in six control pairs.
+  The all-gene comparison is the one reported. All 70 label assignments were used rather than
+  the 35 distinct splits, because the test has a direction.
+- **T7's error background is too low.** It uses the other substitutions at each base, which for these
+  hotspots are mostly transversions, while most sequencing and RNA-damage errors are transitions. This can only produce false
+  calls, not hide true ones.
+- **T0 failed one pair**, UA0469. It was kept in the main tests, and T1, T2, T4, T5 and T6 were repeated without it. T3 was
+  not: the control correlation does not involve this woman, who has lipedema.
+- **PRJNA946154 was scanned for hotspots only**, not quantified, since no expression test was planned.
+- **Everything in `followups.py`, `mouse_check.py` and `contamination.py` is post hoc.** Those scripts exist to weaken what passed.

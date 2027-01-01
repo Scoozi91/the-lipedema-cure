@@ -75,7 +75,12 @@ stromal and immune cells that the control adipocyte preparation does not.
 
 **What would actually settle it:** whole-tissue paired-depot transcriptomes from women without
 lipedema, prepared identically to GSE274137. GSE143448 is the best control available and it is still
-the wrong tissue preparation. That dataset does not appear to exist publicly.
+the wrong tissue preparation. ~~That dataset does not appear to exist publicly.~~
+
+> **Corrected 1 January 2027: it does exist.** PRJNA940039 includes six control women with whole
+> abdominal and thigh fat. The test has been run and **the conclusion above holds**: PRG4,
+> HS3ST2 and COL4A4 show no lipedema-specific depot effect
+> ([results](whole-tissue-control.md)).
 
 ## 3. Are the Morgan 469 candidate genes depot-differential? **No.**
 
@@ -146,7 +151,8 @@ including the full protocol and statistical analysis plan. Two findings:
    needs sequencing, not expression.
 5. **Depot-paired expression analysis of lipedema is, I now think, close to exhausted as a method**
    until whole-tissue controls exist. Two rounds, two refutations, with the second one explaining
-   the first. That is a useful thing to have established cheaply.
+   the first. That is a useful thing to have established cheaply. *(Whole-tissue controls have since
+   been found and tested, with [a third negative](whole-tissue-control.md).)*
 6. **The stage-stratified LIPLEG data is the most valuable new lead here** — it can speak to whether
    early intervention changes the disease course, which no other dataset can.
 

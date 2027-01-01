@@ -123,7 +123,9 @@ Reasons to take this seriously:
 - The **Lochkerne / lipomatosis** finding (Steiner 2026, PMID 42148303) places lipedema beside
   benign proliferative adipose lesions, which are typically somatic-mosaic.
 - **AKT1 promoter hypomethylation** in late-stage tissue (Santella 2026, PMID 41580786); germline
-  *AKT1* mutation causes Proteus syndrome, a mosaic overgrowth disorder.
+  *AKT1* mutation causes Proteus syndrome, a mosaic overgrowth disorder. **Weakened 1 January 2027:** that
+  study compared limb fat with breast and abdominal fat, and AKT1 expression is not raised in the one
+  cohort with matched sites ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 - **Depot specificity** (thigh diseased, abdomen spared in the same patient) is exactly what
   somatic mosaicism predicts and what germline models struggle to explain.
 - The negative family study (Morgan 2024) is consistent with inherited *susceptibility* plus a

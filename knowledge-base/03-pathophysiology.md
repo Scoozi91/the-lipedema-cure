@@ -234,6 +234,12 @@ Two high-quality multi-omics studies point in opposite directions.
 | Epigenetics | — | **>5,000 differentially methylated CpGs; AKT1 promoter hypomethylation** |
 | Stage | Mixed/earlier | Explicitly **late-stage** |
 
+> **Corrected 1 January 2027.** This comparison is not like for like. Santella's controls were abdominal
+> and breast fat against arm and upper-leg lipedema fat, a limit its authors state. Re-quantifying its public
+> reads, we find OXPHOS genes *higher* in lipedema, not lower, and do not know why that
+> differs from the abstract. The stage hypothesis below therefore no longer has this evidence
+> behind it ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
+
 **The reconciliation hypothesis, and it is testable:** lipedema has a metabolic trajectory —
 early compensatory mitochondrial upregulation in a hypertrophying but metabolically healthy depot,
 followed by late mitochondrial collapse once fibrosis and hypoxia set in. If true, *stage is the
@@ -325,7 +331,8 @@ and a sodium-MRI/QST co-registration — and none has been done.
   That convergence between an unbiased transcriptome and the sodium-MRI phenotype is one of the few
   genuinely cross-validated signals in the field.
 - **>5,000 differentially methylated CpGs** with AKT1 promoter hypomethylation in late-stage disease
-  (Santella 2026, PMID 41580786). **[L3]**
+  (Santella 2026, PMID 41580786). **[L3]** Controls were breast and abdominal fat, so body site and
+  disease are confounded ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 - **Small extracellular vesicle miRNAs**: down — miR-16-5p, miR-24-3p, miR-29a-3p, miR-454-3p;
   up — miR-144-5p, miR-130a-3p, let-7c-5p (Priglinger E, Strohmeier K, Weigl M et al.,
   *Sci Rep* 2020, PMID 32350368). **[L3]** miR-29a is a canonical anti-fibrotic miRNA; its

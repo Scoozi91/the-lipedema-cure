@@ -87,7 +87,8 @@ are not strictly comparable. This does not rescue the finding. If anything it st
 refutation: the depot signature reproduces even in cultured precursor cells, which is the signature
 of **intrinsic positional identity** rather than of a disease state. A whole-tissue control cohort
 would settle it definitively and is listed in
-[15 §1a](../knowledge-base/15-what-i-need-from-you.md) as a priority.
+[15 §1a](../knowledge-base/15-what-i-need-from-you.md) as a priority. *(Done 1 January 2027: whole-tissue
+controls [confirm the retraction](whole-tissue-control.md).)*
 
 ### The residual: genes where the depot effect does differ
 
@@ -363,3 +364,8 @@ doing, not less.
 **What would make a depot-paired analysis decisive: whole-tissue paired femoral/abdominal
 transcriptomes from women without lipedema.** GSE193812 is cultured stem cells and n=4; a matched
 whole-tissue control cohort is still the missing piece.
+
+> **Corrected 1 January 2027.** That cohort was already public, in PRJNA940039. In matched whole
+> tissue, control women reproduce this depot effect at r = 0.72 and the glycosaminoglycan genes of
+> §4 show no lipedema-specific gradient. **The retraction stands**
+> ([results](whole-tissue-control.md)).

@@ -13,7 +13,10 @@ bash data-raw/fetch_lincs.sh lincs    # ~25 GB — only for methods/repurposing
 
 | Accession | What it is | n | Role |
 |---|---|---|---|
-| **GSE274137** | Lipedema, paired abdominal + femoral subcutaneous adipose, pre and post ~9% weight loss | 9 women | **The only lipedema depot-paired RNA-seq dataset in existence** |
+| **GSE274137** | Lipedema, paired abdominal + femoral subcutaneous adipose, pre and post ~9% weight loss | 9 women | The depot contrast and the metabolic model |
+| **PRJNA940039** | **Lipedema and control.** Whole subcutaneous adipose, abdomen and thigh, RNA-seq (Straub 2025, PMID 40097137). **Thigh libraries contain mouse liver RNA and control libraries contain far more blood; read [the findings](../findings/whole-tissue-control.md#3-two-quality-problems-in-prjna940039) before using** | 14 lipedema (9 paired), 7 control (6 paired) | The matched-tissue control test |
+| **PRJEB94074** | Lipedema v control adipose RNA-seq (E-MTAB-15370, Santella 2026, PMID 41580786). **Controls are abdomen and breast, not leg, whatever the sample records say** | 4 v 4 | OXPHOS direction, body-site check |
+| **PRJNA946154** | Cultured adipose stem cells, lipedema v control, RNA-seq | 3 v 3 | Overgrowth hotspot scan only; too small for expression |
 | **GSE143448** | **Control.** Paired abdominal + gluteofemoral **isolated adipocytes**, premenopausal women without lipedema | 10 women | The comparison that refuted our headline finding. See [GSE143448-notes.md](GSE143448-notes.md) **before using** |
 | **GSE193812** | **Control.** Paired abdominal + gluteofemoral adipose-derived **stem cells**, no lipedema | 4 | The first control test |
 | **GSE176171** | **Reference.** Human adipose single-cell atlas (Emont *Nature* 2022). Only the **subcutaneous** cells are used: 57,599 of the 86,064 the metadata labels SAT appear in the published barcode matrix | 14 cell types | Cell-type reference for the composition correction. **Streamed, never stored** — `methods/depot-surfaceome/build_reference.py` fetches its own sidecar files and pipes the 738 MB matrix through gunzip |
@@ -22,9 +25,19 @@ bash data-raw/fetch_lincs.sh lincs    # ~25 GB — only for methods/repurposing
 | **Human-GEM** | Consensus human genome-scale metabolic reconstruction (SysBioChalmers, CC BY 4.0) | — | Metabolic model. Clone from [GitHub](https://github.com/SysBioChalmers/Human-GEM) |
 
 Other public lipedema molecular data that exists but is not used here:
-**GSE138579** (n=12), **PXD058489** (PRIDE proteomics), **PRJNA940039** (36 SRA
-runs). Together with GSE274137 that is the entire public molecular record of this
-disease.
+**GSE138579** (microRNA, 3 v 3 donors, 12 samples), **PXD058489** (PRIDE proteomics; the
+record does not say which file is which woman) and **PRJEB57984** (CD11b⁺ immune cells,
+5 v 5, Wolf 2022). With the lipedema series in the table, that is every lipedema
+deposit returned by searches of GEO, SRA, BioProject and PRIDE on 31 December 2026.
+
+> **Corrected 1 January 2027.** This page used to say GSE274137 was the only depot-paired
+> lipedema RNA-seq dataset in existence, and listed four accessions as the entire public
+> record. PRJNA940039 is a second paired dataset, **with control women**, and three
+> further deposits had been missed.
+
+The RNA-seq reads for the three sequencing projects are fetched and processed by
+[`methods/whole-tissue-control/quantify.sh`](../methods/whole-tissue-control/quantify.sh),
+not by `fetch_geo.sh`.
 
 ## Known data problems
 

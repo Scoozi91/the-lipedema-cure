@@ -95,7 +95,9 @@ study.
    of the companion expression analysis: without controls, a depot comparison recovers positional
    identity (r = 0.929 against control women). **The same caveat applies here and has not been
    discharged.** Running this model on control paired depots is the obvious next step and is blocked
-   only by the absence of whole-tissue control data.
+   only by the absence of whole-tissue control data. *(Corrected 1 January 2027: such data exist, in
+   PRJNA940039, but [with quality problems](whole-tissue-control.md#3-two-quality-problems-in-prjna940039).
+   This superseded model has not been re-run on them.)*
 2. **pFBA returns one optimal solution** among many. Flux sampling or flux-variability analysis
    would bound the uncertainty properly. Not yet done.
 3. **E-Flux assumes transcript ∝ enzyme capacity**, which is wrong in detail — it ignores

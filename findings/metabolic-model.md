@@ -121,6 +121,11 @@ expression data." This strengthens it: **it is not resolvable from expression da
 Settling it needs respirometry — Seahorse or Oroboros on paired depot biopsies —
 not another re-analysis.
 
+> **Added 1 January 2027.** The contradiction itself is weaker than described here. Santella's
+> controls were breast and abdominal fat against arm and leg lipedema fat, and
+> its public reads show OXPHOS genes higher in lipedema when we re-quantify them
+> ([details](whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
+
 ## Honest limitations
 
 - The flux-consistency step is an **approximation** of fastcc (see

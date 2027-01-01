@@ -53,7 +53,7 @@ Five papers. A university library proxy, interlibrary loan (often free through a
 | # | Paper | Why I need it |
 |---|---|---|
 | **6** | **LIPLEG.** Podda M, Schmidt J, Cornely ME et al. *Lancet* 2026. doi:10.1016/S0140-6736(26)00910-4, PMID 42692034 | **The supplementary appendix and statistical analysis plan.** I have the headline result (68% vs 8%). I need per-stage subgroups, adverse events by volume aspirated, and whether fibromyalgia or baseline pain phenotype was recorded — which decides whether the pain endpoint can be reinterpreted |
-| **7** | **Straub LG, Funcke JB, Joffin N et al.** *Metabolism* 2025. doi:10.1016/j.metabol.2025.156191, PMID 40097137 | Sample-to-stage mapping for PXD058489 and PRJNA940039. **I can reach the raw omics data but cannot use it properly without knowing which sample is which stage** — this is what blocks the metabolic-trajectory analysis that would dissolve three of the field's four contradictions |
+| **7** | **Straub LG, Funcke JB, Joffin N et al.** *Metabolism* 2025. doi:10.1016/j.metabol.2025.156191, PMID 40097137 | Sample-to-stage mapping for PXD058489 and PRJNA940039. **I can reach the raw omics data but cannot use it properly without knowing which sample is which stage** — this is what blocks the metabolic-trajectory analysis that would dissolve three of the field's four contradictions. *(Updated 1 January 2027: diagnosis and depot are in the PRJNA940039 records and [have been used](../findings/whole-tissue-control.md); stage is not. Also worth asking how the control and lipedema samples were collected, and about the mouse RNA in the thigh libraries.)* |
 | **8** | **Bauer AT et al.** *Plast Reconstr Surg* 2019, PMID 31461015 | Full ASC isolation and differentiation protocol |
 | **9** | **Ernst AM et al.** *Plast Reconstr Surg* 2023, PMID 36912938 | Same. **These two are the studies that disagree about ASC adipogenesis** ([03 §3.7](03-pathophysiology.md#37-adipose-stem-cells--contested)); the contradiction is probably protocol, and only a side-by-side methods comparison will show it |
 | **10** | **German S2k guideline.** Faerber G et al. *J Dtsch Dermatol Ges* 2024. doi:10.1111/ddg.15513, PMID 39188170 | The long form of all 60 recommendations, German is fine. The deepest clinical guideline that exists |
@@ -151,6 +151,10 @@ application. I can draft it.
 > prepared like GSE274137. The best public control is isolated adipocytes, which is the wrong
 > preparation, and that mismatch was enough to retire our residual candidate list
 > ([the control tests](../findings/control-tests-and-retractions.md)).
+>
+> **Corrected again 1 January 2027.** Six such women are public, in PRJNA940039, and
+> [have been tested](../findings/whole-tissue-control.md). More would still help: six is few, and those
+> control samples contain far more blood than the lipedema ones.
 
 The ask is therefore for whole-tissue paired control material, or access to it — and it is worth an
 email before spending anything, because **this data may already exist.** Groups studying normal body-fat distribution have collected paired gluteofemoral and

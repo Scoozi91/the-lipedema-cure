@@ -10,8 +10,8 @@ mkdir -p "$OUT" && cd "$OUT"
 G=https://ftp.ncbi.nlm.nih.gov/geo/series
 
 echo "== GSE274137 : lipedema, paired abdominal + femoral subcutaneous adipose"
-echo "   9 women, pre and post ~9% weight loss. The only lipedema depot-paired"
-echo "   bulk RNA-seq dataset in existence."
+echo "   9 women, pre and post ~9% weight loss. No control women: for a"
+echo "   cohort that has them see methods/whole-tissue-control (PRJNA940039)."
 curl -fL --retry 4 -o GSE274137_LIP_counts.txt.gz \
   "$G/GSE274nnn/GSE274137/suppl/GSE274137_LIP_counts.txt.gz"
 

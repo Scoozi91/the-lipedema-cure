@@ -36,7 +36,7 @@ Three constraints shape every entry:
    so every clinical entry must either carry its own objective endpoint or admit
    it is resting on subjective pain.
 3. **The public molecular footprint of the disease is close to exhausted** — two
-   GEO series, one proteomics deposit, 36 SRA runs. Entries that need new tissue
+   GEO series, four other sequencing projects, one proteomics deposit. Entries that need new tissue
    say so, and that is usually what makes them expensive.
 
 ---
@@ -107,7 +107,7 @@ rather the struck-through rows accumulated than the list stayed tidy.
 | [**E-12**](03-mechanism-and-target-validation.md#e-12--respirometry-on-paired-depot-biopsies) | Respirometry on paired depot biopsies | $50k–120k | fresh tissue, same day | Settles a live contradiction either way |
 | [**E-13**](03-mechanism-and-target-validation.md#e-13--tissue-steroid-concentrations-by-mass-spectrometry) | Tissue steroid concentrations by mass spectrometry | $60k–150k | tissue + LC-MS/MS | This is how the estrogen question gets settled or buried |
 | [**E-14**](04-biomarker-discovery.md#e-14--the-statin-natural-experiment) | The statin natural experiment (survey, already drafted) | ~$0 to us | an organisation with ethics cover | Probably null, and cheap to find out |
-| [**E-15**](02-reanalysis-and-measurement.md#e-15--the-dataset-that-does-not-exist-whole-tissue-paired-depot-controls) | Whole-tissue paired-depot transcriptomes from women **without** lipedema | $30k–60k | 10 control donors | Unlocks every depot analysis including the retracted ones |
+| [**E-15**](02-reanalysis-and-measurement.md#e-15--whole-tissue-paired-depot-controls-collected-to-match) | Whole-tissue paired-depot transcriptomes from women **without** lipedema. *(Six already exist: [PRJNA940039](../findings/whole-tissue-control.md))* | $30k–60k | 10 control donors | Unlocks every depot analysis including the retracted ones |
 | [**E-16**](05-conservative-treatment-mechanisms.md#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works) | **Biopsy endpoint on a conservative therapy** — nobody has ever taken one | $20k–50k bolted on | an existing trial | No change in collagen. The null is the point |
 | [**E-17**](05-conservative-treatment-mechanisms.md#e-17--measure-sodium-chemically-in-liposuction-aspirate) | **Sodium and GAG measured chemically in liposuction aspirate** — never done by any method | $10k–30k | tissue that is currently discarded | Unsure, and it can embarrass either the hypothesis or the imaging |
 

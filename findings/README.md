@@ -18,6 +18,7 @@ full technical detail, what we concluded, and the experiment we want to run — 
 | [Stage-stratified LIPLEG](lipleg-by-stage.md) | **Stands.** The only test of whether operating earlier is better | [`methods/lipleg-stage`](../methods/lipleg-stage/) | — |
 | [Control tests and retractions](control-tests-and-retractions.md) | **Three negative results, two of them against our own earlier claims** | [`methods/depot-paired`](../methods/depot-paired/), [`methods/composition-test`](../methods/composition-test/), [`methods/morgan-cross`](../methods/morgan-cross/) | [`depot-paired`](../data-processed/depot-paired/), [`composition-test`](../data-processed/composition-test/), [`morgan-cross`](../data-processed/morgan-cross/) |
 | [Depot-paired expression](depot-paired-expression.md) | **Largely refuted by the above.** Kept for the failure mode it documents | [`methods/depot-paired`](../methods/depot-paired/) | [`depot-paired`](../data-processed/depot-paired/) |
+| [The whole-tissue control cohort](whole-tissue-control.md) | **Negative, and it corrects us.** Control women in matched tissue were public all along. No lipedema-specific gene survives; the retraction is confirmed. The dataset has blood and mouse-RNA problems, and the "OXPHOS down" study had no site-matched controls | [`methods/whole-tissue-control`](../methods/whole-tissue-control/) | [`whole-tissue-control`](../data-processed/whole-tissue-control/) |
 | [Metabolic model, no floor](metabolic-model.md) | **Zero of eight predictions survive** | [`methods/metabolic-model`](../methods/metabolic-model/) | [`metabolic-model`](../data-processed/metabolic-model/) |
 | [Metabolic model, original E-Flux](metabolic-model-superseded-eflux.md) | **Superseded.** Kept so the parameter problem is documented | same | same |
 | [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
@@ -60,9 +61,13 @@ then testing it.
 
 ### The public molecular footprint of lipedema is nearly exhausted
 
-Two GEO series (GSE274137, n=34; GSE138579, n=12), one PRIDE proteomics deposit,
-and 36 SRA runs. That is the whole public molecular record of a disease affecting
-an estimated 10% of women. **That scarcity is itself a finding.**
+Two GEO series (GSE274137, 34 samples; GSE138579, 12), four other sequencing projects
+(PRJNA940039, 36 runs; PRJEB57984, 10; PRJEB94074, 8; PRJNA946154, 6) and one PRIDE
+proteomics deposit. That is the whole public molecular record we can find of a disease
+affecting an estimated 10% of women. **That scarcity is itself a finding.** *(Corrected
+1 January 2027: this section had missed three of the projects, and had not noticed that
+PRJNA940039 contains control women.)*
+→ [whole-tissue-control.md](whole-tissue-control.md)
 
 ### Positional identity in leg fat is real, reproducible — and undruggable
 
@@ -142,7 +147,7 @@ attractive story available and the data does not support it.
 |---|---|---|
 | **Is early intervention disease-modifying?** | A trial that randomises **timing** and follows for years | **NCT05284266** is the only one positioned to. On this analysis it is the most important lipedema trial running |
 | **Does affected fat make its own estrogen?** | **Tissue steroid concentrations** vs matched controls — mass spectrometry, not expression | Untested. Our expression attempt failed and is retracted above |
-| **Is OXPHOS up or down?** | **Respirometry** (Seahorse or Oroboros) on paired depot biopsies | **Not resolvable from expression data.** Two re-analyses now say so |
+| **Is OXPHOS up or down?** | **Respirometry** (Seahorse or Oroboros) on paired depot biopsies | **Not resolvable from expression data**, and the published contradiction is weaker than it looked: the "down" study compared arm and leg fat with breast and belly fat, and its public reads show OXPHOS *up* when we re-quantify them ([§4](whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)) |
 | **Does anything reduce adipose fibrosis?** | A 3D spheroid assay with hydroxyproline and a viability co-readout | Specified and costed: ~$8,300 consumables, $30k–75k to have run. [17](../knowledge-base/17-what-the-experiment-costs.md) |
 | **Is the macrophage phenotype M1 or M2?** | One stage × depot immunophenotyping study | Contradiction 1 in [11](../knowledge-base/11-open-questions-and-gaps.md); probably dissolves once stage is specified |
 | **Does the matrix contain a lipedema-specific protein?** | **ECM mass spectrometry, lipedema vs non-diseased** | Funded and running: Huang (Stanford) & Bunnell (UNTHSC), Lipedema Foundation LF5522. No results yet. The single study most likely to change [targeting-the-fibrotic-matrix](targeting-the-fibrotic-matrix.md) |

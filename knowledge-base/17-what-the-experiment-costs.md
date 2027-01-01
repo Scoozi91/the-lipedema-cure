@@ -270,6 +270,8 @@ to.
   ([control test](../findings/control-tests-and-retractions.md),
   [no-floor model](../findings/metabolic-model.md)). The public molecular
   footprint of this disease is two GEO datasets and one proteomics deposit; it is
-  close to exhausted, and that is itself the finding.
+  close to exhausted, and that is itself the finding. *(Updated 1 January 2027: that count missed four
+  sequencing projects. A fourth re-analysis has since used them and was
+  [also negative](../findings/whole-tissue-control.md).)*
 - **Paywalled papers**, mostly. Fifteen of the twenty key papers are free in PMC
   ([15](15-what-i-need-from-you.md)).

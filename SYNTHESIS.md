@@ -58,9 +58,9 @@ what came out:
 | 6 | **LINCS L1000 drug repurposing screen** | **One productive panel of four.** Anti-fibrotic candidates in adipose stem cells, led by pravastatin. Endothelial-barrier and macrophage panels failed |
 
 **What we concluded.** The public molecular footprint of lipedema is close to
-exhausted; a further re-analysis of it is not worth doing. Depot-paired expression
-analysis specifically is a dead method in this disease until whole-tissue control
-data exists, which it does not. The questions that remain are all wet-lab
+exhausted. We first wrote that no whole-tissue control data existed; **that was wrong**.
+It was public in PRJNA940039, and testing it gave a third negative: no lipedema-specific gene
+survives ([results](findings/whole-tissue-control.md)). The questions that remain are all wet-lab
 questions, and the cheapest of them is whether any of three mechanistically
 distinct anti-fibrotic candidates reduces actual collagen in three-dimensional
 adipose-stromal tissue.
@@ -138,9 +138,10 @@ load-bearing observations, each independently reported:
 
 **None of this establishes a causal step.** There is no animal model of lipedema
 of any kind. Every causal claim rests on cross-sectional human tissue. Four direct
-contradictions sit unresolved in the literature, of which the sharpest is whether
+contradictions sit unresolved in the literature, of which the sharpest looked to be whether
 oxidative phosphorylation is up (Straub 2025 [14]) or profoundly down
-(Santella 2026 [15]).
+(Santella 2026 [15]). That one is weaker than it looks: Santella's controls were breast and abdominal
+fat, not limb fat ([details](findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
 
 Full detail: [`knowledge-base/03-pathophysiology.md`](knowledge-base/03-pathophysiology.md),
 [`knowledge-base/11-open-questions-and-gaps.md`](knowledge-base/11-open-questions-and-gaps.md).
@@ -206,9 +207,11 @@ flagged as judgement calls rather than certainties, is in
 | **[GSE138579](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138579)** | n = 12 | Corpus completeness |
 | **[GSE193812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193812)** | Paired-depot control data, women without lipedema | Available control cohort |
 | **[GSE92742](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742)** / **[GSE70138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138)** | LINCS L1000 Level 5, Phase 1 and 2 — 591,697 signatures, 25 GB | The drug repurposing screen |
-| One PRIDE proteomics deposit, 36 SRA runs | — | — |
+| **[PRJNA940039](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940039)** | Whole adipose, abdomen and thigh, **14 women with lipedema and 7 without** | The [matched-tissue control test](findings/whole-tissue-control.md) |
+| **PRJEB94074**, **PRJNA946154**, **PRJEB57984** | Lipedema v control: adipose 4 v 4, stem cells 3 v 3, immune cells 5 v 5 | The first two in the same analysis; the third not used |
+| One PRIDE proteomics deposit (PXD058489) | — | — |
 
-**That is the entire public molecular record of a disease affecting an estimated
+**That is the entire public molecular record we can find of a disease affecting an estimated
 10% of women.** We treat that scarcity as a finding in its own right.
 
 No bulk data is rehosted. Accessions and fetch scripts are in
@@ -513,8 +516,11 @@ dividing stromal and immune cells that the control adipocyte preparation does no
 
 **What would actually settle it:** whole-tissue paired-depot transcriptomes from
 women without lipedema, prepared identically to GSE274137. GSE143448 is the best
-control available and it is still the wrong tissue preparation. **That dataset does
-not appear to exist publicly.**
+control available and it is still the wrong tissue preparation. ~~That dataset does
+not appear to exist publicly.~~ **Corrected 1 January 2027: it does, in PRJNA940039, and the
+result above holds in it.** Control women reproduce the lipedema depot effect at r = 0.72, no gene
+shows a lipedema-specific depot effect at FDR < 0.05, and none of twelve genes we had argued about
+does either ([results](findings/whole-tissue-control.md)).
 
 ### 5.3 The Morgan 469-gene family list — no enrichment
 
@@ -821,21 +827,20 @@ Full strategy, with costings per route:
 |---|---|---|
 | **Is early intervention disease-modifying?** | A trial that randomises **timing** and follows for years | **[NCT05284266](https://clinicaltrials.gov/study/NCT05284266)** — The National Lipedema Study, Haraldsplass Deaconess Hospital, Norway, n = 220, randomised early vs late liposuction after a conservative-treatment phase. Active, not recruiting; primary completion estimated October 2026, full completion December 2027. **On our analysis it is the single most important lipedema trial running** |
 | **Does affected fat make its own estrogen?** | **Tissue steroid concentrations** vs matched controls by LC-MS/MS — not expression | Untested. Our expression attempt failed and is retracted |
-| **Is OXPHOS up or down?** | **Respirometry** on paired depot biopsies | Not resolvable from expression data. Two re-analyses now say so |
-| **Is there a somatic driver?** | Paired tissue-vs-blood deep sequencing, ≥500×, n ≈ 50 | Never attempted. Routine technique |
+| **Is OXPHOS up or down?** | **Respirometry** on paired depot biopsies | Not resolvable from expression data. Three re-analyses now say so |
+| **Is there a somatic driver?** | Paired tissue-vs-blood deep sequencing, ≥500×, n ≈ 50 | Never attempted at that depth in paired tissue and blood. [Our scan of public RNA-seq reads](findings/whole-tissue-control.md#5-overgrowth-mutations-nothing-found-and-limited-power-to-find-it) found no common overgrowth mutation but could miss small clones |
 | **Does anything reduce adipose fibrosis?** | **A 3D spheroid assay with hydroxyproline and a viability co-readout** | **Specified, costed, and the subject of §8** |
 | **Is the macrophage phenotype M1 or M2?** | One stage × depot immunophenotyping study | Probably dissolves once stage is specified |
 | **Do ASCs have raised or reduced adipogenic capacity?** | Multi-site protocol standardisation | Three papers, three answers. Protocol heterogeneity, not biology |
 
 ### 7.4 And one conclusion about this repository itself
 
-**A fourth re-analysis of public data is not worth doing.** The last two both came
-back negative. The public molecular footprint of this disease is two usable GEO
-series and one proteomics deposit, and it is close to exhausted. Depot-paired
-expression analysis of lipedema is, on our assessment, finished as a method until
-whole-tissue control data exists. Two rounds, two refutations, with the second
-explaining the first. **That is a useful thing to have established cheaply, and it
-is the reason the next move is a wet-lab pilot rather than more computation.**
+**We said a fourth re-analysis was not worth doing, and we were wrong about why.** We
+believed no whole-tissue control data existed. It did, and the fourth re-analysis
+[used it](findings/whole-tissue-control.md): a third negative for depot expression, this time in matched tissue,
+plus contamination in one public dataset and mismatched controls in another.
+**Depot-paired expression analysis is now finished on the public data that exists**, and that is the
+reason the next move is a wet-lab pilot rather than more computation.
 
 ---
 
@@ -1121,7 +1126,8 @@ rather than typed, is in
 
 - **[GSE274137](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274137)** — paired-depot whole subcutaneous adipose, 9 women with lipedema, pre/post weight loss.
 - **[GSE143448](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143448)** — paired-depot isolated adipocytes, 10 premenopausal women without lipedema. Our notes on its internal subject-numbering inconsistency: [`data-raw/GSE143448-notes.md`](data-raw/GSE143448-notes.md).
-- **[GSE138579](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138579)**, **[GSE193812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193812)** — further lipedema and control depot series.
+- **[GSE138579](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138579)**, **[GSE193812](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193812)** — lipedema microRNA (3 v 3 donors), and paired-depot cultured stem cells from women **without** lipedema, in that order.
+- **[PRJNA940039](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940039)**, **[PRJEB94074](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB94074)**, **[PRJNA946154](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA946154)** — lipedema and control RNA-seq, used and criticised in [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md).
 - **[GSE92742](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742)** and **[GSE70138](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70138)** — LINCS L1000 Level 5, Phases 1 and 2.
 - **[NCT05284266](https://clinicaltrials.gov/study/NCT05284266)** — The National Lipedema Study (Haraldsplass Deaconess Hospital, Norway). Randomised, parallel, n = 220, early vs late liposuction. Active, not recruiting; primary completion estimated October 2026.
 - 93 registered lipedema trials, as a table: [`literature/clinicaltrials-lipedema.csv`](literature/clinicaltrials-lipedema.csv).

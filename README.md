@@ -115,6 +115,10 @@ Full detail, with every caveat, in **[findings/](findings/)**.
   without lipedema the same depot contrast correlates with ours at **r = 0.915**,
   with 90% directional agreement, and GREB1's gradient is *larger* in controls.
   Aromatase is higher in gluteofemoral fat in everyone.
+- **Our claim that no whole-tissue control data existed.** It was public all along
+  (PRJNA940039). Testing it confirmed the retraction above and found **no
+  lipedema-specific gene**. It also showed mouse RNA in that dataset's thigh samples and far more blood in
+  its control samples. → [findings/whole-tissue-control.md](findings/whole-tissue-control.md)
 - **Our residual candidate gene list**, retired as a **cell-composition artefact**:
   30 of 40 candidates track myeloid or proliferation content.
 - **The Morgan 469-gene family list** shows no enrichment in depot-differential
@@ -133,8 +137,9 @@ Full detail, with every caveat, in **[findings/](findings/)**.
 - **Does the affected depot make its own estrogen?** Still plausible, still
   untested. It must be tested on **tissue steroid concentrations against matched
   controls**, not on depot expression — which is what we got wrong.
-- **Is OXPHOS up or down?** Straub says up, Santella says down. **Expression data
-  cannot settle this**; it needs respirometry on paired biopsies.
+- **Is OXPHOS up or down?** Straub says up, Santella says down, but Santella's controls
+  were breast and abdominal fat, and its public reads show OXPHOS *up* when we re-quantify
+  them. **Expression data cannot settle this**; it needs respirometry on paired biopsies.
 - **Can the fibrotic compartment be targeted?** **Not by recognising it.** The
   reproducible leg-versus-abdomen difference is **2.9-fold at most**, and the only
   genes significant in both cohorts are **HOX and zinc-finger transcription

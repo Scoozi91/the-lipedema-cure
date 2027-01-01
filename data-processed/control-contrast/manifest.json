@@ -1,0 +1,15 @@
+{
+  "control_contrast": "1.0.0",
+  "python": "3.13.18",
+  "numpy": "2.6.0",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "inputs_sha256": {
+    "https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/GSE143nnn/GSE143448_raw_counts_GRCh38.p13_NCBI.tsv.gz": "b1201112daf26ce42785007d15edbd0d6397802bc904168ea0b16032ed9455f3",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193812/suppl/GSE193812_countData.ABD.txt.gz": "efbeefc32d16d0c6a1272af0c29093a87d7811f64af21754aef4de5e63fbf533",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193812/suppl/GSE193812_countData.GF.txt.gz": "beaa3c779378cf9d7321252372ee35d0a94c7857db1d1f54ec41444744d0910a",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE274nnn/GSE274137/suppl/GSE274137_LIP_counts.txt.gz": "4354aa26e66944a4c1e012fa18e399fefad390622067a5726caeb799c64d2edf",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306796/suppl/GSE306796_bulk_adipose_matrix.txt.gz": "56568be51df7f5933ac1a06dded0b1c60a2ce5857c9a0103fb3fe539b34ae077",
+    "../data/PRJNA940039_counts.csv.gz": "ddb847ae2d5745a84b7dd492dfc9f38d19917989fbe237aec6b9b6afb9b8d846"
+  }
+}

@@ -23,8 +23,8 @@ tools/control-contrast/run.sh
 ```
 
 That one command installs exact versions of everything, recomputes every output from the public data, compares them with
-the [published copies](../../data-processed/control-contrast/), and recomputes @@NCLAIMS@@ numbers printed in this
-repository's pages. It takes @@TIME@@. It ends with a line for each of the two checks, and exits with an error if anything
+the [published copies](../../data-processed/control-contrast/), and recomputes 126 numbers printed in this
+repository's pages. It takes about a minute on an ordinary computer, plus the downloads. It ends with a line for each of the two checks, and exits with an error if anything
 differs.
 
 On Windows, or anywhere with uv:
@@ -35,7 +35,14 @@ uv run --project tools/control-contrast --locked --no-dev control-contrast repro
 
 ## What it finds in the public data
 
-@@OVERVIEW@@
+| Lipedema arm | Control arm | Women | Genes tested | Agreement with controls, r | Same direction | Genes whose difference passes FDR | Candidates | Checks: fine / problem / could not be done |
+|---|---|---|---|---|---|---|---|---|
+| PRJNA940039 | PRJNA940039 (whole adipose tissue) | 9 v 6 | 19,487 | 0.83 | 93% | 0 | 0 | 12 / 6 / 2 |
+| PRJNA940039 | GSE306796 (whole adipose tissue) | 9 v 8 | 14,244 | 0.74 | 88% | 50 | 0 | 9 / 5 / 6 |
+| GSE274137 | GSE306796 (whole adipose tissue) | 9 v 8 | 14,021 | 0.83 | 92% | 4 | 0 | 11 / 3 / 6 |
+| GSE274137 | PRJNA940039 (whole adipose tissue) | 9 v 6 | 14,297 | 0.72 | 79% | 14 | 0 | 10 / 5 / 5 |
+| GSE274137 | GSE143448 (isolated fat cells) | 9 v 10 | 14,203 | 0.87 | 95% | 1 | 0 | 7 / 6 / 7 |
+| GSE274137 | GSE193812 (cultured adipose stem cells) | 9 v 4 | 14,002 | 0.90 | 95% | 0 | 0 | 6 / 7 / 7 |
 
 "Agreement" is over the genes that differ between leg and abdomen in lipedema: how closely the control women's differences
 follow them, and how many go the same way. **No gene passes in any comparison.** That does not show that lipedema has no
@@ -56,7 +63,13 @@ uv run control-contrast validate mydata.toml          # check a dataset of your 
 ```
 
 ```
-@@GENE@@
+CYP19A1 (GeneID 1588), GSE274137 lipedema v GSE306796 control
+  leg - abdomen, lipedema +1.17 log2  (95% CI +0.92 to +1.41, p = 3.6e-07)
+  leg - abdomen, control  +1.03 log2  (95% CI +0.66 to +1.40, p = 9.9e-05)
+  difference between them +0.14 log2  (95% CI -0.30 to +0.57, p = 0.51)
+    composition-adjusted  +0.12 log2  (95% CI -0.37 to +0.61, p = 0.61)
+  NOT SUPPORTED (in_controls_too)
+  Why: Women in the control arm show a leg-versus-abdomen difference in the same direction (p < 0.05).
 ```
 
 From Python:
@@ -124,7 +137,10 @@ Genes work the same way. Each is `supported`, `not supported`, `undecided` or `n
 never counted as having been cleared:
 
 ```
-@@MISSING@@
+TRPV4 (GeneID 59341), GSE274137 lipedema v GSE143448 control
+  COULD NOT BE CHECKED
+  Why: Too little of it was found in the control samples to compare. The lipedema value is withheld.
+  To settle it: Look it up against another control dataset, or sequence controls more deeply.
 ```
 
 The same holds for a dataset that cannot be used, a comparison that cannot run, a printed number that cannot be
@@ -142,7 +158,8 @@ recomputed, and a claim in text that has no control value.
 In particular:
 
 - **It cannot show that lipedema has no effect.** The one single-study comparison has 9 women with lipedema and 6 without.
-  Its 95% interval for a typical gene is about ±@@HALF@@ log2 wide, so @@FOLD@@-fold differences would often be missed.
+  The 95% interval for a typical gene reaches about 0.46 log2 either side of the estimate, and a search of every gene would
+  usually miss a difference smaller than about 2.2-fold.
   "No candidate" means none was detected.
 - **It cannot know whether the control women were free of lipedema.** Only PRJNA940039 records its controls as controls in a
   lipedema study. The records of GSE306796, GSE143448 and GSE193812 do not say that anyone looked. Lipedema often goes
@@ -183,6 +200,7 @@ Each of these was made, or nearly made, in this repository, and each is now a
 | Mouse liver genes that looked raised in lipedema thigh fat | Recorded contaminants are tested, and have a gate |
 | A dataset whose "leg" samples were abdomen and breast | Registered as unusable, with the reason |
 | Women paired by a numbering that disagreed between files | Pairing by archive accession, then checked with positional genes |
+| More than 600 extra copies of genes, such as HLA-A, counted as if they were separate genes | Reads are counted by NCBI gene number, never by name |
 | Shallow libraries nobody had noticed | Flagged in every report |
 | A gene discussed with no control value | `untestable`, with the value withheld |
 | A claim retracted at the top of a page but left standing in the middle | The `lint` command, tested on those passages |

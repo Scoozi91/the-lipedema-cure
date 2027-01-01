@@ -465,66 +465,66 @@ quote = "Composition correction attenuates it 34% and takes it from *p* = 0.0002
 
 [[claim]]
 key = "PRJNA940039.genes"
-value = 20027
+value = 19487
 decimals = 0
 file = "findings/whole-tissue-control.md"
-quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 20,027 genes | 299 genes at p < 0.01 against 170 expected by relabelling, **p = 0.11**; 0 genes at FDR < 0.05 |"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
 
 [[claim]]
 key = "T1.genes_p01"
-value = 299
+value = 288
 decimals = 0
 file = "findings/whole-tissue-control.md"
-quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 20,027 genes | 299 genes at p < 0.01 against 170 expected by relabelling, **p = 0.11**; 0 genes at FDR < 0.05 |"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
 
 [[claim]]
 key = "T1.null_median"
-value = 170
+value = 166
 decimals = 0
 file = "findings/whole-tissue-control.md"
-quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 20,027 genes | 299 genes at p < 0.01 against 170 expected by relabelling, **p = 0.11**; 0 genes at FDR < 0.05 |"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
 
 [[claim]]
 key = "T1.p"
-value = 0.11
+value = 0.12
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 20,027 genes | 299 genes at p < 0.01 against 170 expected by relabelling, **p = 0.11**; 0 genes at FDR < 0.05 |"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
 
 [[claim]]
 key = "T1.fdr05"
 value = 0
 decimals = 0
 file = "findings/whole-tissue-control.md"
-quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 20,027 genes | 299 genes at p < 0.01 against 170 expected by relabelling, **p = 0.11**; 0 genes at FDR < 0.05 |"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
 
 [[claim]]
 key = "T3.r_control"
-value = 0.72
+value = 0.73
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "Control women reproduce the GSE274137 depot effect at **r = 0.72**; lipedema women, resampled to the same n, at 0.65 (0.59–0.70)"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
 
 [[claim]]
 key = "T3.r_lipedema"
 value = 0.65
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "Control women reproduce the GSE274137 depot effect at **r = 0.72**; lipedema women, resampled to the same n, at 0.65 (0.59–0.70)"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
 
 [[claim]]
 key = "T3.r_lipedema_low"
 value = 0.59
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "Control women reproduce the GSE274137 depot effect at **r = 0.72**; lipedema women, resampled to the same n, at 0.65 (0.59–0.70)"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
 
 [[claim]]
 key = "T3.r_lipedema_high"
-value = 0.70
+value = 0.71
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "Control women reproduce the GSE274137 depot effect at **r = 0.72**; lipedema women, resampled to the same n, at 0.65 (0.59–0.70)"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
 
 [[claim]]
 key = "GSE143448.without_LIP-12.r"
@@ -545,105 +545,105 @@ key = "T4.CYP19A1.lipedema"
 value = 0.56
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.05 to +0.31) |"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
 
 [[claim]]
 key = "T4.CYP19A1.control"
 value = 0.93
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.05 to +0.31) |"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
 
 [[claim]]
 key = "T4.CYP19A1.difference"
 value = -0.37
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.05 to +0.31) |"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
 
 [[claim]]
 key = "T4.CYP19A1.low"
-value = -1.05
+value = -1.04
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.05 to +0.31) |"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
 
 [[claim]]
 key = "T4.CYP19A1.high"
 value = 0.31
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.05 to +0.31) |"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
 
 [[claim]]
 key = "T4.GREB1.lipedema"
-value = 1.29
+value = 1.28
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| GREB1 | +1.29 | **+1.25** | +0.04 (−0.68 to +0.76) |"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
 
 [[claim]]
 key = "T4.GREB1.control"
 value = 1.25
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| GREB1 | +1.29 | **+1.25** | +0.04 (−0.68 to +0.76) |"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
 
 [[claim]]
 key = "T4.GREB1.difference"
-value = 0.04
+value = 0.03
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| GREB1 | +1.29 | **+1.25** | +0.04 (−0.68 to +0.76) |"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
 
 [[claim]]
 key = "T4.GREB1.low"
 value = -0.68
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| GREB1 | +1.29 | **+1.25** | +0.04 (−0.68 to +0.76) |"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
 
 [[claim]]
 key = "T4.GREB1.high"
-value = 0.76
+value = 0.75
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| GREB1 | +1.29 | **+1.25** | +0.04 (−0.68 to +0.76) |"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
 
 [[claim]]
 key = "T4.CACNA2D1.lipedema"
 value = 1.45
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.25 to +0.98) |"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
 
 [[claim]]
 key = "T4.CACNA2D1.control"
 value = 1.08
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.25 to +0.98) |"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
 
 [[claim]]
 key = "T4.CACNA2D1.difference"
 value = 0.37
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.25 to +0.98) |"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
 
 [[claim]]
 key = "T4.CACNA2D1.low"
-value = -0.25
+value = -0.24
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.25 to +0.98) |"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
 
 [[claim]]
 key = "T4.CACNA2D1.high"
-value = 0.98
+value = 0.97
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.25 to +0.98) |"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
 
 [[claim]]
 key = "T4.PIK3CG.lipedema"
@@ -685,175 +685,175 @@ key = "T4.VEGFC.lipedema"
 value = -0.35
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.29 to +0.57) |"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
 
 [[claim]]
 key = "T4.VEGFC.control"
 value = -0.49
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.29 to +0.57) |"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
 
 [[claim]]
 key = "T4.VEGFC.difference"
 value = 0.14
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.29 to +0.57) |"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
 
 [[claim]]
 key = "T4.VEGFC.low"
-value = -0.29
+value = -0.28
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.29 to +0.57) |"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
 
 [[claim]]
 key = "T4.VEGFC.high"
 value = 0.57
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.29 to +0.57) |"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
 
 [[claim]]
 key = "T4.HPSE.lipedema"
-value = 0.25
+value = 0.26
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HPSE | +0.25 | +0.29 | −0.04 (−0.59 to +0.51) |"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
 
 [[claim]]
 key = "T4.HPSE.control"
-value = 0.29
+value = 0.30
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HPSE | +0.25 | +0.29 | −0.04 (−0.59 to +0.51) |"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
 
 [[claim]]
 key = "T4.HPSE.difference"
-value = -0.04
+value = -0.03
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HPSE | +0.25 | +0.29 | −0.04 (−0.59 to +0.51) |"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
 
 [[claim]]
 key = "T4.HPSE.low"
-value = -0.59
+value = -0.58
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HPSE | +0.25 | +0.29 | −0.04 (−0.59 to +0.51) |"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
 
 [[claim]]
 key = "T4.HPSE.high"
-value = 0.51
+value = 0.52
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HPSE | +0.25 | +0.29 | −0.04 (−0.59 to +0.51) |"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
 
 [[claim]]
 key = "T4.HAS2.lipedema"
 value = 0.06
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HAS2 | +0.06 | −0.32 | +0.38 (−0.39 to +1.15) |"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
 
 [[claim]]
 key = "T4.HAS2.control"
-value = -0.32
+value = -0.31
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HAS2 | +0.06 | −0.32 | +0.38 (−0.39 to +1.15) |"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
 
 [[claim]]
 key = "T4.HAS2.difference"
-value = 0.38
+value = 0.37
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HAS2 | +0.06 | −0.32 | +0.38 (−0.39 to +1.15) |"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
 
 [[claim]]
 key = "T4.HAS2.low"
 value = -0.39
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HAS2 | +0.06 | −0.32 | +0.38 (−0.39 to +1.15) |"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
 
 [[claim]]
 key = "T4.HAS2.high"
-value = 1.15
+value = 1.14
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HAS2 | +0.06 | −0.32 | +0.38 (−0.39 to +1.15) |"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
 
 [[claim]]
 key = "T4.HS3ST2.lipedema"
 value = -0.40
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HS3ST2 | −0.40 | −0.02 | −0.38 (−1.23 to +0.47) |"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
 
 [[claim]]
 key = "T4.HS3ST2.control"
 value = -0.02
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HS3ST2 | −0.40 | −0.02 | −0.38 (−1.23 to +0.47) |"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
 
 [[claim]]
 key = "T4.HS3ST2.difference"
-value = -0.38
+value = -0.39
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HS3ST2 | −0.40 | −0.02 | −0.38 (−1.23 to +0.47) |"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
 
 [[claim]]
 key = "T4.HS3ST2.low"
 value = -1.23
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HS3ST2 | −0.40 | −0.02 | −0.38 (−1.23 to +0.47) |"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
 
 [[claim]]
 key = "T4.HS3ST2.high"
-value = 0.47
+value = 0.46
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| HS3ST2 | −0.40 | −0.02 | −0.38 (−1.23 to +0.47) |"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
 
 [[claim]]
 key = "T4.PRG4.lipedema"
 value = 0.26
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.40 to +2.02) |"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
 
 [[claim]]
 key = "T4.PRG4.control"
 value = -0.55
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.40 to +2.02) |"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
 
 [[claim]]
 key = "T4.PRG4.difference"
 value = 0.81
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.40 to +2.02) |"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
 
 [[claim]]
 key = "T4.PRG4.low"
-value = -0.40
+value = -0.39
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.40 to +2.02) |"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
 
 [[claim]]
 key = "T4.PRG4.high"
-value = 2.02
+value = 2.01
 decimals = 2
 file = "findings/whole-tissue-control.md"
-quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.40 to +2.02) |"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
 
 [[claim]]
 key = "blood.leg.fold"

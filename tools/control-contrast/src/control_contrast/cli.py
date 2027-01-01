@@ -107,8 +107,10 @@ def _reproduce(args) -> int:
             print(gap)
         print(f"Comparisons: {len(results)} of {len(COMPARISONS)} ran, {len(gaps)} could not be run.")
         good = _print_claims(table, False) and not gaps
-        if args.check:
-            folder = Path(args.check)
+        folder = Path(args.check) if args.check else None
+        if folder and folder.resolve() == out.resolve():
+            print("Published outputs: not compared, because this run has just replaced them.")
+        elif folder:
             problems = report.differences(out, folder) if folder.is_dir() else []
             if not folder.is_dir():
                 print(Check("Published outputs", "not_checked", f"{folder} does not exist.", "Give the folder that holds them."))

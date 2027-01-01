@@ -15,3 +15,13 @@ knowledge-base/11-open-questions-and-gaps.md	CD163	States the published M1-versu
 knowledge-base/12-cure-strategy.md	AKR1C1	A target-table row on the variant hypothesis; makes no depot claim.
 methods/whole-tissue-control/PRESPECIFIED.md	HOXA5	Used as a label check for which depot a sample came from; expected in all women.
 methods/whole-tissue-control/PRESPECIFIED.md	HOXC10	Used as a label check for which depot a sample came from; expected in all women.
+SYNTHESIS.md	COL1A1	States what a drug did to cultured cells; not a depot measurement.
+findings/drug-repurposing.md	COL1A1	States what a drug did to cultured cells; not a depot measurement.
+findings/drug-repurposing.md	ROCK1	Names GSK-429286A's target in the LINCS compound table; not a depot measurement.
+knowledge-base/03-pathophysiology.md	CLDN11	Reports Cifarelli 2025's lipedema-versus-control comparison, which has its own controls.
+knowledge-base/09-treatments.md	TTL	Tumescent liposuction technique, not the gene TTL.
+knowledge-base/12-cure-strategy.md	AKR1C2	A target-table row on the variant hypothesis; makes no depot claim.
+knowledge-base/16-models-to-build-or-adopt.md	GPT	The language model GPT-4, not the gene GPT.
+knowledge-base/17-what-the-experiment-costs.md	MSC	Mesenchymal stem cells in a price list, not the gene MSC.
+proposed-experiments/02-reanalysis-and-measurement.md	COL1A1	Listed among genes that did not differ; claims no depot effect.
+proposed-experiments/02-reanalysis-and-measurement.md	LOX	Listed among genes that did not differ; claims no depot effect.

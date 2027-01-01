@@ -38,6 +38,8 @@ each comes from. `manifest.json` records the package versions and the sha256 of 
 - **The verdict is the result**, not the smallest p-value in the row. [What each one means](../../tools/control-contrast/docs/METHODS.md#verdicts).
 - **These tables and the older pages can differ slightly** for the same gene and dataset. The package uses one method
   throughout (TMM normalisation, moderated t-test, genes matched by GeneID); the earlier analyses each used their own. No
-  conclusion differs.
+  conclusion differs. The largest change among the genes we have discussed is
+  PIK3CG in the control women of GSE143448: +0.27 (p = 0.14) before, +0.45 (p = 0.002) here. That
+  makes the case against it stronger.
 - Numbers are rounded to five significant digits. A rerun counts as reproducing them when every value agrees to one part in
   a thousand.

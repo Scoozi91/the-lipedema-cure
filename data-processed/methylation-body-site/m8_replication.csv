@@ -1,5 +1,5 @@
 contrast,genes,published_up,agreement,null_mean,p
-case_control_thigh_log2FC,76,49,0.7237,0.5013,0.0001
-case_control_thigh_adj_log2FC,76,49,0.5789,0.4979,0.0947
-PRJEB94074_log2FC,73,47,1.0,0.5177,0.0001
-depot_control_log2FC,76,49,0.7632,0.5016,0.0001
+case_control_thigh_log2FC,76,49,0.7237,0.5009,0.0001
+case_control_thigh_adj_log2FC,76,49,0.5263,0.4986,0.3603
+PRJEB94074_log2FC,73,47,1.0,0.5176,0.0001
+depot_control_log2FC,76,49,0.7632,0.5018,0.0001

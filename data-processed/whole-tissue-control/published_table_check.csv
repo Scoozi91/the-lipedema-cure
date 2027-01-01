@@ -1,6 +1,6 @@
 genes,listed,higher_in_lipedema,lower_in_lipedema,mean_published_log2FC,also_in_our_table,same_direction_as_ours,r_with_ours
-all listed genes,933,668,265,0.483,849,845,0.933
-OXPHOS,49,49,0,1.017,48,48,0.808
+all listed genes,933,668,265,0.483,849,847,0.935
+OXPHOS,49,49,0,1.017,48,48,0.829
 AKT1,1,1,0,0.765,1,1,
 TCA,7,7,0,0.904,7,7,0.945
-beta-oxidation,4,4,0,0.852,4,4,0.738
+beta-oxidation,4,4,0,0.852,4,4,0.737

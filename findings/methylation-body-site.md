@@ -91,11 +91,11 @@ thigh fat:
 | Tissue | Same direction as published | Expected by relabelling women | p |
 |---|---|---|---|
 | Thigh, 13 v 7 | 55 of 76 (72%) | 50% | 0.13 |
-| Thigh, adjusted for cell mix | 44 of 76 (58%) | 50% | 0.35 |
-| Spared abdomen, 10 v 6 | 60 of 76 (79%) | 50% | 0.10 |
-| Spared abdomen, adjusted | 59 of 76 (78%) | 50% | 0.04 |
+| Thigh, adjusted for cell mix | 40 of 76 (53%) | 50% | 0.47 |
+| Spared abdomen, 10 v 6 | 61 of 76 (80%) | 50% | 0.08 |
+| Spared abdomen, adjusted | 60 of 76 (79%) | 50% | 0.03 |
 
-Agreement is no better in the affected thigh than in the spared abdomen. One p-value of 0.04 in four tests is not
+Agreement is no better in the affected thigh than in the spared abdomen. One p-value of 0.03 in four tests is not
 evidence of a disease signal. A simpler test against random genes gave p = 0.0001 for thigh, which is
 misleading because genes rise and fall together. That cohort also has [known quality
 problems](whole-tissue-control.md#3-two-quality-problems-in-prjna940039).

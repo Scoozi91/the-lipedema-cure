@@ -372,6 +372,6 @@ transcriptomes from women without lipedema.** GSE193812 is cultured stem cells a
 whole-tissue control cohort is still the missing piece.
 
 > **Corrected 1 January 2027.** That cohort was already public, in PRJNA940039. In matched whole
-> tissue, control women reproduce this depot effect at r = 0.72 and the glycosaminoglycan genes of
+> tissue, control women reproduce this depot effect at r = 0.73 and the glycosaminoglycan genes of
 > §4 show no lipedema-specific gradient. **The retraction stands**
 > ([results](whole-tissue-control.md)).

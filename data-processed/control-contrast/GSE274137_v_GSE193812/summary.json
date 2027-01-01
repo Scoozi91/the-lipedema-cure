@@ -1,0 +1,73 @@
+{
+  "comparison": "GSE274137 lipedema v GSE193812 control",
+  "design": "two studies",
+  "lipedema": {
+    "dataset": "GSE274137",
+    "women": 9,
+    "material": "whole adipose tissue",
+    "leg_site": "femoral",
+    "caveats": [
+      "No control women. Used alone, it measures normal anatomy.",
+      "Samples taken before weight loss only. The after-weight-loss samples are listed in GEO and not used.",
+      "LIP-12's abdominal library is shallow (3.9 million counts)."
+    ]
+  },
+  "control": {
+    "dataset": "GSE193812",
+    "women": 4,
+    "material": "cultured adipose stem cells",
+    "leg_site": "gluteofemoral",
+    "caveats": [
+      "Cells grown in culture, not tissue.",
+      "Four women, all apple-shaped. They are controls for polycystic ovary syndrome; the record does not say whether anyone was examined for lipedema.",
+      "The four women with polycystic ovary syndrome are not used."
+    ],
+    "basis": "not_recorded",
+    "basis_text": "lipedema status is not recorded in the public record"
+  },
+  "excluded": [],
+  "settings": {
+    "fdr": 0.05,
+    "p": 0.05,
+    "min_cpm": 1.0,
+    "min_pairs": 3,
+    "min_control_libraries": 3,
+    "max_relabellings": 10000
+  },
+  "genes_tested": 14002,
+  "genes_untestable": 1046,
+  "genes_fdr": {
+    "lipedema": 1298,
+    "control": 1,
+    "difference": 0,
+    "difference_adjusted": 0
+  },
+  "answers": {
+    "supported": 0,
+    "not_supported": 11161,
+    "undecided": 2841,
+    "not_checked": 1046
+  },
+  "verdicts": {
+    "candidate": 0,
+    "differs_but_gated": 0,
+    "in_controls_too": 1048,
+    "not_established": 2557,
+    "no_difference_detected": 10397
+  },
+  "agreement_over_lipedema_significant_genes": {
+    "genes": 1298,
+    "r": 0.9005895459819996,
+    "same_direction": 0.9468412942989214
+  },
+  "median_half_width_of_difference_ci": 0.29858623277324625,
+  "label_failures": [
+    "R4"
+  ],
+  "checks": {
+    "ok": 6,
+    "problem": 7,
+    "not_checked": 7
+  },
+  "complete": false
+}

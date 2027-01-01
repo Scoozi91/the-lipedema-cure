@@ -49,6 +49,13 @@ hotspots and not quantified.
 Used here: kallisto 0.52.0, sra-tools 3.4.1, Python with numpy 2.5.3, pandas 3.0.5, scipy 1.18.1.
 Reads come from the Sequence Read Archive's public Amazon mirror.
 
+## Correction, 1 January 2027
+
+`gene_counts` in `common.py` used to add up reads by the gene name in RefSeq's annotation. RefSeq gives copies of a gene on alternate
+assemblies their own names (`B2M_1`, `HLA-A_3`), so one gene's reads were split between several rows. It now adds them up by
+NCBI GeneID. Genes tested went from 20,027 to 19,487, all tables were regenerated, and no verdict changed.
+[`tools/control-contrast`](../../tools/control-contrast/) found this when it recomputed the page's numbers.
+
 ## Checks on the code
 
 - **Statistics against the reference R packages.** `tmm` and `moderated_t` were compared with

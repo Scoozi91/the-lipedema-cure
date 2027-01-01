@@ -26,17 +26,27 @@ def samples(project):
 
 
 def gene_counts(runs):
-    """kallisto est_counts summed to NCBI Gene symbols (genes x runs)."""
-    t2g = {}
+    """kallisto est_counts summed to genes (genes x runs).
+
+    Summed by GeneID, not by the GTF's gene name: RefSeq names the extra copies of a gene on
+    alternate chromosome assemblies B2M_1, HLA-A_3 and so on. Counting those as separate genes
+    splits the reads of one gene, which this function did until 1 January 2027 (SYNTHESIS C-21).
+    Rounded to whole reads, as tools/control-contrast does: kallisto's tiny fractions of a read
+    otherwise count as expression in the TMM step.
+    """
+    gene, names = {}, {}
     with open(os.path.join(WORK, 'ref', 't2g.tsv')) as fh:
-        for t, g, _ in csv.reader(fh, delimiter='\t'):
-            t2g[t] = g
+        for t, name, i in csv.reader(fh, delimiter='\t'):
+            gene[t] = i
+            names.setdefault(i, set()).add(name)
+    symbol = {i: min(n, key=len) for i, n in names.items()}
+    assert len(set(symbol.values())) == len(symbol), 'two genes share a name'
     cols = {}
     for r in runs:
         a = pd.read_csv(os.path.join(WORK, 'q', r, 'abundance.tsv'), sep='\t',
                         usecols=['target_id', 'est_counts'])
-        cols[r] = a.groupby(a['target_id'].map(t2g))['est_counts'].sum()
-    return pd.DataFrame(cols).fillna(0.0)
+        cols[r] = a.groupby(a['target_id'].map(gene))['est_counts'].sum()
+    return pd.DataFrame(cols).fillna(0.0).round().rename(index=symbol)
 
 
 def tmm(counts, logratio=0.3, asum=0.05, acut=-1e10):

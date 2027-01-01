@@ -1,6 +1,6 @@
 # Processed data
 
-Every derived table produced by [`methods/`](../methods/). Regenerate any of it by
+Every derived table produced by [`methods/`](../methods/) and [`tools/`](../tools/control-contrast/). Regenerate any of it by
 running the corresponding script; nothing here is hand-edited.
 
 | Directory | Contents | Produced by |
@@ -10,6 +10,7 @@ running the corresponding script; nothing here is hand-edited.
 | [`composition-test/`](composition-test/) | Correlations between each candidate gene and cell-composition markers — the table that retired the candidate list | [`methods/composition-test`](../methods/composition-test/) |
 | [`methylation-body-site/`](methylation-body-site/) | Each published Santella 2026 site beside the normal gluteal-minus-abdominal difference, AKT1 values in five sets of fat samples, and the cell-mix and replication tests | [`methods/methylation-body-site`](../methods/methylation-body-site/) |
 | [`whole-tissue-control/`](whole-tissue-control/) | Sample sheet, full gene table, pre-specified test results, follow-ups, and per-library blood and mouse-read levels for PRJNA940039 and PRJEB94074 | [`methods/whole-tissue-control`](../methods/whole-tissue-control/) |
+| [`control-contrast/`](control-contrast/) | Every gene in six comparisons of lipedema with control women, each with its control value beside it, a verdict, sample checks and a one-page report | [`tools/control-contrast`](../tools/control-contrast/) |
 | [`morgan-cross/`](morgan-cross/) | The Morgan 469 family genes with their depot-differential statistics | [`methods/morgan-cross`](../methods/morgan-cross/) |
 | [`metabolic-model/`](metabolic-model/) | Reaction content, fluxes, subsystem summaries and the prediction audit, for both the superseded E-Flux model and the no-floor reconstruction | [`methods/metabolic-model`](../methods/metabolic-model/) |
 | [`repurposing/`](repurposing/) | Every compound × phenotype score, per-signature detail, and the shortlist annotated with trial counts | [`methods/repurposing`](../methods/repurposing/) |

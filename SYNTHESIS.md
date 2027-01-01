@@ -358,7 +358,9 @@ in every Markdown file in the repository and flags any passage that claims a
 depot effect which moves the same way in the ten control women without saying so.
 It exits non-zero, so it can gate a commit. It was written because twice a
 retracted result had been left reading as live in the middle of a document, with
-the retraction recorded only at the top of the file.
+the retraction recorded only at the top of the file. **[C‑20]** The comparison itself is now a tested package,
+[`tools/control-contrast/`](tools/control-contrast/), which will not report a depot difference in lipedema without the
+same difference in control women beside it.
 
 ---
 
@@ -553,13 +555,13 @@ depot effect (log2 fold-change units):
 | Gene | Lipedema | Control | Interaction | Verdict |
 |---|---|---|---|---|
 | **CYP19A1** (aromatase) | +1.13 | **+0.68 (*p* = 0.004)** | +0.45 | **Depot biology.** Significantly raised in gluteofemoral fat in controls too |
-| **GREB1** (estrogen output readout) | +0.78 | **+1.24 (*p* = 0.002)** | **−0.45** | **Worse than dead.** The gradient is *larger* in controls |
+| **GREB1** (estrogen output readout) | +0.78 | **+1.23 (*p* = 0.002)** | **−0.45** | **Worse than dead.** The gradient is *larger* in controls |
 | ESR1 | −0.43 | −0.25 | −0.18 | Depot biology |
-| **AKR1C1** | +0.29 | +0.26 | **+0.03** | Identical to controls |
-| **AKR1C2** | +0.23 | +0.23 | **+0.00** | Identical to controls |
+| **AKR1C1** | +0.29 | +0.26 | **+0.03** | Nearly identical to controls |
+| **AKR1C2** | +0.23 | +0.23 | **+0.00** | The same in controls |
 | **PIK3CG** | +0.40 | +0.27 (*p* = 0.136) | +0.13 | **Not supported.** Weak and in line with controls |
-| **VEGFC** | −0.66 | **−0.72 (*p* = 0.005)** | +0.05 | Identical to controls |
-| FLT4 | −0.50 | −0.52 (*p* = 0.070) | +0.02 | Identical to controls |
+| **VEGFC** | −0.66 | **−0.72 (*p* = 0.005)** | +0.05 | Nearly identical to controls |
+| FLT4 | −0.50 | −0.52 (*p* = 0.070) | +0.02 | Nearly identical to controls |
 | ANGPTL8 | +1.65 | **+0.84 (*p* = 0.004)** | +0.81 | Does not survive — significant in controls too |
 | COL5A1 | +0.28 | +0.09 | +0.19 | Too small to matter |
 | CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 | negative | Larger in controls — but see the composition caveat below; not comparable |

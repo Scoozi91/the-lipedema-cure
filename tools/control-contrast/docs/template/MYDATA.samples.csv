@@ -1,0 +1,13 @@
+library,subject,arm,depot
+S01,W1,lipedema,abdomen
+S02,W1,lipedema,leg
+S03,W2,lipedema,abdomen
+S04,W2,lipedema,leg
+S05,W3,lipedema,abdomen
+S06,W3,lipedema,leg
+S07,W4,control,abdomen
+S08,W4,control,leg
+S09,W5,control,abdomen
+S10,W5,control,leg
+S11,W6,control,abdomen
+S12,W6,control,leg

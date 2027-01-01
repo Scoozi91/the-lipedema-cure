@@ -26,7 +26,7 @@ export WORK=$PWD/work RAW_DIR=$PWD/raw
 M=methods/whole-tissue-control
 bash data-raw/fetch_geo.sh                       # GSE274137 and the gene annotation
 python3 -I methods/depot-paired/annotate.py      # raw/ens2sym.tsv
-# raw/ref/emont_sat_pseudobulk_cpm.csv: see methods/depot-paired/build_celltype_reference.py
+# raw/ref/emont_sat_pseudobulk_cpm.csv: see methods/depot-surfaceome/build_reference.py
 
 mkdir -p $WORK/ref $WORK/mouse; gcc -O2 -o $WORK/kmer_scan $M/kmer_scan.c
 # From https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/

@@ -59,6 +59,15 @@ unmodified. Cite the original articles, not this repository.
   accession using the scripts in `data-raw/`, so the version of record stays the
   version of record.
 
+- `tools/control-contrast/src/control_contrast/data/` holds three tables derived
+  from public data. Cite the sources as well as this repository:
+  - `adipose_reference.csv.gz`: mean expression of 14 cell types, computed from
+    GSE176171 (Emont MP, et al. *Nature* 2022, PMID 35296864).
+  - `PRJNA940039_counts.csv.gz`: gene counts computed from the public reads of
+    PRJNA940039 (Straub et al. *Metabolism* 2025, PMID 40097137).
+  - `gene_map.csv.gz`: gene identifiers and names from NCBI Gene, on whose use
+    NCBI places no restrictions of its own.
+
 - Human-GEM (Robinson et al., *Sci Signal* 2020) is not included; it is fetched
   from its own repository under its own licence (CC BY 4.0).
 

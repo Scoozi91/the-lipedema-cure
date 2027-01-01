@@ -143,7 +143,7 @@ lipedema"*.
 > it moves the same way in women without lipedema: aromatase (CYP19A1) is
 > significantly raised in gluteofemoral fat in the ten control women too
 > (+0.68, p = 0.004), and the estrogen-response gene GREB1 has a *larger* gradient
-> in controls (+1.24) than in lipedema (+0.78). The numbers below are a
+> in controls (+1.23) than in lipedema (+0.78). The numbers below are a
 > description of normal leg-fat biology, not of lipedema. See
 > [the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no).
 > The intracrine-estrogen hypothesis itself is untouched — it is still plausible
@@ -276,8 +276,8 @@ designing the experiment.
 ## 5. The lymphatic/VEGF-C axis, replicated
 
 > 🛑 **Retracted as a lipedema finding.** The control women give VEGFC −0.72
-> (p = 0.005) against −0.66 here and FLT4 −0.52 against −0.50 — identical to two
-> decimal places, with LYVE1 +0.43 and PDPN +0.41 also up in them
+> (p = 0.005) against −0.66 here and FLT4 −0.52 against −0.50 — nearly
+> identical, with LYVE1 +0.43 and PDPN +0.41 also up in them
 > ([the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
 > Lower tissue VEGF-C with more lymphatic endothelium is normal gluteofemoral fat.
 > It does not sharpen the serum-versus-tissue VEGF-C contradiction, because the
@@ -313,8 +313,8 @@ loss-of-function variant hypothesis in
 transcriptionally active and depot-differential, which makes independent replication more worth
 doing, not less.
 
-> 🛑 **The depot-differential part is retracted.** The control women match to two
-> decimal places: AKR1C1 +0.26 against +0.29, AKR1C2 +0.23 against +0.23,
+> 🛑 **The depot-differential part is retracted.** The control women match to
+> within 0.03 log2: AKR1C1 +0.26 against +0.29, AKR1C2 +0.23 against +0.23,
 > AKR1C3 +0.23 against +0.20
 > ([the control tests](control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no)).
 > The locus is depot-differential in any woman, so this says nothing either way

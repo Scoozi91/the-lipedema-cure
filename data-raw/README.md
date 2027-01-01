@@ -21,6 +21,7 @@ bash data-raw/fetch_lincs.sh lincs    # ~25 GB — only for methods/repurposing
 | **PRJNA946154** | Cultured adipose stem cells, lipedema v control, RNA-seq | 3 v 3 | Overgrowth hotspot scan only; too small for expression |
 | **GSE143448** | **Control.** Paired abdominal + gluteofemoral **isolated adipocytes**, premenopausal women without lipedema | 10 women | The comparison that refuted our headline finding. See [GSE143448-notes.md](GSE143448-notes.md) **before using** |
 | **GSE193812** | **Control.** Paired abdominal + gluteofemoral adipose-derived **stem cells**, no lipedema | 4 | The first control test |
+| **GSE306796** | **Control.** Whole subcutaneous adipose, abdomen and anterior thigh, RNA-seq, from adults described as healthy. Found on 1 January 2027; no linked paper yet. Men and gluteal samples in the series are not used | 8 women with both sites | Second whole-tissue control set, in [`tools/control-contrast`](../tools/control-contrast/) |
 | **GSE176171** | **Reference.** Human adipose single-cell atlas (Emont *Nature* 2022). Only the **subcutaneous** cells are used: 57,599 of the 86,064 the metadata labels SAT appear in the published barcode matrix | 14 cell types | Cell-type reference for the composition correction. **Streamed, never stored** — `methods/depot-surfaceome/build_reference.py` fetches its own sidecar files and pipes the 738 MB matrix through gunzip |
 | **GSE92742** | LINCS L1000 Phase 1 — 473,647 signatures. Contains the **ASC** (adipose stem cell) and **THP1** panels | — | Drug repurposing |
 | **GSE70138** | LINCS L1000 Phase 2 — 118,050 signatures. Contains the **HUVEC** panel | — | Drug repurposing |
@@ -39,6 +40,11 @@ did not cover ArrayExpress array data, where E-MTAB-15365 was found on 1 January
 > lipedema RNA-seq dataset in existence, and listed four accessions as the entire public
 > record. PRJNA940039 is a second paired dataset, **with control women**, and three
 > further deposits had been missed.
+
+> **What "without lipedema" means here.** Only PRJNA940039 records its control women as controls in a lipedema
+> study. The public records of GSE143448, GSE193812 and GSE306796 describe women recruited for other reasons and do
+> not say whether anyone was examined for lipedema. Lipedema is often undiagnosed, so one or more of them may have
+> had it. That would make lipedema and control women look more alike than they are. *(Added 1 January 2027.)*
 
 The RNA-seq reads for the three sequencing projects are fetched and processed by
 [`methods/whole-tissue-control/quantify.sh`](../methods/whole-tissue-control/quantify.sh),

@@ -1,0 +1,18 @@
+# Copy this file and MYDATA.samples.csv, rename both, and fill them in.
+# Every field is explained in docs/ADDING-A-DATASET.md.
+id = "MYDATA"
+title = "What was sampled, from whom"
+citation = "Author A et al., Journal year. PMID"
+url = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE000000"
+material = "whole_tissue"          # or isolated_adipocytes, cultured_stem_cells
+leg_site = "thigh"                 # the words the source uses
+control_basis = "diagnosis"        # or not_recorded, none
+gene_id = "ensembl"                # or entrez, symbol
+samples = "MYDATA.samples.csv"
+covariates = []                    # extra numeric columns of the sample sheet that measure contamination
+caveats = [
+  "Anything a reader must know before believing a number from this dataset.",
+]
+
+[[file]]
+path = "MYDATA.counts.csv.gz"      # genes in rows, one column per library. Or url = "https://..." with sha256 = "..."

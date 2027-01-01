@@ -225,8 +225,8 @@ controls.** Against ten women without lipedema the control depot contrast
 correlates with ours at **r = 0.915** with 90% directional agreement; aromatase is
 significantly raised in gluteofemoral fat **in control women too** (+0.68,
 p = 0.004); and **GREB1, the estrogen-response readout, has a *larger* gradient in
-controls (+1.24) than in lipedema (+0.78)** — which points mildly the wrong way.
-AKR1C1 and AKR1C2 match controls to two decimal places.
+controls (+1.23) than in lipedema (+0.78)** — which points mildly the wrong way.
+AKR1C1 and AKR1C2 match controls to within 0.03 log2.
 [Full write-up](../findings/control-tests-and-retractions.md#1-does-the-lipedema-depot-effect-survive-a-real-control-cohort-no).
 
 **Aromatase is higher in gluteofemoral fat in everyone.** What that kills is our

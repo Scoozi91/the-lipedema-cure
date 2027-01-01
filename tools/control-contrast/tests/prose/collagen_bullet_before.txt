@@ -1,0 +1,27 @@
+### 3.2 Collagen and fibrosis — no bridge exists yet
+
+Interstitial collagen accumulates in the thigh and not the abdomen of the same
+patient (Kruppa P et al., *Front Immunol* 2023, PMID 37575263), and
+stage-dependent fibrosis is one of the few things the 2026 reviews agree on
+(Gohlke S, Schulz TJ et al., *Front Cell Dev Biol* 2026,
+doi:10.3389/fcell.2026.1893552, PMID 42889398).
+
+**No conservative-therapy study in lipedema has ever measured it.** Not collagen,
+not elastography, not biopsy, not stiffness. The nearest evidence in either
+direction:
+
+- **For:** compression bandaging reduced *tissue stiffness* (SkinFibroMeter) with
+  Cohen's d = 1.27 in lower-limb lymphedema, with or without MLD (PMID 42700942).
+  Wrong disease; a device reading, not histology.
+- **For:** long-term exercisers have **lower Col6a and fewer macrophages** in
+  abdominal SAT (PMID 39256590). Wrong depot, cross-sectional, not lipedema.
+- **For, in principle:** cyclic mechanical compression reduces fibrosis in
+  injured mouse muscle (PMID 26811474). Wrong tissue, wrong species, implanted
+  actuator.
+- **Against:** in the paired-depot transcriptome, **no collagen gene, no lysyl
+  oxidase and no hyaluronan synthase is up in the affected depot at FDR < 0.05**,
+  and COL8A1 is lower
+  ([targeting-the-fibrotic-matrix](targeting-the-fibrotic-matrix.md)). The matrix
+  phenotype is not an active biosynthetic programme at the time of biopsy, which
+  is also a reason a short course of any therapy might not change it.
+

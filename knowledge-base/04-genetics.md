@@ -126,6 +126,8 @@ Reasons to take this seriously:
   *AKT1* mutation causes Proteus syndrome, a mosaic overgrowth disorder. **Weakened 1 January 2027:** that
   study compared limb fat with breast and abdominal fat, and AKT1 expression is not raised in the one
   cohort with matched sites ([details](../findings/whole-tissue-control.md#4-the-oxphos-contradiction-is-not-what-we-thought)).
+  At the AKT1 sites themselves, lipedema reads close to ordinary fat and the study's controls are the
+  unusual group ([details](../findings/methylation-body-site.md#2-akt1-the-controls-stand-out)). We no longer count it as support.
 - **Depot specificity** (thigh diseased, abdomen spared in the same patient) is exactly what
   somatic mosaicism predicts and what germline models struggle to explain.
 - The negative family study (Morgan 2024) is consistent with inherited *susceptibility* plus a

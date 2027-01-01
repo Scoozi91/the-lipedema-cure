@@ -1,0 +1,19 @@
+test,measure,value,note
+M5,AKT1 cg11916669 adipocyte,0.0607,0.06 0.08 0.05
+M5,AKT1 cg11916669 endothelial,0.01517,0.00 0.05 0.00
+M5,AKT1 cg11916669 stromal,0.0582,0.09 0.09 0.00
+M5,AKT1 cg11916669 immune,0.252,0.00 0.60 0.17 0.24
+M5,AKT1 cg18071894 adipocyte,0.04967,0.03 0.08 0.05
+M5,AKT1 cg18071894 endothelial,0.0098,0.00 0.00 0.03
+M5,AKT1 cg18071894 stromal,0.03873,0.02 0.03 0.07
+M5,AKT1 cg18071894 immune,0.1998,0.00 0.42 0.15 0.23
+M5b,published sites with atlas values,1483,
+M5b,r with adipocyte minus other,-0.3029,
+M5b,"r, every site",-0.118,
+M5b,published sites with fat-cell gap >= 0.2,200,same direction 0.145
+M6,"fat-cell share change, markers exclude published sites",0.03791,controls 0.65 0.63 0.59 0.60; lipedema 0.70 0.61 0.65 0.66
+M6,"AKT1 cg11916669 predicted from cell mix, markers exclude published sites",0.002299,observed -0.299; share explained -0.01
+M6,"AKT1 cg18071894 predicted from cell mix, markers exclude published sites",0.002229,observed -0.296; share explained -0.01
+M6,"fat-cell share change, markers from all sites",0.04097,controls 0.65 0.63 0.58 0.60; lipedema 0.70 0.61 0.65 0.66
+M6,"AKT1 cg11916669 predicted from cell mix, markers from all sites",0.002399,observed -0.299; share explained -0.01
+M6,"AKT1 cg18071894 predicted from cell mix, markers from all sites",0.002333,observed -0.296; share explained -0.01

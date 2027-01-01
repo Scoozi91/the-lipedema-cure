@@ -68,8 +68,9 @@ replicated GWAS hits (VEGFA, GRB14-COBLL1) come from a UK Biobank *anthropometri
 not diagnosed cases.
 
 **Difficulty:** medium. **Paired tissue-vs-blood deep sequencing to test somatic mosaicism has never
-been done and is routine.** Given the Lochkerne/lipomatosis finding and AKT1 promoter
-hypomethylation, this is the highest-expected-value genetics experiment available.
+been done and is routine.** Given the Lochkerne/lipomatosis finding, this is the
+highest-expected-value genetics experiment available. *(Until 1 January 2027 this also cited AKT1 promoter
+hypomethylation, which [no longer counts as support](../findings/methylation-body-site.md#2-akt1-the-controls-stand-out).)*
 → [04 §4.8](04-genetics.md#48-what-would-actually-settle-the-genetics)
 
 ### 6. The pain mechanism is unknown

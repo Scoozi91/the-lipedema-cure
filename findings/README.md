@@ -19,6 +19,7 @@ full technical detail, what we concluded, and the experiment we want to run — 
 | [Control tests and retractions](control-tests-and-retractions.md) | **Three negative results, two of them against our own earlier claims** | [`methods/depot-paired`](../methods/depot-paired/), [`methods/composition-test`](../methods/composition-test/), [`methods/morgan-cross`](../methods/morgan-cross/) | [`depot-paired`](../data-processed/depot-paired/), [`composition-test`](../data-processed/composition-test/), [`morgan-cross`](../data-processed/morgan-cross/) |
 | [Depot-paired expression](depot-paired-expression.md) | **Largely refuted by the above.** Kept for the failure mode it documents | [`methods/depot-paired`](../methods/depot-paired/) | [`depot-paired`](../data-processed/depot-paired/) |
 | [The whole-tissue control cohort](whole-tissue-control.md) | **Negative, and it corrects us.** Control women in matched tissue were public all along. No lipedema-specific gene survives; the retraction is confirmed. The dataset has blood and mouse-RNA problems, and the "OXPHOS down" study had no site-matched controls | [`methods/whole-tissue-control`](../methods/whole-tissue-control/) | [`whole-tissue-control`](../data-processed/whole-tissue-control/) |
+| [The methylation signature and body site](methylation-body-site.md) | **Confounded, and the AKT1 finding is weak.** Where normal gluteal and abdominal fat differ, the published lipedema signature almost always points the same way, but most of its sites are not explained by that. At AKT1 the study's controls are unusual, not its lipedema samples | [`methods/methylation-body-site`](../methods/methylation-body-site/) | [`methylation-body-site`](../data-processed/methylation-body-site/) |
 | [Metabolic model, no floor](metabolic-model.md) | **Zero of eight predictions survive** | [`methods/metabolic-model`](../methods/metabolic-model/) | [`metabolic-model`](../data-processed/metabolic-model/) |
 | [Metabolic model, original E-Flux](metabolic-model-superseded-eflux.md) | **Superseded.** Kept so the parameter problem is documented | same | same |
 | [Drug repurposing](drug-repurposing.md) | **One productive panel of four** | [`methods/repurposing`](../methods/repurposing/) | [`repurposing`](../data-processed/repurposing/) |
@@ -67,7 +68,8 @@ Two GEO series (GSE274137, 34 samples; GSE138579, 12), four other sequencing pro
 proteomics deposit. That is the whole public molecular record we can find of a disease
 affecting an estimated 10% of women. **That scarcity is itself a finding.** *(Corrected
 1 January 2027: this section had missed three of the projects, and had not noticed that
-PRJNA940039 contains control women.)*
+PRJNA940039 contains control women. It also missed the DNA-methylation half of the Santella study,
+E-MTAB-15365, which is in ArrayExpress and [now analysed](methylation-body-site.md).)*
 → [whole-tissue-control.md](whole-tissue-control.md)
 
 ### Positional identity in leg fat is real, reproducible — and undruggable

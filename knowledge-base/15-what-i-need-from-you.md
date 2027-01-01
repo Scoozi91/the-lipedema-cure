@@ -42,6 +42,14 @@ reusable data the main text only summarises.
 | **4** | `...MOESM3/4/5_ESM.xlsx` (three files) | [PMC12911300](https://pmc.ncbi.nlm.nih.gov/articles/PMC12911300/) — Santella 2026 | The **>5,000 differentially methylated CpGs and the AKT1 methylation data**. Direct input to [Route C](13-three-routes-to-a-cure.md#route-c--find-the-somatic-lesion-and-treat-lipedema-as-a-mosaic-overgrowth-disorder) |
 | **5** | `Table_1.docx` | [PMC10417720](https://pmc.ncbi.nlm.nih.gov/articles/PMC10417720/) — Kruppa 2023 | Per-patient stage and depot annotation from the best-designed tissue study in the field |
 
+> **Updated 1 January 2027: nothing in this table is needed any more.** Items 1 and 2 were supplied in December. Items 3 to 5 are also
+> in PubMed Central's public archive, which can be read automatically. What they held:
+> - **3, Strohmeier:** the image-classification methods, not the barrier protocol. The barrier protocol was
+>   in the article itself (§2.9).
+> - **4, Santella:** [analysed](../findings/methylation-body-site.md).
+> - **5, Kruppa:** primer sequences only. It has no per-patient stage or depot data, so that needs a request to
+>   the authors.
+
 Just download them and drop them anywhere I can read — the project folder is fine. **If you only do
 one thing on this page, do #1.**
 

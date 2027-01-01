@@ -1195,6 +1195,13 @@ Three features of the problem fix the design.
 
 ### 8.2 The design
 
+In one sentence: spheroids of human adipose-derived stem cells from three unrelated
+female donors are driven into fibrosis with TGF-β1, treated for seven days with
+pravastatin, a ROCK inhibitor or pictilisib across five half-log concentrations each,
+and read out as **hydroxyproline per µg DNA** with a **viability assay in parallel
+wells**. The specification, element by element, is the table below; the success
+criterion is fixed in advance and is the last row.
+
 | Element | Specification | Why |
 |---|---|---|
 | Cells | Human adipose-derived MSC, **3 unrelated female donors**, passage ≤5 | Donor variation in ASC behaviour is large, and single-donor results are the main reason this literature contradicts itself. One donor is not a result |

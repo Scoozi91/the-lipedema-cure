@@ -239,7 +239,7 @@ base is thin. LIPLEG puts its 12-month pain-response rate, after run-in failure,
 | **Advanced pneumatic compression device (APCD)** | RCT: Herbst KL, Zelaya C, Sommerville M et al., *Life* 2025, doi:10.3390/life15050725, PMID 40430153 | **[L2]** |
 | **Intermittent pneumatic compression** | Proof-in-principle: Wright T, Scarfino CD, O'Malley EM, *Phlebology* 2023, doi:10.1177/02683555221145779, PMID 36519532 | **[L4]** |
 | **Manual lymphatic drainage** | **Reduced tissue sodium AND pain together on quantitative MRI**: Nöll E, Henkel A, Cornely ME, Dinnendahl R et al., *Front Cell Dev Biol* 2026, doi:10.3389/fcell.2026.1808579, PMID 42909292 | **[L4]** — mechanistically the most interesting conservative result, because it links a therapy to an objective biomarker and a symptom simultaneously |
-| **Compression garments** | Universal in guidelines; almost no controlled data on the lipedema-specific effect | **[L5]** |
+| **Compression garments** | Universal in guidelines. Two small randomised trials against no garments, 30 women in all: less heaviness and swelling, no significant change in pain in the larger, no change in leg volume (Czerwińska M et al., *Life* 2024, doi:10.3390/life14111346, PMID 39598145; *Int J Environ Res Public Health* 2023, doi:10.3390/ijerph20020914, PMID 36673666) | **[L2]** small |
 | **Extracorporeal shockwave therapy (ESWT)** | RCT: **no superiority over CDT** (Türköz MD et al., 2026) | **[L2]** negative |
 | **TECAR therapy** | RCT (PMID 41717523) | **[L2]** |
 | **Exercise** | Systematic review: **6 studies, 115 women in total** (Lanzi S et al., *Vasa* 2026, doi:10.1024/0301-1526/a001250, PMID 41243294) | **[L3]** — the entire exercise evidence base is 115 women |
@@ -250,8 +250,11 @@ base is thin. LIPLEG puts its 12-month pain-response rate, after run-in failure,
 Biol* 2022, doi:10.1089/lrb.2021.0039, PMID 34748408 — five women with stage 1–2 lipedema, nine
 visits of multimodal physical therapy (manual therapy, compression, exercise, education) over six
 weeks, with ²³Na MRI before and after: pain VAS Cohen's d **−2.5**, leg skin sodium d **−1.2**, SAT
-sodium d **−0.9**. **[L4]** — n=5 and single-arm, but a different group, protocol and timescale from
-Nöll, moving the same biomarker in the same direction.
+sodium d **−0.9**. **[L4]** — n=5 and single-arm, and neither sodium change is significant (p = 0.059
+and 0.12), but a different group, protocol and timescale from Nöll, in the same direction.
+
+**Compression has its own page**: what is shown in lipedema, what is borrowed from lymphedema, and
+whether anyone has measured the fat — [findings/compression-therapy.md](../findings/compression-therapy.md).
 
 **The MLD/sodium result deserves emphasis.** If manual lymphatic drainage works by shifting
 interstitial sodium rather than lymph, then (a) the mechanism of conservative therapy has been

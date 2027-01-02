@@ -42,8 +42,8 @@ Four findings, from four unrelated groups and four different methods:
    Dinnendahl R et al., *Front Cell Dev Biol* 2026, PMID 42909292). **Read this
    one with the measurement caveat below — the change is 2.9 mmol/L against a
    published reproducibility coefficient of 3.82.**
-3. **A second, independent group moved it with a different therapy on a different
-   timescale.** Nine visits of multimodal physical therapy over six weeks, five
+3. **A second, independent group saw the same direction with a different therapy on a
+   different timescale, without reaching significance (skin p = 0.059, SAT p = 0.12).** Nine visits of multimodal physical therapy over six weeks, five
    women: **leg skin sodium d = −1.2, SAT sodium d = −0.9**, pain d = −2.5
    (Donahue PMC, Crescenzi R, Petersen KJ et al., *Lymphat Res Biol* 2022,
    PMID 34748408). Different protocol, different timescale, same direction.
@@ -53,8 +53,9 @@ Four findings, from four unrelated groups and four different methods:
    loss** (Lundanes J et al., *Obesity* 2024, PMID 38627016).
 
 **Sodium is the only measured tissue abnormality that any conservative therapy in
-lipedema has ever been shown to change.** Not fibrosis, not stiffness, not
-macrophage phenotype — nobody has measured those around a therapy at all, which is
+lipedema has ever been shown to change.** Not fibrosis, not
+macrophage phenotype — nobody has measured those around a therapy at all — and stiffness
+only around shockwave, in two small studies that disagree. That is
 what [E-16](#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works) is for.
 
 ### The mechanistic chain this points at, and how much of it is ours
@@ -139,8 +140,8 @@ up two things that change how these trials must be designed.
 floor.** MLD lowered skin sodium by **2.9 mmol/L** (PMID 42909292). The
 reproducibility coefficient for leg skin sodium in 16 untreated controls scanned
 twice is **3.82 mmol/L** (Taylor SL, Crescenzi RL et al., *Lymphat Res Biol* 2026,
-PMID 41883042). The six-week multimodal study reported effect sizes only, so it
-cannot be checked. **The one therapy result that clears its own reproducibility
+PMID 41883042). The six-week multimodal study's change was smaller, −1.2 mmol/L,
+and not significant. **The one therapy result that clears its own reproducibility
 limit is in lymphedema, not lipedema** — complete decongestive therapy, −4.32
 mmol/L against the 3.82 RPC, with the adipose change (2.27) falling below its own
 larger RPC of 5.83. A within-cohort p of 0.001 can be a real group signal while

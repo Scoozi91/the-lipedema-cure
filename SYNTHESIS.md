@@ -514,7 +514,7 @@ and [`findings/the-sodium-observation.md`](findings/the-sodium-observation.md).*
 | A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Reported twice, and weaker than it looks** — see §5.9 |
 | A conservative therapy has been shown to reduce fibrosis or collagen in lipedema | **No. Not once. No conservative-therapy study in lipedema has ever taken a biopsy** |
 | A conservative therapy has been shown to change macrophage phenotype in lipedema | **No. Not once, by any route** |
-| Compression's benefit rests on randomised evidence | **Partly.** Three small randomised trials; two of the three positive results carry a declared device-industry interest |
+| Compression's benefit rests on randomised evidence | **Partly, for symptoms only.** Seven small randomised trials, 202 women; two compare garments with none. No loss of fat holds up between groups ([details](findings/compression-therapy.md)) **[C‑22]** |
 | Manual lymphatic drainage adds to compression | **Not in lymphedema, where it has been dismantled properly** (PMID 42700942, 36209432, 43055979). Untested as a separable component in lipedema |
 | **Whole-body vibration has been studied in lipedema** | **No. Zero records** in our 810-paper corpus and zero on PubMed — in a therapy sold for this indication |
 
@@ -893,7 +893,7 @@ nuclear NFAT5 in CD68⁺ cells against measured sodium is the right one.
 | Study | Disease | Change in skin sodium | Measurement limit | Clears it? |
 |---|---|---|---|---|
 | Nöll 2026 [7], one 1-hour MLD session, n = 15 | Lipedema | 17.7 → 14.8 = **−2.9 mmol/L** (*p* = 0.001) | **3.82 mmol/L** reproducibility coefficient (Taylor 2026 [37], same tissue, different site) | **No** |
-| Donahue 2022 [38], 6 weeks multimodal physical therapy, n = 5 | Lipedema | skin *d* = −1.2, SAT *d* = −0.9 | — | Cannot be checked — effect sizes only |
+| Donahue 2022 [38], 6 weeks multimodal physical therapy, n = 5 | Lipedema | 14.2 → 13.0 = **−1.2 mmol/L** (*p* = 0.059) | 3.82 mmol/L [37] | **No**, and not significant **[C‑22]** |
 | Taylor 2026 [37], ≥5 decongestive sessions, n = 11 | **Lymphedema** | **−4.32 mmol/L** (*p* = 0.027) | 3.82 mmol/L, measured in that study's own controls | **Yes, by design** |
 
 The only lipedema therapy effect published is **smaller than the only published
@@ -1531,6 +1531,7 @@ in its own row rather than edited away.
 | **C‑19** | 1 Jan 2027 | §1 | Addition | Twelfth analysis: the Santella 2026 methylation signature against normal body-site differences. Partly body site, mostly unresolved, and at AKT1 the controls are the unusual group | [`findings/methylation-body-site.md`](findings/methylation-body-site.md) |
 | **C‑20** | 1 Jan 2027 | §3.7, §5.1 | Addition and factual fix | The leg-against-abdomen comparison is now a tested package that will not report a lipedema number without its control number. It adds a second whole-tissue control set, GSE306796, eight women described as healthy, who reproduce the GSE274137 depot effect at r = 0.83. Two studies, so it can weaken a lipedema claim and not establish one. Recomputing the printed numbers also found GREB1 in control women misrounded: +1.24 → **+1.23** | [`tools/control-contrast`](tools/control-contrast/), [`data-processed/control-contrast`](data-processed/control-contrast/) |
 | **C‑21** | 1 Jan 2027 | §1, §5.2 | Factual fix | The PRJNA940039 analysis behind C‑16 and C‑19 counted more than 600 alternate-assembly copies of genes as separate genes. Counted once each, 19,487 genes are tested, not 20,027; the thigh-abdomen interaction gives p = 0.12, not 0.11; and control women reproduce the depot effect at r = 0.73, not 0.72. In the methylation replication, the composition-adjusted thigh agreement falls from 58% to 53%. **No verdict changed** | [`methods/whole-tissue-control`](methods/whole-tissue-control/#correction-1-january-2027) |
+| **C‑22** | 2 Jan 2027 | §4.5, §5.9 | Factual fix | Compression in lipedema has **seven** small randomised trials, not three; the count had missed four. And Donahue 2022's sodium changes, which we said could not be checked, are in its full text and are not significant (skin −1.2 mmol/L, *p* = 0.059; fat −0.8, *p* = 0.12). That leaves one lipedema study with a significant fall. §5.9's conclusion is unchanged | [`findings/compression-therapy.md`](findings/compression-therapy.md); Donahue 2022 Table 2, [PMC9422785](https://pmc.ncbi.nlm.nih.gov/articles/PMC9422785/) |
 
 ### 11.2 On names, and what was verified
 

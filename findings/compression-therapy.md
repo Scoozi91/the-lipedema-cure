@@ -16,7 +16,7 @@ not a way to reduce fat.**
 | Does it ease symptoms in lipedema? | **Probably, for a pump or decongestive therapy.** In the largest pump trial, heaviness ended 2.1 points lower on a 0–10 scale than with leggings alone (95% CI 0.8–3.4, our calculation) |
 | Do garments on their own ease symptoms? | **Likely for heaviness and swelling, unproven for pain.** Only two randomised trials compared garments with no garments: 30 women in total |
 | Does it make legs smaller? | **A little, and not in every trial.** What changes is consistent with fluid |
-| Does it reduce the fat? | **Not shown.** Six studies have looked at the fat around compression or drainage. None shows a loss of fat that holds up against a comparison group |
+| Does it reduce the fat? | **Not shown.** Seven studies have looked at the fat around compression or hands-on therapy. None shows a loss of fat that holds up against a comparison group |
 | Does it slow lipedema down? | **Never tested** |
 | Is the evidence from lipedema? | **Seven small randomised trials are, 202 women in all.** The firmer results, on swelling, infection and lasting control, are from lymphedema and chronic leg swelling |
 
@@ -148,6 +148,13 @@ of at least 2 points at 12 months, against 68% after liposuction (Podda M et al.
 had already had up to seven months of the same therapy, so this shows that *more* of it
 rarely helps those still in pain. It does not show that it never helped.
 
+A second randomised study, in 229 women who had both lipedema and varicose veins, points the same
+way over 24 months. Limb volume fell 6.8% with conservative care (76 women), 21.5% with decongestive
+therapy and liposuction, and 28.9% when vein surgery was added (Filip SS et al., *Wiad Lek* 2026,
+doi:10.36740/WLek/242231, PMID 43116599, abstract). It compares conservative care with surgery, not
+garments with no garments, so it is not one of the seven trials in §2. We have not read the full paper, and
+the abstract does not say what the conservative care consisted of. **[L2]**
+
 ### What women report
 
 In a survey of 279 people with lipoedema, 70% wore compression. Most who did found it
@@ -161,13 +168,15 @@ doi:10.12968/bjcn.2025.0192). **[ANEC]**
 
 ## 3. Has anyone measured the fat itself?
 
-**Yes, six studies, all indirectly. None has taken a biopsy.**
+**Yes, seven studies, all indirectly. None has taken a biopsy.** One of them, without a
+comparison group, did report a small fall in leg fat.
 
 | Study | Treatment | How the fat was measured | Result |
 |---|---|---|---|
-| Türköz 2026 | Decongestive therapy, 6 sessions, 11 women | **Body scan (DXA), the most direct here** | **Leg fat did not fall significantly.** It did with shockwave, by a small amount that was not better than decongestive therapy |
+| Türköz 2026 | Decongestive therapy, 6 sessions, 11 women | **Body scan (DXA), with Ibarra the most direct here** | **Leg fat did not fall significantly.** It did with shockwave, by a small amount that was not better than decongestive therapy |
+| Ibarra 2018, *Clin Obes*, doi:10.1111/cob.12281, PMID 30248251 (abstract) | Twelve 90-minute sessions of hands-on tissue therapy over 4 weeks, 7 women, one of whom had Dercum disease and not lipedema. **Not compression** | **Body scan (DXA)** | **Leg fat fell from 17.8 to 17.4 kg (p = 0.008)**, and leg volume from 12.9 to 12.0 L. Pain did not change significantly. **No comparison group**, and body weight fell by 1.5 kg as well, so it cannot show that the therapy removed the fat **[L4]** |
 | Nöll 2026, *Front Cell Dev Biol*, doi:10.3389/fcell.2026.1808579, PMID 42909292 | One session of manual drainage, 15 women. **Not compression** | **MRI** | Fat volume 25.3 to 24.9 L (p = 0.13). Fat fraction of the tissue 87.9% to 87.0% (p = 0.13). **No significant change** |
-| Czerwińska 2024 | Garments + exercise, 12 women | Electrical impedance | No significant change in total fat; none reported in the legs |
+| Czerwińska 2024 | Garments + exercise, 12 women | Electrical impedance | No significant change in total fat; none reported in the legs. The **trunk** fat percentage did fall significantly in the garment group, and the two groups were not tested against each other |
 | Czerwińska 2023 | Garments + exercise, 3 women | Ultrasound depth | No significant change |
 | Herbst 2025 | Pump + leggings, 22 women | Ultrasound depth | Fell at four sites. **Not different from leggings alone at day 30** (§2) |
 | Ricolfi 2024 | Leggings + walking, 29 women | Ultrasound depth | Fell by about 1–5 mm at most sites. No comparison group. **The skin thinned at every site too**, which points to fluid more than fat |

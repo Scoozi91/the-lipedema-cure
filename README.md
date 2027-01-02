@@ -194,11 +194,11 @@ through in place rather than deleted.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
 - **Does compression treat the fat or the symptoms?** The symptoms, as far as anyone has
   shown. Seven small randomised trials in lipedema, 202 women, support relief of
-  heaviness and swelling. Six studies have looked at the fat around compression or
-  drainage, and none shows a loss that holds up against a comparison group.
+  heaviness and swelling. Seven studies have looked at the fat around compression or
+  hands-on therapy, and none shows a loss that holds up against a comparison group.
   → [findings/compression-therapy.md](findings/compression-therapy.md)
-- **Does diet help?** Lipedema legs do shrink with weight loss, about as much as other
-  women's, but stay disproportionate. A low-carbohydrate diet eased pain by about one point
+- **Does diet help?** Lipedema legs do shrink with weight loss, with no significant
+  difference from other women's, but stay disproportionate. A low-carbohydrate diet eased pain by about one point
   out of ten more than a low-fat diet in one eight-week trial. No diet has been shown to change
   the tissue. → [findings/diet-in-lipedema.md](findings/diet-in-lipedema.md)
 - **Do vibration plates help?** Two small randomised trials in lipedema, neither with a sham or

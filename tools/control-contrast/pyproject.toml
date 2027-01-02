@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "control-contrast"
+version = "1.0.0"
+description = "Leg-versus-abdomen differences in lipedema, never without the control number beside them"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "The Lipedema Research Commons" }]
+dependencies = ["numpy>=2.0", "pandas>=2.2", "scipy>=1.14"]
+
+[project.scripts]
+control-contrast = "control_contrast.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Scoozi91/the-lipedema-cure"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/control_contrast"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = ["data: downloads public data on first use (about 11 MB); skip with -m 'not data'"]
+
+[tool.ruff]
+line-length = 150
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

@@ -1,0 +1,29 @@
+## 4. A fibrotic and glycosaminoglycan-remodelling program
+
+| Gene | log2FC pre | p pre | log2FC post | p post | Note |
+|---|---|---|---|---|---|
+| **CCN2** (CTGF) | **+0.99** | 0.0017 | **+1.05** | **0.0002** | Core pro-fibrotic effector |
+| **HPSE** (heparanase) | +0.60 | 0.0024 | **+0.99** | **<0.0001** | **Degrades heparan sulfate** |
+| HAS2 | +0.51 | 0.016 | +0.52 | 0.040 | Hyaluronan synthase |
+| HS3ST2 | +1.09 | — | — | — | Heparan sulfate 3-O-sulfotransferase (top-30 hit) |
+| TGFB1 | +0.36 | 0.069 | +0.36 | 0.0050 | |
+| ACTA2 | +0.23 | 0.070 | +0.29 | 0.032 | Myofibroblast |
+| COL3A1, COL6A3, COL4A4 | +0.15…+1.05 | <0.05 | — | — | |
+
+**The glycosaminoglycan signal is the interesting one.** Skin and adipose sodium is stored bound to
+sulfated glycosaminoglycans. Lipedema's best-replicated quantitative abnormality is **elevated
+tissue sodium that correlates with pain (ρ=0.55) and stage (ρ=0.82)**
+([03 §3.4](../knowledge-base/03-pathophysiology.md#34-extracellular-matrix-fibrosis-and-tissue-sodium)).
+Here, three GAG-handling enzymes (HPSE, HAS2, HS3ST2) are coordinately raised in exactly the depot
+where the sodium accumulates.
+
+**That is a mechanistic bridge between the transcriptome and the imaging phenotype, and nobody has
+drawn it.** It is also the first concrete reason to think dietary sodium restriction
+([10 §10.4](../knowledge-base/10-clinical-trials.md#104-the-trials-that-should-exist-and-do-not)) has a
+molecular rationale rather than just an empirical one.
+
+Against the naive version of that hypothesis: **NFAT5/TonEBP, the canonical tonicity-sensing
+transcription factor, is slightly *down*** (−0.09, p=0.026; −0.20, p=0.007). So if sodium is driving
+macrophage activation here, it is not through the textbook TonEBP route. Worth knowing before
+designing the experiment.
+

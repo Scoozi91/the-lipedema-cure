@@ -1,0 +1,12 @@
+## 2. PI3Kγ — the one druggable target with an ex-vivo reversal — is elevated in the affected depot
+
+| Gene | log2FC pre | p pre | log2FC post | p post |
+|---|---|---|---|---|
+| **PIK3CG** | **+0.40** | **0.0007** | **+0.44** | **0.035** |
+
+PI3Kγ is the target of eganelisib/IPI-549, the only compound that has ever reversed a lipedema
+cellular phenotype (Wolf S et al., *Front Immunol* 2022, PMID 36605202 — M2→M1 repolarisation and
+normalised adipogenic lipid accumulation). **Its transcript is selectively raised in the diseased
+depot of the same patients, in vivo.** That is independent human corroboration of the target, from a
+different cohort, by a different method, and it was sitting unanalysed.
+

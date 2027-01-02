@@ -1,0 +1,86 @@
+{
+  "comparison": "PRJNA940039 lipedema v control",
+  "design": "one study",
+  "lipedema": {
+    "dataset": "PRJNA940039",
+    "women": 9,
+    "material": "whole adipose tissue",
+    "leg_site": "thigh",
+    "caveats": [
+      "The only public dataset with both arms in one study: 9 lipedema and 6 control women with both depots.",
+      "Counts are ours, from the first 10 million read pairs of each library (kallisto, RefSeq GRCh38.p14). No count file is public.",
+      "The control samples contain far more blood than the lipedema samples.",
+      "The libraries contain mouse liver RNA, mostly the lipedema thigh ones. mouse_pairs_per_500k counts the read pairs that carry a mouse-only liver sequence.",
+      "UA0469's thigh sample narrowly fails the positional-gene check.",
+      "Age, BMI and disease stage are not in the public record."
+    ]
+  },
+  "control": {
+    "dataset": "PRJNA940039",
+    "women": 6,
+    "material": "whole adipose tissue",
+    "leg_site": "thigh",
+    "caveats": [
+      "The only public dataset with both arms in one study: 9 lipedema and 6 control women with both depots.",
+      "Counts are ours, from the first 10 million read pairs of each library (kallisto, RefSeq GRCh38.p14). No count file is public.",
+      "The control samples contain far more blood than the lipedema samples.",
+      "The libraries contain mouse liver RNA, mostly the lipedema thigh ones. mouse_pairs_per_500k counts the read pairs that carry a mouse-only liver sequence.",
+      "UA0469's thigh sample narrowly fails the positional-gene check.",
+      "Age, BMI and disease stage are not in the public record."
+    ],
+    "basis": "diagnosis",
+    "basis_text": "recorded as controls in a lipedema study"
+  },
+  "excluded": [],
+  "settings": {
+    "fdr": 0.05,
+    "p": 0.05,
+    "min_cpm": 1.0,
+    "min_pairs": 3,
+    "min_control_libraries": 3,
+    "max_relabellings": 10000
+  },
+  "genes_tested": 18653,
+  "genes_untestable": 834,
+  "genes_fdr": {
+    "lipedema": 859,
+    "control": 58,
+    "difference": 0,
+    "difference_adjusted": 20
+  },
+  "answers": {
+    "supported": 0,
+    "not_supported": 14860,
+    "undecided": 3793,
+    "not_checked": 834
+  },
+  "verdicts": {
+    "candidate": 0,
+    "differs_but_gated": 0,
+    "in_controls_too": 1174,
+    "not_established": 3241,
+    "no_difference_detected": 14238
+  },
+  "agreement_over_lipedema_significant_genes": {
+    "genes": 859,
+    "r": 0.8347696049131262,
+    "same_direction": 0.9336437718277066
+  },
+  "median_half_width_of_difference_ci": 0.45360846503985974,
+  "label_failures": [
+    "UA0469"
+  ],
+  "whole_transcriptome_test": {
+    "genes_p01": 253,
+    "null_median": 156.0,
+    "p": 0.15784215784215785,
+    "relabellings": 5005,
+    "exhaustive": true
+  },
+  "checks": {
+    "ok": 11,
+    "problem": 6,
+    "not_checked": 3
+  },
+  "complete": false
+}

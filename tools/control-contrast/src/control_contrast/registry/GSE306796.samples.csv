@@ -1,0 +1,17 @@
+library,subject,arm,depot,age,bmi
+Abd_2,NYC2,control,abdomen,38,24.5
+Thi_2,NYC2,control,leg,38,24.5
+Abd_3,NYC3,control,abdomen,35,21.3
+Thi_3,NYC3,control,leg,35,21.3
+Abd_5,NYC5,control,abdomen,46,35.7
+Thi_5,NYC5,control,leg,46,35.7
+Abd_6,NYC6,control,abdomen,25,22.5
+Thi_6,NYC6,control,leg,25,22.5
+Abd_7,NYC7,control,abdomen,28,28.7
+Thi_7,NYC7,control,leg,28,28.7
+Abd_9,NYC9,control,abdomen,32,30
+Thi_9,NYC9,control,leg,32,30
+Abd_10,NYC10,control,abdomen,45,36.7
+Thi_10,NYC10,control,leg,45,36.7
+Abd_14,NYC14,control,abdomen,24,21
+Thi_14,NYC14,control,leg,24,21

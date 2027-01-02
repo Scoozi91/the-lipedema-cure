@@ -76,7 +76,7 @@ followed on 1 January 2027, in row 11, **[C‑16]** and a twelfth in row 12. **[
 | 8 | **Set-level test of the matrix programme** over all 1,021 NABA matrisome genes (added after first publication) | **Absent.** The core matrisome is flat (*p* = 0.95); the only shift is in matrisome-*associated* genes, it is **larger in women without lipedema**, and it dies under composition correction ([§5.7](#57-the-matrix-programme-tested-as-a-set-and-absent)) |
 | 9 | **Coverage audit of conservative therapies** against the molecular findings (added after first publication) | **One bridge only: sodium.** No conservative-therapy study in lipedema has ever taken a biopsy; whole-body vibration has **zero** lipedema records ([§4.5](#45-what-conservative-care-is-and-is-not-known-to-do)) |
 | 10 | **Pre-specified 67-gene sodium-handling panel** in the depot contrast (added after first publication) | **No coordinated programme**, and the two genes that do move (XYLT1 up, VEGFC down) move the same way in control women — which makes the sodium story **positional rather than pathological** ([§5.8](#58-the-blunted-vegf-c-buffering-reading--withdrawn)) |
-| 11 | **The depot question against control women in matched whole tissue**, PRJNA940039, pre-specified (added after first publication) | **No lipedema-specific gene.** Control women reproduce the depot effect at *r* = 0.72, so row 2's retraction holds. Six control pairs can show only large effects ([results](findings/whole-tissue-control.md)) |
+| 11 | **The depot question against control women in matched whole tissue**, PRJNA940039, pre-specified (added after first publication) | **No lipedema-specific gene.** Control women reproduce the depot effect at *r* = 0.73, so row 2's retraction holds. Six control pairs can show only large effects ([results](findings/whole-tissue-control.md)) |
 | 12 | **The Santella 2026 methylation signature against normal body-site differences** (added after first publication) | **Confounded.** Where normal gluteal and abdominal fat differ, 258 of 273 published sites point the same way; 763 others are unexplained. At AKT1 the study's controls are unusual, not its lipedema samples ([results](findings/methylation-body-site.md)) |
 
 **What we concluded.** The public molecular footprint of lipedema is close to
@@ -358,7 +358,9 @@ in every Markdown file in the repository and flags any passage that claims a
 depot effect which moves the same way in the ten control women without saying so.
 It exits non-zero, so it can gate a commit. It was written because twice a
 retracted result had been left reading as live in the middle of a document, with
-the retraction recorded only at the top of the file.
+the retraction recorded only at the top of the file. **[C‑20]** The comparison itself is now a tested package,
+[`tools/control-contrast/`](tools/control-contrast/), which will not report a depot difference in lipedema without the
+same difference in control women beside it.
 
 ---
 
@@ -553,13 +555,13 @@ depot effect (log2 fold-change units):
 | Gene | Lipedema | Control | Interaction | Verdict |
 |---|---|---|---|---|
 | **CYP19A1** (aromatase) | +1.13 | **+0.68 (*p* = 0.004)** | +0.45 | **Depot biology.** Significantly raised in gluteofemoral fat in controls too |
-| **GREB1** (estrogen output readout) | +0.78 | **+1.24 (*p* = 0.002)** | **−0.45** | **Worse than dead.** The gradient is *larger* in controls |
+| **GREB1** (estrogen output readout) | +0.78 | **+1.23 (*p* = 0.002)** | **−0.45** | **Worse than dead.** The gradient is *larger* in controls |
 | ESR1 | −0.43 | −0.25 | −0.18 | Depot biology |
-| **AKR1C1** | +0.29 | +0.26 | **+0.03** | Identical to controls |
-| **AKR1C2** | +0.23 | +0.23 | **+0.00** | Identical to controls |
+| **AKR1C1** | +0.29 | +0.26 | **+0.03** | Nearly identical to controls |
+| **AKR1C2** | +0.23 | +0.23 | **+0.00** | The same in controls |
 | **PIK3CG** | +0.40 | +0.27 (*p* = 0.136) | +0.13 | **Not supported.** Weak and in line with controls |
-| **VEGFC** | −0.66 | **−0.72 (*p* = 0.005)** | +0.05 | Identical to controls |
-| FLT4 | −0.50 | −0.52 (*p* = 0.070) | +0.02 | Identical to controls |
+| **VEGFC** | −0.66 | **−0.72 (*p* = 0.005)** | +0.05 | Nearly identical to controls |
+| FLT4 | −0.50 | −0.52 (*p* = 0.070) | +0.02 | Nearly identical to controls |
 | ANGPTL8 | +1.65 | **+0.84 (*p* = 0.004)** | +0.81 | Does not survive — significant in controls too |
 | COL5A1 | +0.28 | +0.09 | +0.19 | Too small to matter |
 | CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 | negative | Larger in controls — but see the composition caveat below; not comparable |
@@ -627,7 +629,7 @@ dividing stromal and immune cells that the control adipocyte preparation does no
 women without lipedema, prepared identically to GSE274137. GSE143448 is the best
 control available and it is still the wrong tissue preparation. ~~That dataset does
 not appear to exist publicly.~~ **[C‑16] Corrected 1 January 2027: it does, in PRJNA940039, and the
-result above holds in it.** Control women reproduce the lipedema depot effect at r = 0.72, no gene
+result above holds in it.** Control women reproduce the lipedema depot effect at r = 0.73, no gene
 shows a lipedema-specific depot effect at FDR < 0.05, and none of twelve genes we had argued about
 does either ([results](findings/whole-tissue-control.md)).
 
@@ -1527,6 +1529,8 @@ in its own row rather than edited away.
 | **C‑17** | 1 Jan 2027 | §2, §5.4, §7.3 | Downgrade | The OXPHOS contradiction is doubtful. Santella 2026's abstract reports downregulation, but its Table S2 lists all 49 significant OXPHOS genes as higher in lipedema, and our re-quantification of its reads agrees (r = 0.93). It also compared limb lipedema fat with abdominal and breast control fat, a limitation its authors state | [`findings/whole-tissue-control.md`](findings/whole-tissue-control.md) |
 | **C‑18** | 1 Jan 2027 | §2.2 | Limitation added | The endothelial leak result we call the most important in the field rests on three control and four lipedema donors whose study groups differed in BMI. It is not withdrawn, but it had been presented without its size | Figure 6 legend and methods of [Strohmeier 2022](https://pubmed.ncbi.nlm.nih.gov/35625899/) |
 | **C‑19** | 1 Jan 2027 | §1 | Addition | Twelfth analysis: the Santella 2026 methylation signature against normal body-site differences. Partly body site, mostly unresolved, and at AKT1 the controls are the unusual group | [`findings/methylation-body-site.md`](findings/methylation-body-site.md) |
+| **C‑20** | 1 Jan 2027 | §3.7, §5.1 | Addition and factual fix | The leg-against-abdomen comparison is now a tested package that will not report a lipedema number without its control number. It adds a second whole-tissue control set, GSE306796, eight women described as healthy, who reproduce the GSE274137 depot effect at r = 0.83. Two studies, so it can weaken a lipedema claim and not establish one. Recomputing the printed numbers also found GREB1 in control women misrounded: +1.24 → **+1.23** | [`tools/control-contrast`](tools/control-contrast/), [`data-processed/control-contrast`](data-processed/control-contrast/) |
+| **C‑21** | 1 Jan 2027 | §1, §5.2 | Factual fix | The PRJNA940039 analysis behind C‑16 and C‑19 counted more than 600 alternate-assembly copies of genes as separate genes. Counted once each, 19,487 genes are tested, not 20,027; the thigh-abdomen interaction gives p = 0.12, not 0.11; and control women reproduce the depot effect at r = 0.73, not 0.72. In the methylation replication, the composition-adjusted thigh agreement falls from 58% to 53%. **No verdict changed** | [`methods/whole-tissue-control`](methods/whole-tissue-control/#correction-1-january-2027) |
 
 ### 11.2 On names, and what was verified
 

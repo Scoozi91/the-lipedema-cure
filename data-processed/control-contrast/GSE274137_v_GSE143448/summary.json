@@ -1,0 +1,74 @@
+{
+  "comparison": "GSE274137 lipedema v GSE143448 control",
+  "design": "two studies",
+  "lipedema": {
+    "dataset": "GSE274137",
+    "women": 9,
+    "material": "whole adipose tissue",
+    "leg_site": "femoral",
+    "caveats": [
+      "No control women. Used alone, it measures normal anatomy.",
+      "Samples taken before weight loss only. The after-weight-loss samples are listed in GEO and not used.",
+      "LIP-12's abdominal library is shallow (3.9 million counts)."
+    ]
+  },
+  "control": {
+    "dataset": "GSE143448",
+    "women": 10,
+    "material": "isolated fat cells",
+    "leg_site": "gluteofemoral",
+    "caveats": [
+      "Isolated fat cells, not tissue: genes of blood vessels, immune cells and fibroblasts are not comparable with tissue.",
+      "Women were recruited by body shape (5 apple, 5 pear). The record does not say whether anyone was examined for lipedema.",
+      "Samples are paired by GEO accession. The authors' own spreadsheets number six of the women differently.",
+      "Sub9's gluteofemoral library detects fewer genes than the others."
+    ],
+    "basis": "not_recorded",
+    "basis_text": "lipedema status is not recorded in the public record"
+  },
+  "excluded": [],
+  "settings": {
+    "fdr": 0.05,
+    "p": 0.05,
+    "min_cpm": 1.0,
+    "min_pairs": 3,
+    "min_control_libraries": 3,
+    "max_relabellings": 10000
+  },
+  "genes_tested": 14203,
+  "genes_untestable": 845,
+  "genes_fdr": {
+    "lipedema": 1298,
+    "control": 938,
+    "difference": 1,
+    "difference_adjusted": 0
+  },
+  "answers": {
+    "supported": 0,
+    "not_supported": 11647,
+    "undecided": 2556,
+    "not_checked": 845
+  },
+  "verdicts": {
+    "candidate": 0,
+    "differs_but_gated": 1,
+    "in_controls_too": 1569,
+    "not_established": 2056,
+    "no_difference_detected": 10577
+  },
+  "agreement_over_lipedema_significant_genes": {
+    "genes": 1298,
+    "r": 0.8679905987516413,
+    "same_direction": 0.9453004622496148
+  },
+  "median_half_width_of_difference_ci": 0.24641276570266263,
+  "label_failures": [
+    "Sub9"
+  ],
+  "checks": {
+    "ok": 7,
+    "problem": 6,
+    "not_checked": 7
+  },
+  "complete": false
+}

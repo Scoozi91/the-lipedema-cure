@@ -1,0 +1,884 @@
+# Numbers printed in the repository that this package recomputes from public data.
+# `decimals` is the precision they are printed to; `quote` is the exact text in `file`.
+
+[[claim]]
+key = "GSE274137.genes_kept"
+value = 18215
+decimals = 0
+file = "findings/depot-paired-expression.md"
+quote = "18,215 of 62,754 genes retained"
+
+[[claim]]
+key = "GSE274137.Pre.fdr05"
+value = 530
+decimals = 0
+file = "findings/depot-paired-expression.md"
+quote = "530 genes at FDR<0.05 before weight loss (230 up in the affected depot,"
+
+[[claim]]
+key = "GSE274137.Pre.up"
+value = 230
+decimals = 0
+file = "findings/depot-paired-expression.md"
+quote = "530 genes at FDR<0.05 before weight loss (230 up in the affected depot,"
+
+[[claim]]
+key = "GSE274137.Pre.down"
+value = 300
+decimals = 0
+file = "findings/depot-paired-expression.md"
+quote = "300 down); 245 after weight loss"
+
+[[claim]]
+key = "GSE274137.Post.fdr05"
+value = 245
+decimals = 0
+file = "findings/depot-paired-expression.md"
+quote = "300 down); 245 after weight loss"
+
+[[claim]]
+key = "GSE193812.genes"
+value = 467
+decimals = 0
+file = "findings/depot-paired-expression.md"
+quote = "across the 467 lipedema-significant genes measurable in both datasets"
+
+[[claim]]
+key = "GSE193812.r"
+value = 0.929
+decimals = 3
+file = "findings/depot-paired-expression.md"
+quote = "**Correlation of the depot effect, lipedema vs controls: r = 0.929**"
+
+[[claim]]
+key = "GSE193812.same_direction_pct"
+value = 89.3
+decimals = 1
+file = "findings/depot-paired-expression.md"
+quote = "**89.3% of lipedema-significant genes move in the same direction in control women**"
+
+[[claim]]
+key = "gene.CYP19A1.lipedema"
+value = 1.13
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "| **CYP19A1** (aromatase) | **+1.13** | **+1.13** |"
+
+[[claim]]
+key = "stem.CYP19A1.control"
+value = 1.13
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "| **CYP19A1** (aromatase) | **+1.13** | **+1.13** |"
+
+[[claim]]
+key = "gene.GREB1.lipedema"
+value = 0.78
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "| **GREB1** (estrogen response) | **+0.78** | **+0.75** |"
+
+[[claim]]
+key = "stem.GREB1.control"
+value = 0.75
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "| **GREB1** (estrogen response) | **+0.78** | **+0.75** |"
+
+[[claim]]
+key = "gene.ESR1.lipedema"
+value = -0.43
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "| **ESR1** | **−0.43** | **−0.46** |"
+
+[[claim]]
+key = "stem.ESR1.control"
+value = -0.46
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "| **ESR1** | **−0.43** | **−0.46** |"
+
+[[claim]]
+key = "GSE143448.all.r_all"
+value = 0.734
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| All 10 control women | 0.734 | **0.915** | **90.2%** |"
+
+[[claim]]
+key = "GSE143448.all.r"
+value = 0.915
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| All 10 control women | 0.734 | **0.915** | **90.2%** |"
+
+[[claim]]
+key = "GSE143448.all.same_direction_pct"
+value = 90.2
+decimals = 1
+file = "findings/control-tests-and-retractions.md"
+quote = "| All 10 control women | 0.734 | **0.915** | **90.2%** |"
+
+[[claim]]
+key = "GSE143448.without_Sub9.r_all"
+value = 0.730
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| Sensitivity: 9 women, weak Sub9 pair dropped | 0.730 | **0.915** | **95.5%** |"
+
+[[claim]]
+key = "GSE143448.without_Sub9.r"
+value = 0.915
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| Sensitivity: 9 women, weak Sub9 pair dropped | 0.730 | **0.915** | **95.5%** |"
+
+[[claim]]
+key = "GSE143448.without_Sub9.same_direction_pct"
+value = 95.5
+decimals = 1
+file = "findings/control-tests-and-retractions.md"
+quote = "| Sensitivity: 9 women, weak Sub9 pair dropped | 0.730 | **0.915** | **95.5%** |"
+
+[[claim]]
+key = "gene.CYP19A1.control"
+value = 0.68
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **CYP19A1** (aromatase) | +1.13 | **+0.68 (p=0.004)** |"
+
+[[claim]]
+key = "gene.CYP19A1.control_p"
+value = 0.004
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| **CYP19A1** (aromatase) | +1.13 | **+0.68 (p=0.004)** |"
+
+[[claim]]
+key = "gene.GREB1.control"
+value = 1.23
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **GREB1** (estrogen output) | +0.78 | **+1.23 (p=0.002)** |"
+
+[[claim]]
+key = "gene.GREB1.control_p"
+value = 0.002
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| **GREB1** (estrogen output) | +0.78 | **+1.23 (p=0.002)** |"
+
+[[claim]]
+key = "gene.ESR1.control"
+value = -0.25
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| ESR1 | −0.43 | −0.25 |"
+
+[[claim]]
+key = "gene.AKR1C1.lipedema"
+value = 0.29
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **AKR1C1** | +0.29 | +0.26 |"
+
+[[claim]]
+key = "gene.AKR1C1.control"
+value = 0.26
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **AKR1C1** | +0.29 | +0.26 |"
+
+[[claim]]
+key = "gene.AKR1C2.lipedema"
+value = 0.23
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **AKR1C2** | +0.23 | +0.23 |"
+
+[[claim]]
+key = "gene.AKR1C2.control"
+value = 0.23
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **AKR1C2** | +0.23 | +0.23 |"
+
+[[claim]]
+key = "gene.PIK3CG.lipedema"
+value = 0.40
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **PIK3CG** | +0.40 | +0.27 (p=0.136) |"
+
+[[claim]]
+key = "gene.PIK3CG.control"
+value = 0.27
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **PIK3CG** | +0.40 | +0.27 (p=0.136) |"
+
+[[claim]]
+key = "gene.PIK3CG.control_p"
+value = 0.136
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| **PIK3CG** | +0.40 | +0.27 (p=0.136) |"
+
+[[claim]]
+key = "gene.VEGFC.lipedema"
+value = -0.66
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **VEGFC** | −0.66 | **−0.72 (p=0.005)** |"
+
+[[claim]]
+key = "gene.VEGFC.control"
+value = -0.72
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **VEGFC** | −0.66 | **−0.72 (p=0.005)** |"
+
+[[claim]]
+key = "gene.VEGFC.control_p"
+value = 0.005
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| **VEGFC** | −0.66 | **−0.72 (p=0.005)** |"
+
+[[claim]]
+key = "gene.FLT4.lipedema"
+value = -0.50
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| FLT4 | −0.50 | −0.52 (p=0.070) |"
+
+[[claim]]
+key = "gene.FLT4.control"
+value = -0.52
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| FLT4 | −0.50 | −0.52 (p=0.070) |"
+
+[[claim]]
+key = "gene.FLT4.control_p"
+value = 0.070
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| FLT4 | −0.50 | −0.52 (p=0.070) |"
+
+[[claim]]
+key = "gene.CD163.lipedema"
+value = 0.41
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 |"
+
+[[claim]]
+key = "gene.CD163.control"
+value = 0.83
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 |"
+
+[[claim]]
+key = "gene.ANGPTL8.lipedema"
+value = 1.65
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| ANGPTL8 | +1.65 | **+0.84 (p=0.004)** |"
+
+[[claim]]
+key = "gene.ANGPTL8.control"
+value = 0.84
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| ANGPTL8 | +1.65 | **+0.84 (p=0.004)** |"
+
+[[claim]]
+key = "gene.ANGPTL8.control_p"
+value = 0.004
+decimals = 3
+file = "findings/control-tests-and-retractions.md"
+quote = "| ANGPTL8 | +1.65 | **+0.84 (p=0.004)** |"
+
+[[claim]]
+key = "gene.COL5A1.lipedema"
+value = 0.28
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| COL5A1 | +0.28 | +0.09 |"
+
+[[claim]]
+key = "gene.COL5A1.control"
+value = 0.09
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| COL5A1 | +0.28 | +0.09 |"
+
+[[claim]]
+key = "candidates.tracking_any_panel"
+value = 30
+decimals = 0
+file = "findings/control-tests-and-retractions.md"
+quote = "**30 of the top 40 candidates correlate at |r| > 0.5 with a non-adipocyte composition shift;\n19 of 40 with the myeloid panel alone.**"
+
+[[claim]]
+key = "candidates.tracking_myeloid"
+value = 19
+decimals = 0
+file = "findings/control-tests-and-retractions.md"
+quote = "**30 of the top 40 candidates correlate at |r| > 0.5 with a non-adipocyte composition shift;\n19 of 40 with the myeloid panel alone.**"
+
+[[claim]]
+key = "candidates.PRG4.myeloid_r"
+value = 0.84
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **PRG4** | **+0.84** |"
+
+[[claim]]
+key = "candidates.HS3ST2.myeloid_r"
+value = 0.58
+decimals = 2
+file = "findings/control-tests-and-retractions.md"
+quote = "| **HS3ST2** | **+0.58** |"
+
+[[claim]]
+key = "gene.HPSE.control"
+value = 0.19
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HPSE.control_p"
+value = 0.28
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HAS2.control"
+value = 0.03
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HAS2.control_p"
+value = 0.91
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HS3ST2.control"
+value = 0.09
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HS3ST2.control_p"
+value = 0.58
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HPSE.lipedema"
+value = 0.60
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HAS2.lipedema"
+value = 0.51
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.HS3ST2.lipedema"
+value = 1.09
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "HPSE is +0.19 (p = 0.28), HAS2 +0.03\n> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+
+[[claim]]
+key = "gene.CCN2.control"
+value = 0.64
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "**CCN2 is not** — controls give +0.64"
+
+[[claim]]
+key = "gene.SCN7A.control"
+value = -0.61
+decimals = 2
+file = "findings/depot-paired-expression.md"
+quote = "SCN7A −0.61"
+
+[[claim]]
+key = "composition.adipocyte_shift_pct"
+value = -3.8
+decimals = 1
+file = "SYNTHESIS.md"
+quote = "−3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points"
+
+[[claim]]
+key = "composition.myeloid_shift_pct"
+value = 8.1
+decimals = 1
+file = "SYNTHESIS.md"
+quote = "−3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points"
+
+[[claim]]
+key = "composition.endothelial_shift_pct"
+value = -4.6
+decimals = 1
+file = "SYNTHESIS.md"
+quote = "−3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points"
+
+[[claim]]
+key = "CD248.attenuation_pct"
+value = 34
+decimals = 0
+file = "SYNTHESIS.md"
+quote = "Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065"
+
+[[claim]]
+key = "CD248.p"
+value = 0.0002
+decimals = 4
+file = "SYNTHESIS.md"
+quote = "Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065"
+
+[[claim]]
+key = "CD248.adjusted_p"
+value = 0.065
+decimals = 3
+file = "SYNTHESIS.md"
+quote = "Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065"
+
+[[claim]]
+key = "PRJNA940039.genes"
+value = 19487
+decimals = 0
+file = "findings/whole-tissue-control.md"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+
+[[claim]]
+key = "T1.genes_p01"
+value = 288
+decimals = 0
+file = "findings/whole-tissue-control.md"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+
+[[claim]]
+key = "T1.null_median"
+value = 166
+decimals = 0
+file = "findings/whole-tissue-control.md"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+
+[[claim]]
+key = "T1.p"
+value = 0.12
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+
+[[claim]]
+key = "T1.fdr05"
+value = 0
+decimals = 0
+file = "findings/whole-tissue-control.md"
+quote = "| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+
+[[claim]]
+key = "T3.r_control"
+value = 0.73
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+
+[[claim]]
+key = "T3.r_lipedema"
+value = 0.65
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+
+[[claim]]
+key = "T3.r_lipedema_low"
+value = 0.59
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+
+[[claim]]
+key = "T3.r_lipedema_high"
+value = 0.71
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+
+[[claim]]
+key = "GSE143448.without_LIP-12.r"
+value = 0.919
+decimals = 3
+file = "findings/whole-tissue-control.md"
+quote = "r against controls 0.915, 0.919 without LIP-12, 0.945 without LIP-11 and LIP-12"
+
+[[claim]]
+key = "GSE143448.without_LIP-11_LIP-12.r"
+value = 0.945
+decimals = 3
+file = "findings/whole-tissue-control.md"
+quote = "r against controls 0.915, 0.919 without LIP-12, 0.945 without LIP-11 and LIP-12"
+
+[[claim]]
+key = "T4.CYP19A1.lipedema"
+value = 0.56
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
+
+[[claim]]
+key = "T4.CYP19A1.control"
+value = 0.93
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
+
+[[claim]]
+key = "T4.CYP19A1.difference"
+value = -0.37
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
+
+[[claim]]
+key = "T4.CYP19A1.low"
+value = -1.04
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
+
+[[claim]]
+key = "T4.CYP19A1.high"
+value = 0.31
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |"
+
+[[claim]]
+key = "T4.GREB1.lipedema"
+value = 1.28
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
+
+[[claim]]
+key = "T4.GREB1.control"
+value = 1.25
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
+
+[[claim]]
+key = "T4.GREB1.difference"
+value = 0.03
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
+
+[[claim]]
+key = "T4.GREB1.low"
+value = -0.68
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
+
+[[claim]]
+key = "T4.GREB1.high"
+value = 0.75
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |"
+
+[[claim]]
+key = "T4.CACNA2D1.lipedema"
+value = 1.45
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
+
+[[claim]]
+key = "T4.CACNA2D1.control"
+value = 1.08
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
+
+[[claim]]
+key = "T4.CACNA2D1.difference"
+value = 0.37
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
+
+[[claim]]
+key = "T4.CACNA2D1.low"
+value = -0.24
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
+
+[[claim]]
+key = "T4.CACNA2D1.high"
+value = 0.97
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |"
+
+[[claim]]
+key = "T4.PIK3CG.lipedema"
+value = 0.45
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |"
+
+[[claim]]
+key = "T4.PIK3CG.control"
+value = 0.47
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |"
+
+[[claim]]
+key = "T4.PIK3CG.difference"
+value = -0.02
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |"
+
+[[claim]]
+key = "T4.PIK3CG.low"
+value = -0.44
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |"
+
+[[claim]]
+key = "T4.PIK3CG.high"
+value = 0.40
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |"
+
+[[claim]]
+key = "T4.VEGFC.lipedema"
+value = -0.35
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
+
+[[claim]]
+key = "T4.VEGFC.control"
+value = -0.49
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
+
+[[claim]]
+key = "T4.VEGFC.difference"
+value = 0.14
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
+
+[[claim]]
+key = "T4.VEGFC.low"
+value = -0.28
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
+
+[[claim]]
+key = "T4.VEGFC.high"
+value = 0.57
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |"
+
+[[claim]]
+key = "T4.HPSE.lipedema"
+value = 0.26
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
+
+[[claim]]
+key = "T4.HPSE.control"
+value = 0.30
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
+
+[[claim]]
+key = "T4.HPSE.difference"
+value = -0.03
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
+
+[[claim]]
+key = "T4.HPSE.low"
+value = -0.58
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
+
+[[claim]]
+key = "T4.HPSE.high"
+value = 0.52
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |"
+
+[[claim]]
+key = "T4.HAS2.lipedema"
+value = 0.06
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
+
+[[claim]]
+key = "T4.HAS2.control"
+value = -0.31
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
+
+[[claim]]
+key = "T4.HAS2.difference"
+value = 0.37
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
+
+[[claim]]
+key = "T4.HAS2.low"
+value = -0.39
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
+
+[[claim]]
+key = "T4.HAS2.high"
+value = 1.14
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |"
+
+[[claim]]
+key = "T4.HS3ST2.lipedema"
+value = -0.40
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
+
+[[claim]]
+key = "T4.HS3ST2.control"
+value = -0.02
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
+
+[[claim]]
+key = "T4.HS3ST2.difference"
+value = -0.39
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
+
+[[claim]]
+key = "T4.HS3ST2.low"
+value = -1.23
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
+
+[[claim]]
+key = "T4.HS3ST2.high"
+value = 0.46
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |"
+
+[[claim]]
+key = "T4.PRG4.lipedema"
+value = 0.26
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
+
+[[claim]]
+key = "T4.PRG4.control"
+value = -0.55
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
+
+[[claim]]
+key = "T4.PRG4.difference"
+value = 0.81
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
+
+[[claim]]
+key = "T4.PRG4.low"
+value = -0.39
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
+
+[[claim]]
+key = "T4.PRG4.high"
+value = 2.01
+decimals = 2
+file = "findings/whole-tissue-control.md"
+quote = "| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |"
+
+[[claim]]
+key = "blood.leg.fold"
+value = 9
+decimals = 0
+file = "findings/whole-tissue-control.md"
+quote = "about 9-fold\nhigher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"
+
+[[claim]]
+key = "blood.leg.p"
+value = 0.007
+decimals = 3
+file = "findings/whole-tissue-control.md"
+quote = "about 9-fold\nhigher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"
+
+[[claim]]
+key = "blood.abdomen.fold"
+value = 18
+decimals = 0
+file = "findings/whole-tissue-control.md"
+quote = "about 9-fold\nhigher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"
+
+[[claim]]
+key = "blood.abdomen.p"
+value = 0.002
+decimals = 3
+file = "findings/whole-tissue-control.md"
+quote = "about 9-fold\nhigher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"

@@ -1,0 +1,8 @@
+id = "PRJEB94074"
+title = "Fat from four women with lipedema and four controls"
+citation = "Santella 2026. PMID 41580786"
+url = "https://www.ebi.ac.uk/ena/browser/view/PRJEB94074"
+material = "whole_tissue"
+control_basis = "diagnosis"
+unusable = """no woman was sampled at both depots, and the controls are from a different part of the body. The public sample records call all eight samples "leg", but the paper's Table 1 lists control tissue from abdomen and breast and lipedema tissue from arm and upper leg."""
+fix = "Ask the authors for the true body site of each sample. The leg-versus-abdomen question would still need both sites from the same women."

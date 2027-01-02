@@ -1,0 +1,18 @@
+id = "GSE274137"
+title = "Paired abdominal and femoral subcutaneous fat from women with obesity and lipedema"
+citation = "Cifarelli V et al., Diabetes 2025;74(3):308-319. PMID 39652636"
+url = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274137"
+material = "whole_tissue"
+leg_site = "femoral"
+control_basis = "none"
+gene_id = "ensembl"
+samples = "GSE274137.samples.csv"
+caveats = [
+  "No control women. Used alone, it measures normal anatomy.",
+  "Samples taken before weight loss only. The after-weight-loss samples are listed in GEO and not used.",
+  "LIP-12's abdominal library is shallow (3.9 million counts).",
+]
+
+[[file]]
+url = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE274nnn/GSE274137/suppl/GSE274137_LIP_counts.txt.gz"
+sha256 = "4354aa26e66944a4c1e012fa18e399fefad390622067a5726caeb799c64d2edf"

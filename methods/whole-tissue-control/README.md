@@ -26,7 +26,7 @@ export WORK=$PWD/work RAW_DIR=$PWD/raw
 M=methods/whole-tissue-control
 bash data-raw/fetch_geo.sh                       # GSE274137 and the gene annotation
 python3 -I methods/depot-paired/annotate.py      # raw/ens2sym.tsv
-# raw/ref/emont_sat_pseudobulk_cpm.csv: see methods/depot-paired/build_celltype_reference.py
+# raw/ref/emont_sat_pseudobulk_cpm.csv: see methods/depot-surfaceome/build_reference.py
 
 mkdir -p $WORK/ref $WORK/mouse; gcc -O2 -o $WORK/kmer_scan $M/kmer_scan.c
 # From https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/
@@ -48,6 +48,13 @@ hotspots and not quantified.
 
 Used here: kallisto 0.52.0, sra-tools 3.4.1, Python with numpy 2.5.3, pandas 3.0.5, scipy 1.18.1.
 Reads come from the Sequence Read Archive's public Amazon mirror.
+
+## Correction, 1 January 2027
+
+`gene_counts` in `common.py` used to add up reads by the gene name in RefSeq's annotation. RefSeq gives copies of a gene on alternate
+assemblies their own names (`B2M_1`, `HLA-A_3`), so one gene's reads were split between several rows. It now adds them up by
+NCBI GeneID. Genes tested went from 20,027 to 19,487, all tables were regenerated, and no verdict changed.
+[`tools/control-contrast`](../../tools/control-contrast/) found this when it recomputed the page's numbers.
 
 ## Checks on the code
 

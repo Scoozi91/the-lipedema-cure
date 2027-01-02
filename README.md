@@ -39,6 +39,7 @@ decisions about anyone's treatment.
 | How to get the raw data | [data-raw/](data-raw/) |
 | Our derived tables | [data-processed/](data-processed/) |
 | The code that produced all of it | [methods/](methods/) |
+| **To analyse leg-versus-abdomen data properly, ours or your own** | **[tools/control-contrast/](tools/control-contrast/)** |
 | A survey anyone may run, drafted and unfielded | [outreach/](outreach/) |
 
 ### The sections
@@ -60,6 +61,8 @@ literature/       810 PubMed records, 93 registered trials, and the papers and
 data-raw/         Accession numbers and fetch scripts. No bulk data is rehosted
 data-processed/   Every derived table our analyses produced
 methods/          Every script, runnable, with its assumptions documented
+tools/            control-contrast: a tested package that compares lipedema with
+                  control women and will not report one without the other
 outreach/         A drafted patient survey, free to take, never fielded
 ```
 
@@ -222,6 +225,15 @@ A claim with no tag is a definitional or bookkeeping statement.
 ---
 
 ## Reproducing the analyses
+
+The leg-versus-abdomen comparisons with control women run with one command, which installs pinned versions, recomputes
+every published table from the public data and checks the result ([guide](tools/control-contrast/)):
+
+```bash
+tools/control-contrast/run.sh
+```
+
+The individual analyses:
 
 ```bash
 git clone https://github.com/Scoozi91/the-lipedema-cure

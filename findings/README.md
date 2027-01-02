@@ -113,8 +113,8 @@ the affected depot, read as local estrogen excess.
 lipedema one at **r = 0.915** with **90% directional agreement** (95.5% once a
 flagged weak sample pair is dropped). Aromatase is significantly raised in
 gluteofemoral fat **in controls too** (+0.68, p = 0.004), and **GREB1 — the
-estrogen-response readout — has a *larger* gradient in controls (+1.24) than in
-lipedema (+0.78)**. AKR1C1 and AKR1C2 match controls to two decimal places.
+estrogen-response readout — has a *larger* gradient in controls (+1.23) than in
+lipedema (+0.78)**. AKR1C1 and AKR1C2 match controls to within 0.03 log2.
 
 **Aromatase is higher in gluteofemoral fat in everyone.** The intracrine-estrogen
 hypothesis is unchanged in standing — still plausible, still untested — but it has

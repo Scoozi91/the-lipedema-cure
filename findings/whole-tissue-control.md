@@ -18,12 +18,12 @@ result but cannot establish one.
 
 | Test | Result | Verdict |
 |---|---|---|
-| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 20,027 genes | 299 genes at p < 0.01 against 170 expected by relabelling, **p = 0.11**; 0 genes at FDR < 0.05 | **Negative** |
+| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 | **Negative** |
 | **T2** Does lipedema thigh fat differ from control thigh fat? | Yes (p = 0.005), **and so does the spared abdomen** (p = 0.005) | **Not depot disease.** Blood content explains much of it, below |
-| **T3** Was our retraction right once tissue type is matched? | Control women reproduce the GSE274137 depot effect at **r = 0.72**; lipedema women, resampled to the same n, at 0.65 (0.59–0.70) | **Retraction confirmed** |
-| **T4** Twelve genes this repository has argued about | None; smallest unadjusted p = 0.18, every Holm p = 1 | **Negative** |
+| **T3** Was our retraction right once tissue type is matched? | Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71) | **Retraction confirmed** |
+| **T4** Twelve genes this repository has argued about | None; smallest unadjusted p = 0.17, every Holm p = 1 | **Negative** |
 | **T5** OXPHOS up or down? | Up in both cohorts before adjustment; not robust | **Both studies' gene data say up**; whether that is lipedema is unresolved (§4) |
-| **T6** Myeloid content | Thigh lower in lipedema (p = 0.0015), interaction p = 0.030 | **Passed its threshold, then failed to replicate** (§2) |
+| **T6** Myeloid content | Thigh lower in lipedema (p = 0.0013), interaction p = 0.036 | **Passed its threshold, then failed to replicate** (§2) |
 | **T7** Overgrowth hotspot mutations | None called in 36 tissue or 6 stem-cell libraries | **Nothing found; small clones not excluded** (§5) |
 | **W1** Does leg fat respond differently to weight loss? 8 women, GSE274137 | 113 genes against 125.5 expected, p = 0.60 | **Negative** |
 | **R1** Depth outliers in GSE274137 that we never flagged | r against controls 0.915, 0.919 without LIP-12, 0.945 without LIP-11 and LIP-12 | **The earlier conclusion holds** |
@@ -43,15 +43,15 @@ The panel, as thigh-minus-abdomen differences in log2:
 
 | Gene | Lipedema | Control | Difference (95% CI) |
 |---|---|---|---|
-| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.05 to +0.31) |
-| GREB1 | +1.29 | **+1.25** | +0.04 (−0.68 to +0.76) |
-| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.25 to +0.98) |
+| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |
+| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |
+| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |
 | PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |
-| VEGFC | −0.35 | **−0.49** | +0.14 (−0.29 to +0.57) |
-| HPSE | +0.25 | +0.29 | −0.04 (−0.59 to +0.51) |
-| HAS2 | +0.06 | −0.32 | +0.38 (−0.39 to +1.15) |
-| HS3ST2 | −0.40 | −0.02 | −0.38 (−1.23 to +0.47) |
-| PRG4 | +0.26 | −0.55 | +0.81 (−0.40 to +2.02) |
+| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |
+| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |
+| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |
+| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |
+| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |
 
 Aromatase is again higher in leg fat in women **without** lipedema, now in the same
 kind of tissue. The glycosaminoglycan enzymes HPSE, HAS2 and HS3ST2, the last part of the
@@ -64,22 +64,45 @@ not count: the plan required a signal **before** adjustment, and there is none (
 With 15 women and two added covariates, adjusted hits without an unadjusted effect are weak evidence.
 
 One pair, UA0469, failed the label check by a hair (HOXC10 −0.04). The case-control and interaction
-tests (T1, T2, T4, T5, T6) were repeated without it and no verdict changed. Doing so did bring 20 genes to FDR < 0.10, **and
+tests (T1, T2, T4, T5, T6) were repeated without it and no verdict changed. Doing so did bring 21 genes to FDR < 0.10, **and
 those genes are what exposed the contamination in §3.**
+
+Of the 19,487 genes tested on this page, 834 were barely found in the control women (above 1 count per million in fewer
+than 3 of their 12 samples). The [control-contrast package](../tools/control-contrast/) withholds those, and the answer is the same: 253 genes at p < 0.01 against 156 expected,
+p = 0.16, and none at FDR < 0.05
+([report](../data-processed/control-contrast/PRJNA940039_v_PRJNA940039/report.md)).
+
+### Eight more control women, added later
+
+*Post hoc, 1 January 2027.* A second whole-tissue control set turned up after this page was written:
+[GSE306796](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306796), abdominal and anterior thigh fat from eight women
+described as healthy. Set against the nine women with lipedema in GSE274137, it says the same thing. Over the 1,298 genes that
+differ between leg and abdomen in lipedema, the controls follow at r = 0.83, and 92% go the same way. Aromatase is +1.17 in
+lipedema and **+1.03** in these controls. GREB1 is +0.80 and **+1.55**.
+
+Two genes stand out and neither is established. HS3ST2 (+1.12 against +0.06, p = 0.0009) and COL4A4 (+1.09 against +0.20,
+p = 0.0001) miss significance once all 14,021 genes are allowed for. In the PRJNA940039 lipedema women, HS3ST2 goes the
+other way (−0.40) and COL4A4 does not differ clearly from either control group. Four other genes do pass that
+correction, but the two groups come from different laboratories, so none of them can be put down to lipedema.
+
+This control set has limits. The leg samples come from a different part of the leg (femoral in one study, anterior thigh in the
+other). The public record does not say whether the women were examined for lipedema, and no paper is linked to it yet.
+[Full comparison](../data-processed/control-contrast/GSE274137_v_GSE306796/report.md) ·
+[how it is computed](../tools/control-contrast/).
 
 ## 2. The one result that passed, and why we do not believe it
 
 Myeloid cell content rises from abdomen to thigh in control women and did not rise
-in these lipedema women (interaction p = 0.030). It would fit Straub's report of reduced
+in these lipedema women (interaction p = 0.036). It would fit Straub's report of reduced
 inflammation. We tried to break it *post hoc* and it broke:
 
 - **It does not replicate.** In the other lipedema cohort, GSE274137, myeloid content
   rises from abdomen to thigh by **+0.59** log2 (p = 0.008). The controls here rise by +0.63.
   The lipedema women here rise by +0.05.
-- **It leans on single women.** Leaving one out takes p as high as 0.079. A macrophage-only gene score
+- **It leans on single women.** Leaving one out takes p as high as 0.092. A macrophage-only gene score
   holds up better (p = 0.010, worst case 0.027), so the failed replication is the
   stronger objection.
-- It was one of three readings of the same variable, and p = 0.030 does not survive
+- It was one of three readings of the same variable, and p = 0.036 does not survive
   correcting for three.
 
 ## 3. Two quality problems in PRJNA940039
@@ -90,7 +113,7 @@ authors detected or corrected for either, and we have not been able to read the 
 
 **Control samples contain far more blood.** Haemoglobin transcripts are about 9-fold
 higher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002).
-After adjusting for it, the 421 thigh and 35 abdominal genes at FDR < 0.05 both fall to
+After adjusting for it, the 448 thigh and 64 abdominal genes at FDR < 0.05 both fall to
 **zero**. Blood brings white cells with it, so "less inflammation in lipedema" and "less blood in the
 lipedema samples" cannot be separated in these data. Because blood content tracks group so
 closely, the adjustment could also remove a real difference.
@@ -140,18 +163,18 @@ fold change for **all 49** OXPHOS genes it lists, all 7 TCA genes and all 4 β-o
 Its Figure 3B likewise plots those pathways with positive scores. The sign is not in doubt, because the
 same table gives AKT1 as +0.76, which the text describes as increased.
 
-Our re-quantification of the public reads agrees with that table: r = 0.93 over 849 genes, with 845 in the
-same direction. OXPHOS is higher in lipedema for all 78 genes we measured (mean +0.99 log2), with the TCA cycle
+Our re-quantification of the public reads agrees with that table: r = 0.93 over 849 genes, with 847 in the
+same direction. OXPHOS is higher in lipedema for all 78 genes we measured (mean +0.98 log2), with the TCA cycle
 (+0.90) and β-oxidation (+0.72) the same way. The strength depends on normalisation (75 of 79 genes up but
 p = 0.11 by plain library size). We may be misreading how the abstract uses "downregulation", and only the
 authors can say. *(Found 1 January 2027, after the first version of this page, which said we could not explain
 the difference. Check: [`published_table_check.py`](../methods/whole-tissue-control/published_table_check.py).)*
 
-**In PRJNA940039 OXPHOS is also up**, in the thigh (p = 0.047) and more clearly in the
-*spared* abdomen (p = 0.003), with no thigh-specific component (p = 0.82; of the four covariate sets we tried afterwards, only
-blood plus mouse gave p < 0.05, at 0.045). The thigh
-effect disappears once adipocyte content is taken into account (p = 0.55); the abdominal
-one weakens but stays (p = 0.029), then goes when blood is adjusted for (p = 0.12).
+**In PRJNA940039 OXPHOS is also up**, in the thigh (p = 0.044) and more clearly in the
+*spared* abdomen (p = 0.003), with no thigh-specific component (p = 0.87; of the four covariate sets we tried afterwards, only
+blood plus mouse gave p < 0.05, at 0.037). The thigh
+effect disappears once adipocyte content is taken into account (p = 0.54); the abdominal
+one weakens but stays (p = 0.032), then goes when blood is adjusted for (p = 0.13).
 
 So no cohort we can re-analyse shows OXPHOS genes going down in lipedema, and neither upward signal can be
 separated from tissue composition or sampling site. The stage-trajectory explanation has
@@ -159,7 +182,7 @@ lost its evidence. Respirometry is still what would settle it.
 
 **AKT1** is not raised in PRJNA940039: thigh −0.02 log2 (p = 0.89), interaction −0.05
 (p = 0.72). A direct test of whether the published signature is simply a body-site signature (S2) was
-inconclusive: r = 0.11, permutation p = 0.24. *(Added later on 1 January 2027: the same question asked of
+inconclusive: r = 0.12, permutation p = 0.24. *(Added later on 1 January 2027: the same question asked of
 the study's DNA methylation gave [a clearer answer](methylation-body-site.md).)*
 
 ## 5. Overgrowth mutations: nothing found, and limited power to find it
@@ -209,6 +232,11 @@ sequencing of paired tissue and blood is still the decisive test.
   each PRJEB94074 sample.
 
 ### Limits
+
+**Corrected on 1 January 2027.** The first version of this page counted more than 600 extra copies of genes on alternate versions
+of the reference genome, such as HLA-A, as if they were separate genes. Every number here has been recomputed with each
+gene counted once. Most changes are in the last digit, and **no verdict changed**
+([C‑21](../SYNTHESIS.md#111-changes-in-this-revision)).
 
 Cell fractions are estimated, not measured. Quantification used the first 10 million read pairs
 of each library (r = 0.997 against the full 19.9 million in the one library compared). Age, BMI and

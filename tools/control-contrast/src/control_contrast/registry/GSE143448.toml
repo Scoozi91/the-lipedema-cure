@@ -1,0 +1,19 @@
+id = "GSE143448"
+title = "Isolated abdominal and gluteofemoral fat cells from premenopausal women"
+citation = "Divoux A et al., J Endocr Soc 2020;4(6):bvaa042. PMID 32500109"
+url = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143448"
+material = "isolated_adipocytes"
+leg_site = "gluteofemoral"
+control_basis = "not_recorded"
+gene_id = "entrez"
+samples = "GSE143448.samples.csv"
+caveats = [
+  "Isolated fat cells, not tissue: genes of blood vessels, immune cells and fibroblasts are not comparable with tissue.",
+  "Women were recruited by body shape (5 apple, 5 pear). The record does not say whether anyone was examined for lipedema.",
+  "Samples are paired by GEO accession. The authors' own spreadsheets number six of the women differently.",
+  "Sub9's gluteofemoral library detects fewer genes than the others.",
+]
+
+[[file]]
+url = "https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/GSE143nnn/GSE143448_raw_counts_GRCh38.p13_NCBI.tsv.gz"
+sha256 = "b1201112daf26ce42785007d15edbd0d6397802bc904168ea0b16032ed9455f3"

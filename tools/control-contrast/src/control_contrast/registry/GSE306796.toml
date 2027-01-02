@@ -1,0 +1,17 @@
+id = "GSE306796"
+title = "Abdominal and anterior thigh subcutaneous fat from healthy women"
+citation = "Karastergiou K, Sun Y, Albu J, Fried SK. GEO series GSE306796 (no linked publication on 1 January 2027)"
+url = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306796"
+material = "whole_tissue"
+leg_site = "anterior thigh"
+control_basis = "not_recorded"
+gene_id = "ensembl"
+samples = "GSE306796.samples.csv"
+caveats = [
+  "Described as healthy. The record does not say whether anyone was examined for lipedema.",
+  "Only women with both an abdominal and a thigh sample are used. Men and gluteal samples are not.",
+]
+
+[[file]]
+url = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306796/suppl/GSE306796_bulk_adipose_matrix.txt.gz"
+sha256 = "56568be51df7f5933ac1a06dded0b1c60a2ce5857c9a0103fb3fe539b34ae077"

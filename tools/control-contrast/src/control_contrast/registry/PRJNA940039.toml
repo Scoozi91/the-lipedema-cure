@@ -1,0 +1,22 @@
+id = "PRJNA940039"
+title = "Paired abdominal and thigh subcutaneous fat from women with and without lipedema"
+citation = "Straub et al., Metabolism 2025. PMID 40097137"
+url = "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940039"
+material = "whole_tissue"
+leg_site = "thigh"
+control_basis = "diagnosis"
+gene_id = "entrez"
+samples = "PRJNA940039.samples.csv"
+covariates = ["mouse_pairs_per_500k"]
+caveats = [
+  "The only public dataset with both arms in one study: 9 lipedema and 6 control women with both depots.",
+  "Counts are ours, from the first 10 million read pairs of each library (kallisto, RefSeq GRCh38.p14). No count file is public.",
+  "The control samples contain far more blood than the lipedema samples.",
+  "The libraries contain mouse liver RNA, mostly the lipedema thigh ones. mouse_pairs_per_500k counts the read pairs that carry a mouse-only liver sequence.",
+  "UA0469's thigh sample narrowly fails the positional-gene check.",
+  "Age, BMI and disease stage are not in the public record.",
+]
+
+[[file]]
+path = "../data/PRJNA940039_counts.csv.gz"
+sha256 = "ddb847ae2d5745a84b7dd492dfc9f38d19917989fbe237aec6b9b6afb9b8d846"

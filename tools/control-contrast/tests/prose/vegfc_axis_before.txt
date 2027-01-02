@@ -1,0 +1,17 @@
+## 5. The lymphatic/VEGF-C axis, replicated
+
+| Gene | log2FC pre | p pre | log2FC post | p post |
+|---|---|---|---|---|
+| **VEGFC** | **−0.66** | **0.0002** | −0.40 | 0.0068 |
+| **FLT4** (VEGFR3) | −0.50 | 0.018 | −0.39 | 0.015 |
+| LYVE1 | +0.60 | 0.0057 | +0.57 | 0.0021 |
+| PDPN | +0.68 | 0.0033 | +0.12 | 0.69 |
+
+VEGFC and its receptor FLT4 are **lower** in the affected depot while lymphatic endothelial markers
+LYVE1 and PDPN are **higher** — i.e. more lymphatic endothelium with less VEGF-C signalling
+capacity. This is the same cohort as Cifarelli 2025, so it is not independent of that paper, but it
+sharpens
+[contradiction 4](../knowledge-base/11-open-questions-and-gaps.md#112-the-four-direct-contradictions)
+(serum VEGF-C up, tissue VEGF-C down) into something concrete: the deficit is in *local* VEGF-C
+signalling, in the depot that is diseased.
+

@@ -1,0 +1,67 @@
+# The clean-machine test for tools/control-contrast: nothing is installed or cached beforehand.
+name: control-contrast
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/control-contrast/**"
+      - "data-processed/control-contrast/**"
+      - "methods/control-contrast/**"
+      - "**.md"
+      - ".github/workflows/control-contrast.yml"
+  pull_request:
+    paths:
+      - "tools/control-contrast/**"
+      - "data-processed/control-contrast/**"
+      - "methods/control-contrast/**"
+      - "**.md"
+      - ".github/workflows/control-contrast.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    name: every published output, ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install uv==0.11.32
+      - run: >
+          uv run --project tools/control-contrast --locked --no-dev
+          control-contrast reproduce --check data-processed/control-contrast
+
+  reproduce-without-uv:
+    name: run.sh with plain Python 3.12 and pip
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: tools/control-contrast/run.sh
+
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install uv==0.11.32
+      - run: uv run --locked ruff check
+        working-directory: tools/control-contrast
+      - run: uv run --locked pytest
+        working-directory: tools/control-contrast
+      - name: no claim in the repository lacks its control result
+        run: python3 -I methods/control-contrast/check_control_contrast.py

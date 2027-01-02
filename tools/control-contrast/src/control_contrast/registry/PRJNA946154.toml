@@ -1,0 +1,8 @@
+id = "PRJNA946154"
+title = "Cultured adipose stem cells, three lipedema and three control"
+citation = "BioProject PRJNA946154"
+url = "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA946154"
+material = "cultured_stem_cells"
+control_basis = "diagnosis"
+unusable = "the public record gives no paired leg and abdominal sample for any woman."
+fix = "Ask the authors whether leg and abdominal cells were grown from the same women. If so, add a sample sheet."

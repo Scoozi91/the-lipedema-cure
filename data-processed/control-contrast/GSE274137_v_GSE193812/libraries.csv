@@ -1,0 +1,27 @@
+library,dataset,subject,arm,depot,million_counts,genes_over_1cpm,haemoglobin_cpm,HOXA5_cpm,HOXC10_cpm,XIST_cpm,RPS4Y1_cpm,warnings
+LIP-01Pre_Human_abdominal_fat,GSE274137,LIP-01,lipedema,abdomen,21.076,14997,4.5076,27.615,9.2524,2054.3,0.0,
+LIP-01Pre_Human_femoral_fat,GSE274137,LIP-01,lipedema,leg,25.865,15057,9.3563,7.2686,12.952,1850.9,0.0,
+LIP-02Pre_Human_abdominal_fat,GSE274137,LIP-02,lipedema,abdomen,16.284,15230,12.405,21.863,5.7727,2313.4,0.0,
+LIP-02Pre_Human_femoral_fat,GSE274137,LIP-02,lipedema,leg,21.85,15117,3.4782,4.3936,14.416,2311.8,0.0,
+LIP-05Pre_Human_abdominal_fat,GSE274137,LIP-05,lipedema,abdomen,22.905,14840,0.52391,27.898,10.784,2072.6,0.0,
+LIP-05Pre_Human_femoral_fat,GSE274137,LIP-05,lipedema,leg,23.703,15260,1.35,5.4423,15.61,2163.2,0.0,
+LIP-07Pre_Human_abdominal_fat,GSE274137,LIP-07,lipedema,abdomen,26.496,14731,2.7174,26.117,6.7557,1951.6,0.0,
+LIP-07Pre_Human_femoral_fat,GSE274137,LIP-07,lipedema,leg,22.482,14899,1.4233,7.428,12.988,2009.4,0.0,
+LIP-09Pre_Human_abdominal_fat,GSE274137,LIP-09,lipedema,abdomen,22.261,15037,2.8749,29.199,8.7147,2303.1,0.0,
+LIP-09Pre_Human_femoral_fat,GSE274137,LIP-09,lipedema,leg,20.78,15294,35.37,5.3416,16.747,2318.4,0.0,
+LIP-10Pre_Human_abdominal_fat,GSE274137,LIP-10,lipedema,abdomen,20.759,14853,1.2525,31.601,7.4184,2081.7,0.0,
+LIP-10Pre_Human_femoral_fat,GSE274137,LIP-10,lipedema,leg,21.619,14987,1.8502,5.597,12.998,2019.8,0.0,
+LIP-11Pre_Human_abdominal_fat,GSE274137,LIP-11,lipedema,abdomen,19.741,14954,1.1144,24.416,8.5101,1926.2,0.0,
+LIP-11Pre_Human_femoral_fat,GSE274137,LIP-11,lipedema,leg,7.8529,15234,6.3671,3.3109,14.899,1827.5,0.0,low depth (cohort median 22.1M)
+LIP-12Pre_Human_abdominal_fat,GSE274137,LIP-12,lipedema,abdomen,3.7177,15441,0.0,25.285,4.5728,2243.6,0.0,low depth (cohort median 22.1M)
+LIP-12Pre_Human_femoral_fat,GSE274137,LIP-12,lipedema,leg,23.671,15227,13.096,4.8582,20.616,2283.0,0.0,
+LIP-16Pre_Human_abdominal_fat,GSE274137,LIP-16,lipedema,abdomen,22.99,14913,17.573,23.445,7.5686,2233.5,0.0,
+LIP-16Pre_Human_femoral_fat,GSE274137,LIP-16,lipedema,leg,23.941,15181,3.0074,4.5528,14.243,1961.5,0.0,
+ABD:Ctr.R1,GSE193812,R1,control,abdomen,11.96,15585,2308.4,19.816,5.2675,321.9,0.0,
+GF:Ctr.R1,GSE193812,R1,control,leg,24.542,15462,7045.0,2.0373,8.027,322.51,0.0,
+ABD:Ctr.R2,GSE193812,R2,control,abdomen,35.571,15124,2244.9,19.651,6.0724,225.72,0.0,
+GF:Ctr.R2,GSE193812,R2,control,leg,18.155,15338,785.56,2.754,12.118,312.47,0.0,
+ABD:Ctr.R3,GSE193812,R3,control,abdomen,18.277,15174,2439.4,17.235,7.7693,271.05,0.0,
+GF:Ctr.R3,GSE193812,R3,control,leg,14.354,15336,8383.3,3.3441,8.6388,309.12,0.0,
+ABD:Ctr.R4,GSE193812,R4,control,abdomen,13.766,15418,1376.8,21.066,9.2981,357.9,0.0,positional genes disagree with the depot labels
+GF:Ctr.R4,GSE193812,R4,control,leg,4.9368,15407,1495.1,18.636,5.4691,354.28,0.0,low depth (cohort median 16.3M); positional genes disagree with the depot labels

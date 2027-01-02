@@ -1,0 +1,24 @@
+id = "GSE193812"
+title = "Cultured abdominal and gluteofemoral adipose stem cells from premenopausal women"
+citation = "Divoux A et al., Cells 2022;11(5):848. PMID 35269469"
+url = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193812"
+material = "cultured_stem_cells"
+leg_site = "gluteofemoral"
+control_basis = "not_recorded"
+gene_id = "symbol"
+samples = "GSE193812.samples.csv"
+caveats = [
+  "Cells grown in culture, not tissue.",
+  "Four women, all apple-shaped. They are controls for polycystic ovary syndrome; the record does not say whether anyone was examined for lipedema.",
+  "The four women with polycystic ovary syndrome are not used.",
+]
+
+[[file]]
+url = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193812/suppl/GSE193812_countData.ABD.txt.gz"
+sha256 = "efbeefc32d16d0c6a1272af0c29093a87d7811f64af21754aef4de5e63fbf533"
+prefix = "ABD:"
+
+[[file]]
+url = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193812/suppl/GSE193812_countData.GF.txt.gz"
+sha256 = "beaa3c779378cf9d7321252372ee35d0a94c7857db1d1f54ec41444744d0910a"
+prefix = "GF:"

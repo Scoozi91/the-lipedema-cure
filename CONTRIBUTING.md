@@ -43,8 +43,9 @@ Three requirements, in order of importance:
 1. **A control comparison.** This repository's central lesson is that comparing
    affected to spared tissue *within* patients, without doing the same comparison
    in people who do not have the disease, mostly measures normal anatomy. Any
-   analysis of depot differences must run against public control data —
-   `methods/depot-paired/control_comparison_v2.py` is the gate.
+   analysis of depot differences must run against public control data.
+   [`tools/control-contrast/`](tools/control-contrast/) does this for you, and
+   [takes new datasets](tools/control-contrast/docs/ADDING-A-DATASET.md).
 2. **It must run from a clean clone**, reading raw data via
    `data-raw/fetch_geo.sh` and writing to `data-processed/`.
 3. **State what would falsify it**, in the script's own docstring.

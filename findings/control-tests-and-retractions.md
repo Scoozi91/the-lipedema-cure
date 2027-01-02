@@ -30,19 +30,19 @@ adipocytes instead of cultured stem cells, and a documented sample-level sensiti
 | Gene | Lipedema | Control | Interaction | Verdict |
 |---|---|---|---|---|
 | **CYP19A1** (aromatase) | +1.13 | **+0.68 (p=0.004)** | +0.45 | **Depot biology.** Significantly raised in gluteofemoral fat in control women too |
-| **GREB1** (estrogen output) | +0.78 | **+1.24 (p=0.002)** | **−0.45** | **Worse than dead.** The estrogen-response gradient is *larger* in controls than in lipedema |
+| **GREB1** (estrogen output) | +0.78 | **+1.23 (p=0.002)** | **−0.45** | **Worse than dead.** The estrogen-response gradient is *larger* in controls than in lipedema |
 | ESR1 | −0.43 | −0.25 | −0.18 | Depot biology |
-| **AKR1C1** | +0.29 | +0.26 | **+0.03** | **Identical to controls** |
-| **AKR1C2** | +0.23 | +0.23 | **+0.00** | **Identical to controls** |
+| **AKR1C1** | +0.29 | +0.26 | **+0.03** | **Nearly identical to controls** |
+| **AKR1C2** | +0.23 | +0.23 | **+0.00** | **The same in controls** |
 | **PIK3CG** | +0.40 | +0.27 (p=0.136) | +0.13 | **Not supported.** Weak and in-line with controls |
-| **VEGFC** | −0.66 | **−0.72 (p=0.005)** | +0.05 | **Identical to controls** |
-| FLT4 | −0.50 | −0.52 (p=0.070) | +0.02 | Identical to controls |
+| **VEGFC** | −0.66 | **−0.72 (p=0.005)** | +0.05 | **Nearly identical to controls** |
+| FLT4 | −0.50 | −0.52 (p=0.070) | +0.02 | Nearly identical to controls |
 | CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 | **negative** | Larger in controls (but see the composition caveat — not comparable) |
 | ANGPTL8 | +1.65 | **+0.84 (p=0.004)** | +0.81 | **Does not survive** — significant in controls too |
 | COL5A1 | +0.28 | +0.09 | +0.19 | Too small to matter |
 
 **The estrogen hypothesis gets no support from expression data, and the GREB1 result points mildly
-the other way.** The AKR1C and VEGF-C findings are, to two decimal places, normal leg-fat biology.
+the other way.** The AKR1C and VEGF-C findings are, to within 0.06 log2, normal leg-fat biology.
 
 ## 2. Does anything survive as lipedema-specific? **Almost certainly not — and I can show why.**
 

@@ -1,0 +1,9 @@
+library,subject,arm,depot
+ABD:Ctr.R1,R1,control,abdomen
+GF:Ctr.R1,R1,control,leg
+ABD:Ctr.R2,R2,control,abdomen
+GF:Ctr.R2,R2,control,leg
+ABD:Ctr.R3,R3,control,abdomen
+GF:Ctr.R3,R3,control,leg
+ABD:Ctr.R4,R4,control,abdomen
+GF:Ctr.R4,R4,control,leg

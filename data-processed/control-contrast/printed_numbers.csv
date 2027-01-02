@@ -1,0 +1,142 @@
+key,printed,recomputed,decimals,state,why,fix,file,quote
+GSE274137.genes_kept,18215.0,18215.0,0,ok,,,findings/depot-paired-expression.md,"18,215 of 62,754 genes retained"
+GSE274137.Pre.fdr05,530.0,530.0,0,ok,,,findings/depot-paired-expression.md,"530 genes at FDR<0.05 before weight loss (230 up in the affected depot,"
+GSE274137.Pre.up,230.0,230.0,0,ok,,,findings/depot-paired-expression.md,"530 genes at FDR<0.05 before weight loss (230 up in the affected depot,"
+GSE274137.Pre.down,300.0,300.0,0,ok,,,findings/depot-paired-expression.md,300 down); 245 after weight loss
+GSE274137.Post.fdr05,245.0,245.0,0,ok,,,findings/depot-paired-expression.md,300 down); 245 after weight loss
+GSE193812.genes,467.0,467.0,0,ok,,,findings/depot-paired-expression.md,across the 467 lipedema-significant genes measurable in both datasets
+GSE193812.r,0.929,0.92919,3,ok,,,findings/depot-paired-expression.md,"**Correlation of the depot effect, lipedema vs controls: r = 0.929**"
+GSE193812.same_direction_pct,89.3,89.293,1,ok,,,findings/depot-paired-expression.md,**89.3% of lipedema-significant genes move in the same direction in control women**
+gene.CYP19A1.lipedema,1.13,1.1282,2,ok,,,findings/depot-paired-expression.md,| **CYP19A1** (aromatase) | **+1.13** | **+1.13** |
+stem.CYP19A1.control,1.13,1.1317,2,ok,,,findings/depot-paired-expression.md,| **CYP19A1** (aromatase) | **+1.13** | **+1.13** |
+gene.GREB1.lipedema,0.78,0.7802,2,ok,,,findings/depot-paired-expression.md,| **GREB1** (estrogen response) | **+0.78** | **+0.75** |
+stem.GREB1.control,0.75,0.75045,2,ok,,,findings/depot-paired-expression.md,| **GREB1** (estrogen response) | **+0.78** | **+0.75** |
+gene.ESR1.lipedema,-0.43,-0.42706,2,ok,,,findings/depot-paired-expression.md,| **ESR1** | **−0.43** | **−0.46** |
+stem.ESR1.control,-0.46,-0.46091,2,ok,,,findings/depot-paired-expression.md,| **ESR1** | **−0.43** | **−0.46** |
+GSE143448.all.r_all,0.734,0.7343,3,ok,,,findings/control-tests-and-retractions.md,| All 10 control women | 0.734 | **0.915** | **90.2%** |
+GSE143448.all.r,0.915,0.91527,3,ok,,,findings/control-tests-and-retractions.md,| All 10 control women | 0.734 | **0.915** | **90.2%** |
+GSE143448.all.same_direction_pct,90.2,90.192,1,ok,,,findings/control-tests-and-retractions.md,| All 10 control women | 0.734 | **0.915** | **90.2%** |
+GSE143448.without_Sub9.r_all,0.73,0.72956,3,ok,,,findings/control-tests-and-retractions.md,"| Sensitivity: 9 women, weak Sub9 pair dropped | 0.730 | **0.915** | **95.5%** |"
+GSE143448.without_Sub9.r,0.915,0.91479,3,ok,,,findings/control-tests-and-retractions.md,"| Sensitivity: 9 women, weak Sub9 pair dropped | 0.730 | **0.915** | **95.5%** |"
+GSE143448.without_Sub9.same_direction_pct,95.5,95.522,1,ok,,,findings/control-tests-and-retractions.md,"| Sensitivity: 9 women, weak Sub9 pair dropped | 0.730 | **0.915** | **95.5%** |"
+gene.CYP19A1.control,0.68,0.68367,2,ok,,,findings/control-tests-and-retractions.md,| **CYP19A1** (aromatase) | +1.13 | **+0.68 (p=0.004)** |
+gene.CYP19A1.control_p,0.004,0.0035929,3,ok,,,findings/control-tests-and-retractions.md,| **CYP19A1** (aromatase) | +1.13 | **+0.68 (p=0.004)** |
+gene.GREB1.control,1.23,1.2346,2,ok,,,findings/control-tests-and-retractions.md,| **GREB1** (estrogen output) | +0.78 | **+1.23 (p=0.002)** |
+gene.GREB1.control_p,0.002,0.0015998,3,ok,,,findings/control-tests-and-retractions.md,| **GREB1** (estrogen output) | +0.78 | **+1.23 (p=0.002)** |
+gene.ESR1.control,-0.25,-0.25006,2,ok,,,findings/control-tests-and-retractions.md,| ESR1 | −0.43 | −0.25 |
+gene.AKR1C1.lipedema,0.29,0.28701,2,ok,,,findings/control-tests-and-retractions.md,| **AKR1C1** | +0.29 | +0.26 |
+gene.AKR1C1.control,0.26,0.26005,2,ok,,,findings/control-tests-and-retractions.md,| **AKR1C1** | +0.29 | +0.26 |
+gene.AKR1C2.lipedema,0.23,0.22925,2,ok,,,findings/control-tests-and-retractions.md,| **AKR1C2** | +0.23 | +0.23 |
+gene.AKR1C2.control,0.23,0.22626,2,ok,,,findings/control-tests-and-retractions.md,| **AKR1C2** | +0.23 | +0.23 |
+gene.PIK3CG.lipedema,0.4,0.4034,2,ok,,,findings/control-tests-and-retractions.md,| **PIK3CG** | +0.40 | +0.27 (p=0.136) |
+gene.PIK3CG.control,0.27,0.27222,2,ok,,,findings/control-tests-and-retractions.md,| **PIK3CG** | +0.40 | +0.27 (p=0.136) |
+gene.PIK3CG.control_p,0.136,0.13615,3,ok,,,findings/control-tests-and-retractions.md,| **PIK3CG** | +0.40 | +0.27 (p=0.136) |
+gene.VEGFC.lipedema,-0.66,-0.66443,2,ok,,,findings/control-tests-and-retractions.md,| **VEGFC** | −0.66 | **−0.72 (p=0.005)** |
+gene.VEGFC.control,-0.72,-0.71765,2,ok,,,findings/control-tests-and-retractions.md,| **VEGFC** | −0.66 | **−0.72 (p=0.005)** |
+gene.VEGFC.control_p,0.005,0.0053263,3,ok,,,findings/control-tests-and-retractions.md,| **VEGFC** | −0.66 | **−0.72 (p=0.005)** |
+gene.FLT4.lipedema,-0.5,-0.50439,2,ok,,,findings/control-tests-and-retractions.md,| FLT4 | −0.50 | −0.52 (p=0.070) |
+gene.FLT4.control,-0.52,-0.52072,2,ok,,,findings/control-tests-and-retractions.md,| FLT4 | −0.50 | −0.52 (p=0.070) |
+gene.FLT4.control_p,0.07,0.070209,3,ok,,,findings/control-tests-and-retractions.md,| FLT4 | −0.50 | −0.52 (p=0.070) |
+gene.CD163.lipedema,0.41,0.40818,2,ok,,,findings/control-tests-and-retractions.md,| CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 |
+gene.CD163.control,0.83,0.8254,2,ok,,,findings/control-tests-and-retractions.md,| CD163 / MRC1 / CSF1R | +0.41 / +0.41 / +0.25 | +0.83 / +0.62 / +0.53 |
+gene.ANGPTL8.lipedema,1.65,1.6532,2,ok,,,findings/control-tests-and-retractions.md,| ANGPTL8 | +1.65 | **+0.84 (p=0.004)** |
+gene.ANGPTL8.control,0.84,0.84442,2,ok,,,findings/control-tests-and-retractions.md,| ANGPTL8 | +1.65 | **+0.84 (p=0.004)** |
+gene.ANGPTL8.control_p,0.004,0.0042304,3,ok,,,findings/control-tests-and-retractions.md,| ANGPTL8 | +1.65 | **+0.84 (p=0.004)** |
+gene.COL5A1.lipedema,0.28,0.28414,2,ok,,,findings/control-tests-and-retractions.md,| COL5A1 | +0.28 | +0.09 |
+gene.COL5A1.control,0.09,0.090982,2,ok,,,findings/control-tests-and-retractions.md,| COL5A1 | +0.28 | +0.09 |
+candidates.tracking_any_panel,30.0,30.0,0,ok,,,findings/control-tests-and-retractions.md,"**30 of the top 40 candidates correlate at |r| > 0.5 with a non-adipocyte composition shift;
+19 of 40 with the myeloid panel alone.**"
+candidates.tracking_myeloid,19.0,19.0,0,ok,,,findings/control-tests-and-retractions.md,"**30 of the top 40 candidates correlate at |r| > 0.5 with a non-adipocyte composition shift;
+19 of 40 with the myeloid panel alone.**"
+candidates.PRG4.myeloid_r,0.84,0.83624,2,ok,,,findings/control-tests-and-retractions.md,| **PRG4** | **+0.84** |
+candidates.HS3ST2.myeloid_r,0.58,0.57899,2,ok,,,findings/control-tests-and-retractions.md,| **HS3ST2** | **+0.58** |
+gene.HPSE.control,0.19,0.19444,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HPSE.control_p,0.28,0.28339,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HAS2.control,0.03,0.034701,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HAS2.control_p,0.91,0.91358,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HS3ST2.control,0.09,0.08529,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HS3ST2.control_p,0.58,0.57672,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HPSE.lipedema,0.6,0.59658,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HAS2.lipedema,0.51,0.50535,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.HS3ST2.lipedema,1.09,1.0851,2,ok,,,findings/depot-paired-expression.md,"HPSE is +0.19 (p = 0.28), HAS2 +0.03
+> (p = 0.91) and HS3ST2 +0.09 (p = 0.58), against +0.60, +0.51 and +1.09 here."
+gene.CCN2.control,0.64,0.63705,2,ok,,,findings/depot-paired-expression.md,**CCN2 is not** — controls give +0.64
+gene.SCN7A.control,-0.61,-0.61476,2,ok,,,findings/depot-paired-expression.md,SCN7A −0.61
+composition.adipocyte_shift_pct,-3.8,-3.8198,1,ok,,,SYNTHESIS.md,−3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points
+composition.myeloid_shift_pct,8.1,8.0935,1,ok,,,SYNTHESIS.md,−3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points
+composition.endothelial_shift_pct,-4.6,-4.556,1,ok,,,SYNTHESIS.md,−3.8 adipocyte / +8.1 myeloid / −4.6 endothelial percentage points
+CD248.attenuation_pct,34.0,33.709,0,ok,,,SYNTHESIS.md,Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065
+CD248.p,0.0002,0.00020863,4,ok,,,SYNTHESIS.md,Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065
+CD248.adjusted_p,0.065,0.064697,3,ok,,,SYNTHESIS.md,Composition correction attenuates it 34% and takes it from *p* = 0.0002 to *p* = 0.065
+PRJNA940039.genes,19487.0,19487.0,0,ok,,,findings/whole-tissue-control.md,"| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+T1.genes_p01,288.0,288.0,0,ok,,,findings/whole-tissue-control.md,"| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+T1.null_median,166.0,166.0,0,ok,,,findings/whole-tissue-control.md,"| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+T1.p,0.12,0.12308,2,ok,,,findings/whole-tissue-control.md,"| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+T1.fdr05,0.0,0.0,0,ok,,,findings/whole-tissue-control.md,"| **T1** Does lipedema change the thigh-abdomen difference at all? 9 v 6 women, 19,487 genes | 288 genes at p < 0.01 against 166 expected by relabelling, **p = 0.12**; 0 genes at FDR < 0.05 |"
+T3.r_control,0.73,0.72619,2,ok,,,findings/whole-tissue-control.md,"Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+T3.r_lipedema,0.65,0.65245,2,ok,,,findings/whole-tissue-control.md,"Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+T3.r_lipedema_low,0.59,0.59352,2,ok,,,findings/whole-tissue-control.md,"Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+T3.r_lipedema_high,0.71,0.71214,2,ok,,,findings/whole-tissue-control.md,"Control women reproduce the GSE274137 depot effect at **r = 0.73**; lipedema women, resampled to the same n, at 0.65 (0.59–0.71)"
+GSE143448.without_LIP-12.r,0.919,0.91899,3,ok,,,findings/whole-tissue-control.md,"r against controls 0.915, 0.919 without LIP-12, 0.945 without LIP-11 and LIP-12"
+GSE143448.without_LIP-11_LIP-12.r,0.945,0.94463,3,ok,,,findings/whole-tissue-control.md,"r against controls 0.915, 0.919 without LIP-12, 0.945 without LIP-11 and LIP-12"
+T4.CYP19A1.lipedema,0.56,0.55742,2,ok,,,findings/whole-tissue-control.md,| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |
+T4.CYP19A1.control,0.93,0.92589,2,ok,,,findings/whole-tissue-control.md,| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |
+T4.CYP19A1.difference,-0.37,-0.36847,2,ok,,,findings/whole-tissue-control.md,| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |
+T4.CYP19A1.low,-1.04,-1.0422,2,ok,,,findings/whole-tissue-control.md,| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |
+T4.CYP19A1.high,0.31,0.30526,2,ok,,,findings/whole-tissue-control.md,| CYP19A1 (aromatase) | +0.56 | **+0.93** | −0.37 (−1.04 to +0.31) |
+T4.GREB1.lipedema,1.28,1.2788,2,ok,,,findings/whole-tissue-control.md,| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |
+T4.GREB1.control,1.25,1.2463,2,ok,,,findings/whole-tissue-control.md,| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |
+T4.GREB1.difference,0.03,0.032575,2,ok,,,findings/whole-tissue-control.md,| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |
+T4.GREB1.low,-0.68,-0.68243,2,ok,,,findings/whole-tissue-control.md,| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |
+T4.GREB1.high,0.75,0.74758,2,ok,,,findings/whole-tissue-control.md,| GREB1 | +1.28 | **+1.25** | +0.03 (−0.68 to +0.75) |
+T4.CACNA2D1.lipedema,1.45,1.4459,2,ok,,,findings/whole-tissue-control.md,| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |
+T4.CACNA2D1.control,1.08,1.0805,2,ok,,,findings/whole-tissue-control.md,| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |
+T4.CACNA2D1.difference,0.37,0.36546,2,ok,,,findings/whole-tissue-control.md,| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |
+T4.CACNA2D1.low,-0.24,-0.24243,2,ok,,,findings/whole-tissue-control.md,| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |
+T4.CACNA2D1.high,0.97,0.97336,2,ok,,,findings/whole-tissue-control.md,| CACNA2D1 | +1.45 | **+1.08** | +0.37 (−0.24 to +0.97) |
+T4.PIK3CG.lipedema,0.45,0.45044,2,ok,,,findings/whole-tissue-control.md,| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |
+T4.PIK3CG.control,0.47,0.47201,2,ok,,,findings/whole-tissue-control.md,| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |
+T4.PIK3CG.difference,-0.02,-0.021571,2,ok,,,findings/whole-tissue-control.md,| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |
+T4.PIK3CG.low,-0.44,-0.44153,2,ok,,,findings/whole-tissue-control.md,| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |
+T4.PIK3CG.high,0.4,0.39839,2,ok,,,findings/whole-tissue-control.md,| PIK3CG | +0.45 | **+0.47** | −0.02 (−0.44 to +0.40) |
+T4.VEGFC.lipedema,-0.35,-0.35085,2,ok,,,findings/whole-tissue-control.md,| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |
+T4.VEGFC.control,-0.49,-0.49402,2,ok,,,findings/whole-tissue-control.md,| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |
+T4.VEGFC.difference,0.14,0.14317,2,ok,,,findings/whole-tissue-control.md,| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |
+T4.VEGFC.low,-0.28,-0.28273,2,ok,,,findings/whole-tissue-control.md,| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |
+T4.VEGFC.high,0.57,0.56907,2,ok,,,findings/whole-tissue-control.md,| VEGFC | −0.35 | **−0.49** | +0.14 (−0.28 to +0.57) |
+T4.HPSE.lipedema,0.26,0.26198,2,ok,,,findings/whole-tissue-control.md,| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |
+T4.HPSE.control,0.3,0.29571,2,ok,,,findings/whole-tissue-control.md,| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |
+T4.HPSE.difference,-0.03,-0.033725,2,ok,,,findings/whole-tissue-control.md,| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |
+T4.HPSE.low,-0.58,-0.58261,2,ok,,,findings/whole-tissue-control.md,| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |
+T4.HPSE.high,0.52,0.51516,2,ok,,,findings/whole-tissue-control.md,| HPSE | +0.26 | +0.30 | −0.03 (−0.58 to +0.52) |
+T4.HAS2.lipedema,0.06,0.058885,2,ok,,,findings/whole-tissue-control.md,| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |
+T4.HAS2.control,-0.31,-0.31403,2,ok,,,findings/whole-tissue-control.md,| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |
+T4.HAS2.difference,0.37,0.37292,2,ok,,,findings/whole-tissue-control.md,| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |
+T4.HAS2.low,-0.39,-0.39163,2,ok,,,findings/whole-tissue-control.md,| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |
+T4.HAS2.high,1.14,1.1375,2,ok,,,findings/whole-tissue-control.md,| HAS2 | +0.06 | −0.31 | +0.37 (−0.39 to +1.14) |
+T4.HS3ST2.lipedema,-0.4,-0.40397,2,ok,,,findings/whole-tissue-control.md,| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |
+T4.HS3ST2.control,-0.02,-0.018875,2,ok,,,findings/whole-tissue-control.md,| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |
+T4.HS3ST2.difference,-0.39,-0.38509,2,ok,,,findings/whole-tissue-control.md,| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |
+T4.HS3ST2.low,-1.23,-1.2326,2,ok,,,findings/whole-tissue-control.md,| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |
+T4.HS3ST2.high,0.46,0.46242,2,ok,,,findings/whole-tissue-control.md,| HS3ST2 | −0.40 | −0.02 | −0.39 (−1.23 to +0.46) |
+T4.PRG4.lipedema,0.26,0.26472,2,ok,,,findings/whole-tissue-control.md,| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |
+T4.PRG4.control,-0.55,-0.54592,2,ok,,,findings/whole-tissue-control.md,| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |
+T4.PRG4.difference,0.81,0.81064,2,ok,,,findings/whole-tissue-control.md,| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |
+T4.PRG4.low,-0.39,-0.39019,2,ok,,,findings/whole-tissue-control.md,| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |
+T4.PRG4.high,2.01,2.0115,2,ok,,,findings/whole-tissue-control.md,| PRG4 | +0.26 | −0.55 | +0.81 (−0.39 to +2.01) |
+blood.leg.fold,9.0,8.68,0,ok,,,findings/whole-tissue-control.md,"about 9-fold
+higher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"
+blood.leg.p,0.007,0.0067546,3,ok,,,findings/whole-tissue-control.md,"about 9-fold
+higher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"
+blood.abdomen.fold,18.0,18.198,0,ok,,,findings/whole-tissue-control.md,"about 9-fold
+higher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"
+blood.abdomen.p,0.002,0.0023706,3,ok,,,findings/whole-tissue-control.md,"about 9-fold
+higher in control thigh fat (p = 0.007) and 18-fold higher in control abdominal fat (p = 0.002)"

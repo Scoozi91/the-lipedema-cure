@@ -2,7 +2,8 @@
 
 [GSE143448](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143448) holds isolated subcutaneous
 adipocytes from 10 premenopausal women, abdominal and gluteofemoral depot from each (20 samples).
-Body type is recorded as apple (5 women) or pear (5). PMIDs 32500109 and 38201289.
+Body type is recorded as apple (5 women) or pear (5). The record does not say whether anyone was examined for
+lipedema; "without lipedema" here means that none is recorded. PMIDs 32500109 and 38201289.
 
 All files were retrieved 2026-12-30 and are unmodified, with their original names.
 

@@ -12,11 +12,21 @@ value. This one does not. It asks four questions:
    than in mice?**
 4. **Is there any lipedema tissue data on sodium handling at all beyond the two
    small imaging studies?** — including a new analysis of our own.
+5. **Which sodium pool does the MRI signal actually come from, and does anything
+   pharmacological move it?** — added 2 January 2027, after this page was asked
+   whether the sodium observation points at a target of its own.
 
 **Verdict in one line: the case–control sodium elevation is the most replicated
 quantitative finding in lipedema and should be trusted; the claim that therapy
 lowers it should not yet be, because the only lipedema therapy effect published
 is smaller than the only published reproducibility limit for the measurement.**
+
+**Verdict on sodium as a target, in one line: the elevation is most likely a
+readout of mobile interstitial fluid rather than of a distinct storage pathology,
+which makes it a good instrument and a poor target — and the single measurement
+that would settle this (§6) has never been made in lipedema, while the drug class
+that demonstrably moves skin sodium in humans (§7) has never been given to a
+woman who has the disease.**
 
 | Question | Answer |
 |---|---|
@@ -27,6 +37,9 @@ is smaller than the only published reproducibility limit for the measurement.**
 | Does a ²³Na signal change prove a sodium *content* change? | **No.** After exercise, calf ²³Na image intensity rose 34 ± 7% while calculated sodium concentration did not change at all — the signal moved because sodium–macromolecular interaction moved (PMID 10813863) |
 | Is the TonEBP→VEGF-C macrophage axis established in humans? | **No. It is established in mice.** In humans there are three correlational studies, one unavailable drug pilot, and one negative result |
 | Has sodium ever been measured chemically in lipedema tissue? | **Never.** Every lipedema sodium datum in existence is an MRI measurement. No biopsy, no aspirate, no ion chromatography, no dry ashing, no tissue GAG quantification |
+| Is the signal coming from the proposed GAG store? | **Mostly not, on the only human measurement that separates the pools.** In human dermis **>90% of sodium is bound** and colocates with the GAG scaffold — but bound sodium is largely lost to conventional clinical sequences, so what the lipedema scans report is weighted towards the **free, mobile** pool (PMID 34003801) |
+| Do the kinetics fit a structural store? | **No.** Bonn's skin sodium fell 2.9 mmol/L after **one 60-minute** MLD session (PMID 42909292), and the authors themselves flag supine time as a possible contributor. A GAG scaffold does not unload in an hour; interstitial fluid does |
+| Is tissue sodium addressable by any drug? | **Yes — and this page previously said no.** Two randomised placebo-controlled trials show **SGLT2 inhibitors lower skin sodium and not muscle sodium**: dapagliflozin −5.8% (PMID 29301520) and empagliflozin, between-group p = 0.022 (PMID 36289063). **Neither was in lipedema**, both were in cardiometabolic disease, and both report arbitrary units |
 | Does our own depot data show a sodium-handling programme? | **No coordinated programme — but two specific things.** `XYLT1`, the rate-limiting GAG-initiation enzyme, is **up** in the affected depot (FDR 0.012); `VEGFC` is **down** (FDR 0.020). **Both are equally true in women without lipedema**, which changes what they mean rather than dismissing them |
 
 New code: [`methods/sodium-handling/`](../methods/sodium-handling/). New table:
@@ -142,6 +155,7 @@ PMID 25738463).
 | Selvarajah V et al., *Hypertension* 2017, doi:10.1161/HYPERTENSIONAHA.117.10003, PMID 28974570 | 7-day salt loading raised skin Na⁺:K⁺ (2.91 → 3.12, p = 0.01) | **Plasma VEGF-C did not change.** The human buffering response, if it exists, is not visible in plasma |
 | Markó L, Müller DN et al., *Hypertension* 2022, doi:10.1161/HYPERTENSIONAHA.122.19079, PMID 35189705 | A pilot study of skin sodium during **sunitinib** (a VEGFR inhibitor) in renal cancer — the nearest thing to a human pharmacological test of the axis | **We could not access its content**: it is a letter with no abstract in PubMed or Europe PMC, so we state only that it exists and take no direction of effect from it |
 | Thowsen IM, Wiig H et al., *J Physiol* 2022, doi:10.1113/JP282715, PMID 35377950 | In two rat salt models, Na⁺ moved **intracellularly** and was **not** osmotically inactivated by glycosaminoglycans | Rats, and it contradicts the GAG-store half of the model outright |
+| Hanson P et al., *JCI Insight* 2021, doi:10.1172/jci.insight.145470, PMID 34003801 | **Human skin biopsies, 9 T2D and 8 controls:** triple-quantum-filtered ²³Na found **>90% of dermal sodium bound**, colocating with the GAG scaffold — the strongest human support the storage hypothesis has, and the direct counterweight to Thowsen | Ex vivo at 9.4 T, 17 people, different biopsy sites between groups; and see §6a for what it implies about every clinical scan in this disease |
 
 **So the chain "sodium → macrophage TonEBP → VEGF-C → lymphatic clearance" is a
 mouse chain with human fragments.** In lipedema specifically it has never been
@@ -301,7 +315,174 @@ not be quoted as a finding.
 
 ---
 
-## 6. What follows, as predictions
+## 6. Which sodium pool is being measured, and what the kinetics say
+
+This section exists because the page was asked a question it had not directly
+answered: **if tissue sodium is the best-replicated abnormality in the disease,
+is sodium itself something to target?** Answering it requires knowing which
+sodium the scanner is seeing.
+
+### 6a. Most skin sodium is bound, and most of it is invisible
+
+The Titze model says sodium is stored osmotically inactive on the negatively
+charged glycosaminoglycan scaffold of the dermis. **That has now been measured
+directly in human skin**, and the result cuts two ways at once.
+
+Hanson P et al., *JCI Insight* 2021, doi:10.1172/jci.insight.145470, PMID 34003801,
+took skin biopsies from 9 people with type 2 diabetes and 8 euglycaemic controls
+(statistics on 19 and 14 biopsies) at lower-limb amputation or abdominal skin
+reduction, and applied **triple-quantum-filtered (TQF) ²³Na MRI and MRS at
+9.4 T**, which separates sodium bound to macromolecules from free sodium in
+solution, with ICP-MS for total sodium and Alcian blue for GAG distribution.
+
+- **>90% of human dermal sodium is in the bound state**, and it colocates with
+  the GAG scaffold. This is the strongest direct support the storage hypothesis
+  has in human tissue, and it sits opposite Thowsen's rat result in §3.
+- **MRI-derived concentrations badly undercount it.** The paper reports 41 mM
+  free and 26 mM bound against an ICP-MS total of ~76 mM, and attributes the gap
+  to signal loss from the bound pool. The authors state plainly that clinical
+  3 T scanners may not detect the features they observed.
+- In type 2 diabetes, **bound** sodium and the bound:free ratio were lower while
+  **total** sodium by ICP-MS was unchanged — a redistribution between pools that
+  a conventional scan would misread as "no difference" or, depending on
+  weighting, as a rise.
+
+**The consequence for every lipedema number on this page.** All four lipedema
+imaging studies used conventional single-quantum ²³Na sequences on clinical 3 T
+scanners. On Hanson's evidence, those sequences are weighted towards the
+**free, mobile** fraction and lose much of the bound store. So "tissue sodium
+concentration" in the lipedema literature is not a measurement of the proposed
+GAG repository. It is closer to a measurement of mobile interstitial sodium —
+which is to say, of interstitial fluid.
+
+Caveats, stated plainly: this is **ex vivo, vacuum-packed tissue at 9.4 T in 17
+people**, the control and diabetic biopsies came from different body sites, TQF
+may overestimate the bound fraction because fast-exchanging sodium passes the
+filter, and no part of it was done in lipedema.
+
+### 6b. The kinetics point the same way
+
+Put §2's therapy table next to §6a and the two agree.
+
+| Observation | Time to change | What can change that fast |
+|---|---|---|
+| Nöll 2026 (PMID 42909292): skin sodium 17.7 → 14.8 mmol/L | **One 60-minute MLD session** | Fluid redistribution. The authors' own limitation 5 names the extra supine time before the second scan as a possible contributor |
+| Bansal 2000 (PMID 10813863): calf ²³Na image intensity +34 ± 7%, decaying with a 30-minute half-life, **with no change in calculated sodium concentration** | Minutes of ankle exercise | A change in sodium–macromolecular interaction, explicitly not in content |
+| Taylor 2026 (PMID 41883042): skin sodium −4.32 mmol/L in lymphedema | **≥5 CDT sessions over 9.2 ± 5.6 weeks** | Either pool |
+
+**A glycosaminoglycan scaffold is a structural feature of the dermal matrix. It
+does not assemble or disassemble in an hour.** Whatever fell during that single
+massage session was not the store. Taken with §6a, the parsimonious reading of
+the whole lipedema sodium literature is:
+
+> **The raised ²³Na signal in lipedema legs is most consistent with a raised
+> mobile interstitial sodium pool — i.e. with interstitial fluid load on a
+> lymphatic bed that is already abnormal in this disease — rather than with a
+> distinct sodium-storage pathology.**
+
+That is a deflating conclusion for "sodium as a target", and it should be read
+as deflating. It is **not** a reason to discount the measurement: if it indexes
+interstitial fluid load regionally, non-invasively and in a way that tracks stage
+(ρ = 0.82 and r = 0.775 in two independent cohorts), it is the best quantitative
+instrument the field has. **Instrument, not target.**
+
+It also makes a prediction that can falsify it — S6 in §8.
+
+### 6c. What this does and does not do to the pain correlation
+
+The coordinator's brief asked whether the pain correlation is plausible or the
+kind of thing a small sample throws up. The fair answer is **more plausible than
+a single small study deserves, for one specific reason**: it has appeared twice
+in cohorts of 15 women, from groups on different continents, at near-identical
+magnitude — ρ = 0.55 (PMID 32270924) and r = 0.656 (PMID 42909292) — and the
+stage correlation did the same (ρ = 0.82, r = 0.775).
+
+Three things still hold it back, and none are resolved by replication:
+
+- **Neither study corrected for multiple comparisons**, and both tested several
+  correlations in the same cohort.
+- **Stage is the stronger correlate of the two, and stage and pain are not
+  independent.** A sodium–pain association mediated entirely by "how advanced
+  the leg is" would look exactly like this. No study has adjusted pain for stage.
+- **The Donahue PT study is the natural test and it fails to support a coupling.**
+  Pain fell from 4.6 to **0.0 in all five participants** while skin sodium fell
+  1.2 mmol/L, non-significantly (p = 0.059) and far inside the 3.82 mmol/L
+  reproducibility limit (PMID 34748408). Pain and sodium did not move together;
+  pain moved and sodium barely did. Nöll reports the same shape acutely — NRS 2 → 0
+  after one session. **Unblinded hands-on therapy with a pain endpoint is the
+  setting where a placebo response is largest**, which is the more economical
+  explanation for a whole cohort hitting zero.
+
+**So: a real cross-sectional association, replicated; no evidence of a
+longitudinal coupling; and a credible confound (stage) that nobody has adjusted
+for.**
+
+---
+
+## 7. Drugs that demonstrably lower tissue sodium in humans
+
+[drug-repurposing](drug-repurposing.md) stated that the sodium phenotype is
+**"not addressable"** pharmacologically and that the only route to it is the
+dietary-restriction trial. **That was wrong, and this section corrects it.** Two
+randomised placebo-controlled trials have lowered skin sodium with a drug.
+
+| Trial | Design | Population | Skin sodium | Muscle sodium |
+|---|---|---|---|---|
+| Karg MV, Schmieder RE et al., *Cardiovasc Diabetol* 2018, doi:10.1186/s12933-017-0654-z, PMID 29301520 | Randomised, double-blind, placebo-controlled **crossover**, 6 weeks each arm, n = 59 with full MRI (NCT02383238) | Type 2 diabetes, mean age 60, 39% female | Dapagliflozin 10 mg: **24.5 ± 7.2 → 22.7 ± 6.4 A.U., −5.8%, p = 0.013** vs baseline; placebo p = 0.314 | 20.6 → 20.4, **p = 0.801** |
+| Kolwelter J, Schmieder RE et al., *Clin Res Cardiol* 2023, doi:10.1007/s00392-022-02119-7, PMID 36289063 | Randomised 2:1, double-blind, placebo-controlled, **parallel**, 3 months, n = 72 mITT | Chronic HF, NYHA II–III, EF ≤ 49% | Empagliflozin 10 mg: **22.9 ± 6.1 → 21.6 ± 6.1, p = 0.013**; **between-group difference −2.1 ± 0.9, p = 0.022** | Between-group **p = 0.536** |
+
+**Read the limitations before reading the result.**
+
+- **Neither trial was in lipedema, and neither enrolled anyone for leg pain.**
+  One was type 2 diabetes, the other heart failure. Nothing here tells us what an
+  SGLT2 inhibitor does to a woman with lipedema, to lipedema pain, or to leg fat.
+- **Both report arbitrary units, not mmol/L.** The changes cannot be compared
+  against the 3.82 mmol/L reproducibility coefficient in §2 directly. Scaled as a
+  percentage onto lipedema's skin values (~16–18 mmol/L), a 5.8% fall is roughly
+  **1 mmol/L — well inside that limit**, like every other drug or therapy effect
+  on this page except the lymphedema CDT course.
+- **Karg was explicitly not powered for a between-group comparison**, and is
+  a within-arm result. Kolwelter's between-group result is the stronger of the two
+  and is the one to cite.
+- **Mechanism is unresolved in both papers.** Neither can say whether skin sodium
+  fell because of a direct tissue effect or because of renal sodium handling, and
+  Karg notes 24-h urinary sodium did not change.
+- **Confounded by weight and glucose.** Dapagliflozin dropped weight 1 kg and
+  fasting glucose 18 mg/dl in 6 weeks. In a disease where weight loss spares the
+  affected depot ([diet-in-lipedema](diet-in-lipedema.md)), that is not a neutral
+  background.
+- **Not a benign class in this population.** SGLT2 inhibitors in non-diabetic
+  women carry genital mycotic infection and euglycaemic ketoacidosis risk, the
+  latter particularly relevant given how many women with lipedema use
+  carbohydrate restriction. **Nothing on this page is a reason for anyone to take
+  one.**
+
+**What is nonetheless notable** is the *pattern*: both trials lowered **skin**
+sodium and left **muscle** sodium untouched, and skin-but-not-muscle, calf-but-
+not-forearm regional specificity is the same signature the lipedema studies
+show. And §6's reading predicts why a drug acting on renal sodium and volume
+would move the free interstitial pool first.
+
+**For completeness, what else has been tried and what has not:**
+
+- **Dietary sodium restriction**: lowers skin sodium in a double-blind RCT in
+  early hypertension, where diuretics did not (PMID 35435017) — already the basis
+  of E-10 in [proposed-experiments](../proposed-experiments/05-conservative-treatment-mechanisms.md#e-10--dietary-sodium-restriction-with-a-sodium-mri-endpoint).
+- **GLP-1 receptor agonists**: **no skin sodium data exist.** The only ²³Na
+  imaging in this class is a renal sodium signal endpoint (PMID 38219335), not
+  tissue. Given how many women with lipedema are now on these drugs
+  ([glp1-drugs-and-lipedema](glp1-drugs-and-lipedema.md)), this is a cheap
+  add-on endpoint nobody has taken.
+- **Mineralocorticoid receptor antagonism**: spironolactone is used anecdotally
+  in lipedema ([09 §treatments](../knowledge-base/09-treatments.md)) and is the
+  obvious test of the aldosterone arm, but **we could find no completed trial
+  measuring tissue sodium under MR blockade.** WHYSKI (NCT06090617), which will
+  measure skin Na⁺, K⁺, water and NFAT5 mRNA before and after surgical cure of
+  primary aldosteronism, is **a published protocol with no results yet**.
+
+---
+
+## 8. What follows, as predictions
 
 These replace and sharpen P2 in
 [why-current-treatments-help](why-current-treatments-help.md).
@@ -339,7 +520,35 @@ question moves to what loads the store rather than what builds it.
 
 ---
 
-## 7. Corrections this page makes to our own work
+**S6 — Split the pools before targeting either. The single most decisive
+measurement on this page.** Run **triple-quantum-filtered ²³Na MRI** on the
+lipedema calf, as Hanson et al. did ex vivo (PMID 34003801), against
+weight-matched controls, to report **bound and free sodium separately** instead
+of one conflated TSC. *Why it is decisive:* the two readings of this literature
+make opposite predictions. If the lipedema elevation sits in the **bound** pool,
+the GAG store is real and enlarged, §6's deflation is wrong, and the matrix is a
+target — which converges on
+[targeting-the-fibrotic-matrix](targeting-the-fibrotic-matrix.md). If it sits in
+the **free** pool, sodium is an index of interstitial fluid load, the target is
+lymphatic clearance, and nothing new is being pointed at.
+*Falsified either way by the same scan.* **Nobody has run TQF ²³Na imaging in
+lipedema, in vivo, at all.** It is a sequence on a scanner that already images
+these patients, not a new cohort — the cheapest decisive experiment in this
+document. It should be run **before** S1, and S1's aspirate should be assayed for
+GAG content against it.
+
+**S7 — Skin sodium is a free add-on endpoint to drug work already happening.**
+Any lipedema trial already scheduling imaging — GLP-1 observational cohorts, the
+liposuction trials, any SGLT2 pilot — should add skin ²³Na. *Prediction, from
+§7:* an SGLT2 inhibitor lowers lipedema skin sodium by roughly 5%, **below the
+individual reproducibility limit**, with no effect on muscle and no effect on
+pain. *Falsified if* pain moves with it, which would be the first evidence that
+the sodium–pain correlation is a coupling rather than a shared consequence of
+stage.
+
+---
+
+## 9. Corrections this page makes to our own work
 
 - **[why-current-treatments-help](why-current-treatments-help.md) §3.1** read the
   Cifarelli/Felmerer VEGF-C contradiction as a blunted local buffering response in
@@ -351,5 +560,18 @@ question moves to what loads the store rather than what builds it.
   contrast, and the myeloid markers behave as the known composition shift
   predicts. The macrophage half of the sodium chain rests entirely on published
   histology and cytometry, not on anything we have computed.
+- **[drug-repurposing](drug-repurposing.md) §"Interstitial sodium"** stated that
+  the sodium phenotype is **"not addressable"** pharmacologically and that no
+  drug route to it exists. **That was wrong.** Two randomised placebo-controlled
+  trials lower skin sodium with an SGLT2 inhibitor (§7). The claim it was making —
+  that *LINCS transcriptional signatures* cannot address sodium — remains true,
+  and the error was generalising from "our tool cannot see it" to "nothing can
+  move it". That page has been corrected.
+- **This page's own §3 table** listed Thowsen's rat result as contradicting the
+  GAG-store half of the Titze model, with no human counterweight. There is one:
+  Hanson et al. found >90% of human dermal sodium bound and colocating with the
+  GAG scaffold (§6a). The two are not reconciled, and this page no longer
+  presents only the negative side.
 - **Nothing here is medical advice**, and the dietary-sodium prediction least of
-  all. It is an experiment someone should run, not a diet anyone should adopt.
+  all, nor is §7 a suggestion that anyone take an SGLT2 inhibitor. They are
+  experiments someone should run, not treatments anyone should adopt.

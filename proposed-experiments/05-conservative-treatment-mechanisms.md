@@ -695,3 +695,171 @@ comparison that makes it decisive.
 **If one experiment on this page gets run, we would like it to be this one.** It
 answers a question nobody has asked, on material that is thrown away, at a cost
 that does not need a grant.
+
+---
+
+## E-18 — Separate bound from free sodium in the lipedema calf
+
+> **Added 2 January 2027**, after this repository was asked whether the sodium
+> observation points at a target of its own. The answer turned on a question
+> nobody has asked in this disease: **which sodium is the scanner seeing?**
+> Until that is answered, "target tissue sodium" names two different targets.
+
+### Question
+
+**Is the raised ²³Na signal in the lipedema calf located in the bound
+(macromolecule-associated) sodium pool or the free (mobile, interstitial) pool?**
+
+### Why it follows
+
+Every ²³Na measurement in lipedema — four studies, 40 patients in total — used a
+conventional single-quantum sequence on a clinical 3 T scanner and reported one
+conflated "tissue sodium concentration". **Two incompatible readings of that
+number are both live**, and they point at completely different targets:
+
+| Reading | What the elevation is | What the target would be |
+|---|---|---|
+| **Store** | More sodium bound to the negatively charged glycosaminoglycan scaffold of the dermis, per Titze (PMID 14975935) | The matrix itself — converging on [targeting-the-fibrotic-matrix](../findings/targeting-the-fibrotic-matrix.md) and on XYLT1/GAG initiation |
+| **Fluid** | More mobile sodium in the interstitium, i.e. fluid load on an already-abnormal lymphatic bed | Lymphatic clearance — which is **what compression and MLD already do**, so nothing new is being pointed at |
+
+Three things currently favour the fluid reading, and none of them is decisive:
+
+- **Human dermis is >90% bound sodium, and conventional sequences lose most of
+  it.** Hanson P et al., *JCI Insight* 2021, doi:10.1172/jci.insight.145470,
+  PMID 34003801, applied triple-quantum-filtered (TQF) ²³Na MRI/MRS at 9.4 T to
+  human skin biopsies (9 type 2 diabetes, 8 controls) and found >90% of dermal
+  sodium bound and colocating with the GAG scaffold — while MRI-derived totals
+  (41 mM free, 26 mM bound) fell far short of ICP-MS (~76 mM), which the authors
+  attribute to signal loss from the bound pool. **If the clinical scan is
+  weighted towards the free fraction, it is not measuring the store the
+  hypothesis is about.**
+- **The kinetics do not fit a store.** Nöll 2026 (PMID 42909292) recorded skin
+  sodium falling 17.7 → 14.8 mmol/L after **one 60-minute** MLD session, with the
+  authors themselves naming supine time as a possible contributor. A dermal GAG
+  scaffold does not unload in an hour.
+- **The one control that exists says signal ≠ content.** Calf ²³Na image
+  intensity rose 34 ± 7% after ankle exercise with **no change in calculated
+  sodium concentration**, which the authors attributed to changed
+  sodium–macromolecular interaction (PMID 10813863).
+- **But in type 2 diabetes the pools moved in opposite directions while the total
+  did not move at all** (Hanson, above). That is precisely the case a conflated
+  measurement cannot see, and it is the reason this is worth a scanner booking
+  rather than an argument.
+
+See [the-sodium-observation §6](../findings/the-sodium-observation.md#6-which-sodium-pool-is-being-measured-and-what-the-kinetics-say)
+for the full reasoning this entry comes out of.
+
+### Design
+
+**Primary protocol.** Paired imaging of the calf — dermis, subcutaneous adipose
+and muscle regions of interest, as in the existing lipedema studies — in women
+with lipedema and age- and BMI-matched controls, n ≥ 15 per arm, acquiring **both**:
+
+| Acquisition | What it gives | Notes |
+|---|---|---|
+| **Conventional single-quantum ²³Na**, 3D GRE with NaCl calibration phantoms (10/20/30/40 mmol/L) | TSC in mmol/L, directly comparable to Crescenzi 2018/2020 and Nöll 2026 | **Mandatory.** Without it the result cannot be joined to the existing literature |
+| **Triple-quantum-filtered ²³Na** | The bound/free split, reported as a **ratio** | The new measurement. Report TQF/SQ signal ratio per ROI, not an absolute bound concentration |
+| **Fat/water (CSE or mDIXON)** on the same slice | Fat fraction, for the partial-volume and depot context | **Mandatory.** Skin ROIs at these voxel sizes are partial-volume contaminated |
+| **Test–retest on untreated participants**, second visit | The reproducibility coefficient **for the TQF ratio**, which does not exist | **Mandatory, and the reason to copy Taylor 2026 (PMID 41883042) rather than improvise.** A new metric without its own RPC repeats the mistake this repository documented |
+
+**Fallback protocol, if TQF in limb skin proves infeasible in vivo.** TQF is
+established in vivo in brain and muscle and, in skin, **only ex vivo at 9.4 T**.
+At 3 T in dermis it is SNR-limited and B₀-sensitive, and **we could find no
+published in vivo demonstration in limb skin**. The realistic substitute is
+**inversion-recovery fluid-attenuated ²³Na imaging**, which suppresses the free
+fluid compartment rather than selecting the bound one — a weaker, one-sided
+version of the same contrast, already used in limb muscle in the empagliflozin
+trial (PMID 36289063, where the authors note the sequence "still needs further
+development"). A paired conventional-plus-IR acquisition at 3 T is the version
+that a site with an existing lipedema cohort could run this year.
+
+**Add-on worth almost nothing extra:** repeat the acquisition **immediately after
+a single MLD session** in a subgroup. §6b's claim is that one session moves the
+free pool and cannot move the bound one. That is a within-hour, within-subject
+falsification test and it costs one extra scan slot.
+
+### Primary readout
+
+**The bound:free (TQF/SQ) signal ratio in dermis, lipedema versus matched
+controls.** Co-primary: conventional TSC in mmol/L in the same ROIs, to anchor
+the cohort to the published literature. Secondary: the same ratio in subcutaneous
+adipose and muscle; correlation of each pool with stage and with pain, reported
+**with and without adjustment for stage** (§6c — no study has yet done this).
+
+### Succeeds if / Fails if
+
+Pre-specified, and the two outcomes send the field in opposite directions:
+
+- **Store reading supported** if the bound:free ratio is **higher** in lipedema
+  dermis than in controls, and the conventional TSC elevation is accounted for by
+  the bound pool. The matrix becomes a target and E-17's GAG assay becomes the
+  follow-up.
+- **Fluid reading supported** if the ratio is **unchanged or lower** while
+  conventional TSC is elevated — i.e. the excess sits in the free pool. **Sodium
+  is then an instrument, not a target**, and the therapeutic question collapses
+  back into lymphatic clearance, which is already addressed.
+- **Uninformative** if the TQF test–retest RPC exceeds the between-group
+  difference. **This must be reported as uninformative and not as a negative**,
+  and it is a real possibility rather than a formality.
+
+### Expected outcome
+
+**We expect the free pool.** That is our honest prior and it is the deflating one:
+it predicts that the most replicated quantitative abnormality in lipedema is a
+measure of interstitial fluid, and that the sodium literature has been pointing
+at the lymphatics all along rather than at anything new. **We hold it at maybe
+60:40, not higher**, because Hanson's bound fraction in healthy dermis is so
+dominant that a bound-pool contribution in a fibrotic, GAG-rich tissue is
+entirely plausible, and because a single-session MLD response could in principle
+reflect changed binding state rather than fluid movement — which is the Bansal
+confound, and which TQF is also the method that would expose.
+
+### What it cannot establish
+
+- **Not the chemistry.** A bound:free *ratio* from imaging is not a measurement
+  of GAG content or of sodium in mmol/g. **E-17 is still the experiment that
+  grounds this one**, and the two should be read together; ideally the same
+  patients go through both.
+- **Not causation, and nothing about treatment.** Knowing which pool is enlarged
+  does not say what enlarged it or what would shrink it.
+- **Not pain.** A stage-adjusted correlation in 15 women is an exploratory
+  analysis, not a test of whether sodium causes pain.
+- **Not disease specificity.** Raised skin sodium occurs in hypertension,
+  diabetes, ESRD, MS, systemic sclerosis, atopic dermatitis and psoriasis
+  (PMID 36970766). A pool split in lipedema says nothing about whether that split
+  is specific to lipedema, and the control arm here is healthy women, not other
+  skin or lymphatic disease.
+- **Nothing about the arms, the trunk, or stage 4.** Coil geometry restricts this
+  to the distal limb, as it restricted every study before it.
+
+### Cost and resources
+
+**$60,000–150,000**, and the binding constraint is equipment rather than money.
+
+| Requirement | Detail |
+|---|---|
+| **Scanner** | 3 T with a multinuclear (broadband) spectroscopy option for the fallback protocol; **7 T for the primary TQF protocol**, which is where the SNR for a dermal bound-pool measurement realistically lives |
+| **Coil** | A dedicated ²³Na limb coil — the published lipedema work used a Rapid Biomedical dual-tuned ²³Na/¹H knee coil, whose ~50 cm inner circumference **excludes the largest legs and therefore the most advanced disease**, a limitation this entry inherits and cannot fix |
+| **Sequence work** | Non-trivial. TQF needs multi-pulse phase cycling and B₀ correction, and **this is the line item that needs a physicist, not a radiographer** |
+| **People** | ~30 participants plus ~10 repeat visits; two scan slots each of ~45–60 min |
+| **Approvals** | Ordinary imaging ethics. No drug, no biopsy, no radiation, no intervention beyond optional MLD |
+
+It is expensive relative to E-17 and cheap relative to any trial. **The case for
+it is not cost, it is sequencing: it decides which of two targets the rest of the
+sodium work should aim at, and every trial that uses tissue sodium as an endpoint
+is currently using a metric nobody has decomposed.**
+
+### Who could run it
+
+**A sodium-MRI physics group with a 7 T system, paired with a lipedema clinic.**
+The named candidates are real and small in number: **Erlangen (Armin Nagel's
+group)**, who have published the 7 T calf TSC quantification and the
+acquisition-technique work this entry depends on; **Bonn (Pieper/Luetkens)**, who
+hold the only independent lipedema sodium cohort; and **Vanderbilt/UVA
+(Crescenzi)**, who hold the original cohorts and published the reproducibility
+coefficient. **Hanson's group is the one that has actually made this measurement
+in human skin**, ex vivo, and is the obvious methods collaborator.
+
+**None of these groups has to be persuaded that the measurement matters** — the
+limitation sections of their own papers say it does. What is missing is somebody
+deciding that lipedema is the disease to make it in.

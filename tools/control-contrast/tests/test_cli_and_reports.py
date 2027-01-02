@@ -63,3 +63,11 @@ def test_command_line_refuses_with_a_message_not_a_traceback(capsys):
     assert main(["run", "GSE274137"]) == 2
     assert "Why: GSE274137 has no control women" in (text := capsys.readouterr().err)
     assert "NOT RUN (MissingControlError)" in text and "To fix it: Name a control dataset" in text
+
+
+def test_windows_line_endings_are_not_a_difference(tmp_path):
+    """Git on Windows checks text out with CRLF, which also changes line breaks inside quoted cells."""
+    for name, newline in [("fresh", "\n"), ("published", "\r\n")]:
+        (tmp_path / name).mkdir()
+        (tmp_path / name / "t.csv").write_bytes(f'key,quote{newline}a,"one{newline}two"{newline}'.encode())
+    assert report.differences(tmp_path / "fresh", tmp_path / "published") == []

@@ -176,10 +176,15 @@ def differences(fresh: Path, published: Path, rel: float = 1e-3, absolute: float
         if name.name.endswith((".csv", ".csv.gz")):
             out += _table_differences(str(name), pd.read_csv(a), pd.read_csv(b), rel, absolute)
         elif name.suffix == ".json":
-            out += _value_differences(str(name), json.loads(a.read_text()), json.loads(b.read_text()), rel, absolute)
+            out += _value_differences(str(name), json.loads(a.read_text(encoding="utf-8")), json.loads(b.read_text(encoding="utf-8")), rel, absolute)
         elif a.read_text(encoding="utf-8") != b.read_text(encoding="utf-8"):
             out.append(f"{name}: text differs")
     return out
+
+
+def _text(column: pd.Series) -> pd.Series:
+    """Cells as text. Git on Windows may turn the line breaks inside a quoted cell into CRLF."""
+    return column.fillna("").astype(str).str.replace("\r\n", "\n", regex=False)
 
 
 def _table_differences(name, a, b, rel, absolute) -> list[str]:
@@ -190,7 +195,7 @@ def _table_differences(name, a, b, rel, absolute) -> list[str]:
         if pd.api.types.is_numeric_dtype(a[column]) and pd.api.types.is_numeric_dtype(b[column]):
             bad = ~np.isclose(a[column].astype(float), b[column].astype(float), rtol=rel, atol=absolute, equal_nan=True)
         else:
-            bad = (a[column].fillna("").astype(str) != b[column].fillna("").astype(str)).to_numpy()
+            bad = (_text(a[column]) != _text(b[column])).to_numpy()
         if bad.any():
             i = int(np.argmax(bad))
             out.append(f"{name}: {column} differs in {int(bad.sum())} rows, first {a[column][i]} against {b[column][i]}")

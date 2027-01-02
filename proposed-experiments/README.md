@@ -84,6 +84,13 @@ two biopsies added to a trial somebody else is already running, and
 [E-04](02-reanalysis-and-measurement.md#e-04--test-cacna2d1-against-the-existing-pain-cohorts),
 a qPCR panel on a cohort that already exists.
 
+**E-18 is the one to read if you only care about sequencing.** It is not the
+cheapest entry and it is not the one we most want run, but it is the one that
+decides what several of the others are *for*: until somebody separates bound from
+free sodium in a lipedema leg, "target tissue sodium" names two different
+targets — the dermal matrix, or lymphatic fluid load — and the field is using a
+trial endpoint that nobody has decomposed.
+
 **Two entries are already struck through.** E-01 and E-02 were the two cheapest
 things on this list, they were run while this section was being drafted, and both
 came back negative — the matrisome does not move as a set and nothing in the depot
@@ -110,6 +117,7 @@ rather the struck-through rows accumulated than the list stayed tidy.
 | [**E-15**](02-reanalysis-and-measurement.md#e-15--whole-tissue-paired-depot-controls-collected-to-match) | Whole-tissue paired-depot transcriptomes from women **without** lipedema. *(Six already exist: [PRJNA940039](../findings/whole-tissue-control.md))* | $30k–60k | 10 control donors | Unlocks every depot analysis including the retracted ones |
 | [**E-16**](05-conservative-treatment-mechanisms.md#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works) | **Biopsy endpoint on a physical therapy** — only diet-induced weight loss has had one | $20k–50k bolted on | an existing trial | No change in collagen. The null is the point |
 | [**E-17**](05-conservative-treatment-mechanisms.md#e-17--measure-sodium-chemically-in-liposuction-aspirate) | **Sodium and GAG measured chemically in liposuction aspirate** — never done by any method | $10k–30k | tissue that is currently discarded | Unsure, and it can embarrass either the hypothesis or the imaging |
+| [**E-18**](05-conservative-treatment-mechanisms.md#e-18--separate-bound-from-free-sodium-in-the-lipedema-calf) | **Separate bound from free sodium in the calf** — decides whether tissue sodium is a matrix target or a fluid readout | $60k–150k | 7 T scanner + ²³Na limb coil + a physicist | We expect the free pool, at 60:40 — the deflating answer |
 
 ### Entries deliberately not here
 

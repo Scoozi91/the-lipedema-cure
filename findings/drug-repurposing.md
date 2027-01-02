@@ -137,16 +137,68 @@ and finds little else, but it adds nothing. THP1 is a monocytic leukaemia line,
 not a tissue macrophage, and the CD163⁺/CD206⁺ crown phenotype in lipedema tissue
 is not what THP1 models.
 
-## Interstitial sodium — not addressable, and not faked
+## Interstitial sodium — not addressable *by this method*, and not faked
 
 The best-replicated abnormality in lipedema is raised tissue sodium on ²³Na MRI.
 **There is no transcriptional readout for it and no relevant cell model in
 LINCS.** A gene panel could have been assembled (SCNN1A/B/G, SLC9A1, NFAT5, SGK1,
 AQP1/3) and it would have produced a ranked list. That list would have been
-meaningless, so it was not produced. The sodium phenotype is addressed by the
-**dietary sodium-restriction RCT** already listed as a no-regret move in
-[13](../knowledge-base/13-three-routes-to-a-cure.md) — cheap, randomised, and it tests
-the thing directly.
+meaningless, so it was not produced.
+
+> ### Correction, 2 January 2027
+>
+> **This section previously said the sodium phenotype was "not addressable" and
+> that the only route to it was the dietary-restriction RCT. That was wrong**, and
+> the error is worth naming precisely: it generalised from *"our tool cannot see
+> it"* to *"nothing can move it"*. Everything above about LINCS stands. The
+> conclusion drawn from it did not.
+>
+> **There is a drug class with randomised, placebo-controlled human evidence of
+> lowering skin sodium**, and it was missed because this page only ever asked
+> LINCS:
+>
+> | Trial | Design | Skin sodium | Muscle sodium |
+> |---|---|---|---|
+> | Karg MV, Schmieder RE et al., *Cardiovasc Diabetol* 2018, doi:10.1186/s12933-017-0654-z, PMID 29301520 | Randomised, double-blind, placebo-controlled crossover, 6 weeks per arm, n = 59 with full MRI | Dapagliflozin 10 mg: 24.5 → 22.7 A.U., **−5.8%, p = 0.013** vs baseline | 20.6 → 20.4, p = 0.801 |
+> | Kolwelter J, Schmieder RE et al., *Clin Res Cardiol* 2023, doi:10.1007/s00392-022-02119-7, PMID 36289063 | Randomised 2:1, double-blind, placebo-controlled, parallel, 3 months, n = 72 mITT | Empagliflozin 10 mg: 22.9 → 21.6, **between-group difference p = 0.022** | between-group p = 0.536 |
+>
+> **What these two trials are not, stated as plainly as what they are:**
+>
+> - **Neither was in lipedema.** One enrolled people with type 2 diabetes
+>   (mean age 60, 39% female), the other chronic heart failure with EF ≤ 49%.
+>   Neither enrolled anyone for limb pain, neither measured limb pain, and
+>   neither measured anything about adipose tissue. **Nothing here says what an
+>   SGLT2 inhibitor does to a woman with lipedema.**
+> - **Neither reports mmol/L.** Both give arbitrary units, so the changes cannot
+>   be set against the 3.82 mmol/L reproducibility coefficient directly. Scaled
+>   as a percentage onto lipedema's skin values, a 5.8% fall is roughly
+>   **1 mmol/L — well inside that limit**, like nearly every other effect in this
+>   literature.
+> - **Karg was explicitly not powered for a between-group comparison.**
+>   Kolwelter's between-group result is the stronger of the two and is the one to
+>   cite. One significant between-group result in one 72-patient mechanistic
+>   trial is a thread, not a finding.
+> - **Mechanism is unresolved in both papers**, which cannot say whether skin
+>   sodium fell from a tissue effect or from renal sodium handling, and both are
+>   confounded by weight and glucose change.
+> - **This is not a treatment suggestion.** SGLT2 inhibitors in non-diabetic
+>   women carry genital mycotic infection and euglycaemic ketoacidosis risk, the
+>   latter sharpened by how common carbohydrate restriction is among women with
+>   lipedema. **No one should take one on the strength of this page.**
+>
+> **What makes it worth recording anyway** is the pattern rather than the size:
+> both trials moved **skin** sodium and left **muscle** sodium alone, and
+> skin-but-not-muscle, calf-but-not-forearm regional specificity is the same
+> signature the lipedema imaging shows. The full reasoning, including why this
+> may be a fluid effect rather than a store effect, is in
+> [the-sodium-observation §7](the-sodium-observation.md#7-drugs-that-demonstrably-lower-tissue-sodium-in-humans).
+
+The sodium phenotype is also addressed by the **dietary sodium-restriction RCT**
+listed as a no-regret move in
+[13](../knowledge-base/13-three-routes-to-a-cure.md) — cheap, randomised, and it
+tests the thing directly — and, before any of it, by
+[E-18](../proposed-experiments/05-conservative-treatment-mechanisms.md#e-18--separate-bound-from-free-sodium-in-the-lipedema-calf),
+which asks which sodium pool is raised in the first place.
 
 ## How weak is all of this? Precisely this weak
 

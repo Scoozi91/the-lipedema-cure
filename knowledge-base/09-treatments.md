@@ -261,11 +261,14 @@ carbohydrate-restriction finding in §9.3.
 
 **Mechanism, therapy by therapy, is treated separately.** What each conservative therapy is proposed
 to do at the tissue level, which of those proposals touch this repository's own findings on fibrosis,
-sodium and macrophages, and what has never been measured at all — including whole-body vibration,
-which has **no** lipedema studies of any kind — is in
+sodium and macrophages, and what has never been measured at all is in
 [findings/why-current-treatments-help.md](../findings/why-current-treatments-help.md), together with
 the randomised evidence from lymphedema that the hands in "manual lymphatic drainage" are probably
 not the active component.
+
+**Whole-body vibration** has two small randomised trials in lipedema, neither with a sham or untreated
+group: [findings/whole-body-vibration.md](../findings/whole-body-vibration.md). *(Corrected 2 January 2027:
+this chapter had said there were no studies of any kind.)*
 
 ---
 

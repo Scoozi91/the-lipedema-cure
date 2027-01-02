@@ -85,7 +85,7 @@ TOPICS = [
     ("genetics and heritability", r"genetic|genom|heritab|pedigree|variant|mutation|gwas|famil"),
     ("hormones and endocrine", r"hormon|estrogen|oestrogen|androgen|thyroid|puberty|menopaus"),
     ("adipose stem and progenitor cells", r"stem cell|progenitor|preadipocyt|stromal vascular|\bascs?\b"),
-    ("whole-body vibration", r"vibrat"),
+    ("whole-body vibration", r"vibrat|vibroth"),
     ("liposuction and surgery", r"liposuction|lipectom|surg|operat"),
     ("conservative therapy and compression", r"compress|decongest|lymphatic drainage|physiotherap|rehabilit"),
 ]

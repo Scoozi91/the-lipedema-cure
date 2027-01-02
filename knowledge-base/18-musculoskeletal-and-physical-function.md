@@ -243,8 +243,9 @@ need not improve the other, and the lipoedema subgroup there is 27 people.
 **3. It offers a mechanism for conservative therapies that has nothing to do with
 adipose tissue.** [findings/why-current-treatments-help.md](../findings/why-current-treatments-help.md)
 concluded that sodium is the only mechanism connecting any conservative therapy to
-a measured tissue abnormality, and that whole-body vibration has **zero** corpus
-records in lipedema (§2.5). The findings in this chapter supply a second candidate
+a measured tissue abnormality. Whole-body vibration has two small lipedema trials,
+neither sham-controlled ([whole-body-vibration](../findings/whole-body-vibration.md);
+corrected 2 January 2027, this chapter had said zero records). The findings in this chapter supply a second candidate
 bridge: if the measurable deficits are strength, dynamic stability and walking
 capacity, then exercise, vibration platforms and gait retraining could act on
 **neuromuscular function**, producing real reductions in pain and in a limb's

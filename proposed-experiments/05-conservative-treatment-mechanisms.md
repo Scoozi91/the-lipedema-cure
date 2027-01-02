@@ -47,14 +47,15 @@ Four findings, from four unrelated groups and four different methods:
    women: **leg skin sodium d = −1.2, SAT sodium d = −0.9**, pain d = −2.5
    (Donahue PMC, Crescenzi R, Petersen KJ et al., *Lymphat Res Biol* 2022,
    PMID 34748408). Different protocol, different timescale, same direction.
-4. **Carbohydrate restriction reduces pain independently of weight loss** — a
+4. **Carbohydrate restriction reduces pain, and the relief did not track weight loss** — a
    properly randomised, **isocaloric** trial, n = 70: greater pain reduction by
    **1.1 points, p = 0.009, with no association between pain change and weight
    loss** (Lundanes J et al., *Obesity* 2024, PMID 38627016).
 
 **Sodium is the only measured tissue abnormality that any conservative therapy in
 lipedema has ever been shown to change.** Not fibrosis, not stiffness, not
-macrophage phenotype — nobody has measured those around a therapy at all, which is
+macrophage phenotype. Biopsies have been taken around only one, diet-induced weight
+loss, and showed no change (PMID 39652636). For the physical therapies, this is
 what [E-16](#e-16--a-biopsy-endpoint-trial-of-a-therapy-that-already-works) is for.
 
 ### The mechanistic chain this points at, and how much of it is ours
@@ -466,8 +467,10 @@ macrophage content, matrix — or does it only move fluid, sodium and symptoms?*
 
 ### Why it follows
 
-**No conservative-therapy study in lipedema has ever taken a biopsy.** Not once,
-by any group, for any therapy. Not for collagen, not for macrophage phenotype, not
+**No study of a physical therapy in lipedema has ever taken a biopsy.** *(Corrected
+2 January 2027: this said no conservative therapy at all. Cifarelli 2025, PMID 39652636,
+took thigh and abdominal biopsies before and after diet-induced weight loss and found
+macrophages and most matrix genes unchanged, n = 7–8, no comparison group.)* Not for collagen, not for macrophage phenotype, not
 for stiffness beyond elastography. That is a remarkable gap for a field in which
 interstitial fibrosis is one of the few things every review agrees on, and in
 which complete decongestive therapy has been the standard of care for decades.

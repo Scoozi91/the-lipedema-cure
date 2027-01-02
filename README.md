@@ -187,10 +187,15 @@ through in place rather than deleted.
   (n=5) both lowered skin and subcutaneous sodium on ²³Na MRI while pain fell, and
   the sodium store is kept by **macrophages** via TonEBP→VEGF-C — a direct link
   between the field's two best-replicated tissue findings that **nobody has tested
-  in lipedema.** Meanwhile **no** conservative-therapy study in lipedema has ever
-  measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
+  in lipedema.** Meanwhile the only
+  biopsies ever taken around a conservative therapy (weight loss by diet, 7–8 women) showed
+  macrophages and most fibrosis genes unchanged. PubMed has **zero**
   records on lipedema and hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
+- **Does diet help?** Lipedema legs do shrink with weight loss, about as much as other
+  women's, but stay disproportionate. A low-carbohydrate diet eased pain by about one point
+  out of ten more than a low-fat diet in one eight-week trial. No diet has been shown to change
+  the tissue. → [findings/diet-in-lipedema.md](findings/diet-in-lipedema.md)
 - **Do vibration plates help?** Two small randomised trials in lipedema, neither with a sham or
   untreated group. One reported less pain but no volume reduction. Nothing shows they remove
   lipedema fat. *(Corrected 2 January 2027: we had said there were no studies.)*

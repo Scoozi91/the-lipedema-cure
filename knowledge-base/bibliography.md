@@ -5,7 +5,7 @@ generated directly from `literature/pubmed-corpus.json` — the corrected PubMed
 fetch — by `methods/bibliography/build_bibliography.py`, never typed from memory. The "Cited in"
 column lists the chapters that use each reference.
 
-**193 references** cited across the knowledge base, drawn from a corpus of
+**194 references** cited across the knowledge base, drawn from a corpus of
 810 indexed lipedema papers.
 
 To regenerate after editing any chapter:
@@ -86,7 +86,7 @@ python3 -I methods/bibliography/build_bibliography.py
 - Sandhofer M, Ott J, Hanke CW et al. Lipedema as a female-predominant adipose tissue disorder: an integrative hypothesis of hormonal susceptibility, microvascular dysfunction, and altered adipose remodeling. *Front Cell Dev Biol* 2026. doi:10.3389/fcell.2026.2010181. PMID 43255457.  
   <sub>Cited in: 05-hormones</sub>
 - Santella B, Salvati A, Papp A et al. Epigenetic alterations of AKT1 orchestrate a metabolic reprogramming in advanced lipedema: translational insights from an integrated multi-omics study. *J Transl Med* 2026. doi:10.1186/s12967-026-07726-w. PMID 41580786.  
-  <sub>Cited in: 03-pathophysiology, 04-genetics, 07-models-and-experimental-systems, 11-open-questions-and-gaps, 13-three-routes-to-a-cure</sub>
+  <sub>Cited in: 03-pathophysiology, 04-genetics, 07-models-and-experimental-systems, 11-open-questions-and-gaps, 13-three-routes-to-a-cure, 14-modelling-and-testing-stack</sub>
 - Seynhaeve B, Stoichkova V, Belgrado JP et al. Lipedema: Exploring Relationship Between Physical and Psychological Symptoms in Affected Patients-A Mixed-Methods Study. *Lymphat Res Biol* 2026. doi:10.1177/15578585261454789. PMID 42249783.  
   <sub>Cited in: 20-patient-experience-and-access</sub>
 - Sierawska O, Dudzińska W. Narrative Review of Pathogenetic Mechanisms and Diagnostic Biomarkers in Adipose Tissue Remodelling and Adipokine Dysregulation in Lipedema. *Curr Issues Mol Biol* 2026. doi:10.3390/cimb48101038. PMID 42939576.  
@@ -334,7 +334,7 @@ python3 -I methods/bibliography/build_bibliography.py
 - Vaquero Ramiro E, Gutiérrez Retortillo M, Goiri Noguera D et al. [Diagnosis and treatment of lipedema in Spain. Results of an online survey]. *Rehabilitacion (Madr)* 2022. doi:10.1016/j.rh.2020.12.001. PMID 33461763.  
   <sub>Cited in: 02-epidemiology</sub>
 - Wolf S, Rannikko JH, Virtakoivu R et al. A distinct M2 macrophage infiltrate and transcriptomic profile decisively influence adipocyte differentiation in lipedema. *Front Immunol* 2022. doi:10.3389/fimmu.2022.1004609. PMID 36605202.  
-  <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 09-treatments, 11-open-questions-and-gaps, 12-cure-strategy, 13-three-routes-to-a-cure</sub>
+  <sub>Cited in: 03-pathophysiology, 07-models-and-experimental-systems, 09-treatments, 11-open-questions-and-gaps, 12-cure-strategy, 13-three-routes-to-a-cure, 14-modelling-and-testing-stack</sub>
 - Wright TF, Herbst KL. A Case Series of Lymphatic Injuries After Suction Lipectomy in Women with Lipedema. *Am J Case Rep* 2022. doi:10.12659/AJCR.935016. PMID 35811389.  
   <sub>Cited in: 09-treatments</sub>
 
@@ -348,6 +348,8 @@ python3 -I methods/bibliography/build_bibliography.py
   <sub>Cited in: 09-treatments</sub>
 - Bertlich M, Jakob M, Bertlich I et al. Lipedema in a male patient: report of a rare case - management and review of the literature. *GMS Interdiscip Plast Reconstr Surg DGPW* 2021. doi:10.3205/iprs000161. PMID 34660173.  
   <sub>Cited in: 02-epidemiology</sub>
+- Fink JM, Schreiner L, Marjanovic G et al. Leg Volume in Patients with Lipoedema following Bariatric Surgery. *Visc Med* 2021. doi:10.1159/000511044. PMID 34250078.  
+  <sub>Cited in: 09-treatments</sub>
 - Herbst KL, Kahn LA, Iker E et al. Standard of care for lipedema in the United States. *Phlebology* 2021. doi:10.1177/02683555211015887. PMID 34049453.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Katzer K, Hill JL, McIver KB et al. Lipedema and the Potential Role of Estrogen in Excessive Adipose Tissue Accumulation. *Int J Mol Sci* 2021. doi:10.3390/ijms222111720. PMID 34769153.  

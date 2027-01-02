@@ -45,7 +45,7 @@ LIPLEG is the only trial in the registry that has changed what is known about tr
 |---|---|---|
 | **NCT05284266** | **The National Lipedema Study** — Haraldsplass, Norway, n=220. Liposuction **early vs late vs conservative**. Active, not recruiting | The only trial addressing **timing** — i.e. whether early surgery is disease-modifying rather than merely palliative. This is the closest thing in the world to a trial of a disease-course intervention |
 | NCT05488977, NCT06558851 | NTNU endurance-training RCTs | Will roughly double the entire exercise evidence base (currently 115 women total) |
-| NCT04632810, NCT07530341, NCT07965178, NCT07041684 | Ketogenic diet trials | Follow-on from the Lundanes isocaloric RCT finding that pain falls independently of weight |
+| NCT04632810, NCT07530341, NCT07965178, NCT07041684 | Ketogenic diet trials | NCT04632810 **is** the Lundanes RCT (published). The other three have no comparison diet; see [diet-in-lipedema](../findings/diet-in-lipedema.md) |
 | **NCT05464927** | Visualizing Vascular Mechanisms of Lipedema — University of Virginia, n=110 | Largest dedicated mechanistic vascular imaging study |
 | **NCT06399367** | Multispectral optoacoustic tomography (MSOT), Göttingen | Novel imaging biomarker |
 | **NCT00833599** | NIRF lymphatic imaging, UTHealth, n=283 | **The largest imaging cohort in lipedema**; the source of the Rasmussen "dilated but not failing" finding |
@@ -103,7 +103,7 @@ In descending order of expected value:
    QST, thigh SAT volume.
 
 2. **A dietary sodium-restriction trial.** Near-zero cost, no safety barrier. Tests the single
-   hypothesis that unifies the sodium-MRI findings, the MLD result and the weight-independent
+   hypothesis that unifies the sodium-MRI findings, the MLD result and the
    effect of carbohydrate restriction
    ([09 §9.7](09-treatments.md#97-what-the-treatment-literature-implies-for-a-cure)).
    **That nobody has run this is the clearest omission in the portfolio.**

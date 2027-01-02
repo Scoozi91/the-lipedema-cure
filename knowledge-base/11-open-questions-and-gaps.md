@@ -176,7 +176,7 @@ Ordered by what I would fund first.
 | **1** | **Paired thigh/abdomen/blood tissue programme** (somatic variants, stage-stratified multi-omics, tissue steroids, hypoxia, ECM morphometry, secretome) | Medium | Low | Uses discarded surgical tissue; simultaneously addresses blockers 4, 5 and three of the four contradictions. See [07 §7.6](07-models-and-experimental-systems.md#76-the-experiment-i-would-run-first) |
 | **2** | **Patient-derived explant/organoid model + secretome screening assay** | Medium | Low–medium | Converts the existing conditioned-medium barrier assay into a drug-screening platform; unblocks every pharmacology question |
 | **3** | **Biomarker replication and composite validation** (pyruvate; QST at scale; ultrasound + DXA + QST composite) with a lipohypertrophy comparator | Low | Low | Unlocks the case definition, which unlocks everything else |
-| **4** | **Dietary sodium-restriction trial** | Very low | Low | Tests the hypothesis that unifies sodium MRI, the MLD result and weight-independent carbohydrate benefit |
+| **4** | **Dietary sodium-restriction trial** | Very low | Low | Tests the hypothesis that unifies sodium MRI, the MLD result and the carbohydrate-restriction pain benefit |
 | **5** | **GLP-1/GIP agonist RCT with objective endpoints** | Medium–high | Low | Licensed drugs already used in this population; a survey is currently standing in for evidence |
 | **6** | **Pain mechanism dissection** (IENFD, microneurography, sodium-MRI/QST co-registration) | Low | Low | Pain is the disease's defining feature and primary trial endpoint |
 | **7** | **Aromatase-inhibitor mechanistic trial** with tissue-steroid endpoints | Medium | Medium | Tests the dominant hormonal hypothesis diagnostically as well as therapeutically |

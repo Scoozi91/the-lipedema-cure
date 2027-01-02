@@ -143,7 +143,7 @@ in proportion, so the shape stays.**
 
 | Study | Weight loss | Affected fat | Shape, tissue and pain |
 |---|---|---|---|
-| **Cifarelli** V et al., *Diabetes* 2025, doi:10.2337/db24-0890, PMID 39652636 **[L4 for this part]**. 9 women, DXA, MRI and biopsies | 9% by diet | Leg fat and thigh fat fell about 10–15%, **like abdominal fat** | Leg share of body fat unchanged. **Inflammation and fibrosis markers unchanged** in thigh and abdomen |
+| **Cifarelli** V et al., *Diabetes* 2025, doi:10.2337/db24-0890, PMID 39652636 **[L4 for this part]**. 9 women, DXA, MRI and biopsies | 9% by diet | Leg fat −11% and thigh fat −16%, **much like abdominal under-skin fat (−12%) and total fat (−12%)** | Leg share of body fat unchanged. **Inflammation and fibrosis markers unchanged** in thigh and abdomen |
 | **De Girolamo** G et al., *JCEM Case Rep* 2026, doi:10.1210/jcemcr/luag018, PMID 41767202 **[L5]**. 1 woman of normal weight | 11% by diet | Leg fat −25%, trunk −29% | Leg share 44.8% → 45.1%. Pain not assessed |
 | **Fink** JM et al., *Visc Med* 2021, doi:10.1159/000511044, PMID 34250078 **[L3]**. 31 women, bariatric surgery | Large | Thigh volume **−33%**, against −37% in 14 controls | No detectable difference from controls, who had lymphedema lower in the leg. Pain not assessed |
 | **Cornely** ME et al., *Surg Obes Relat Dis* 2022, doi:10.1016/j.soard.2021.12.027, PMID 35144895 *(abstract)* **[L4]**. 13 women, bariatric surgery | More than 50 kg | Small falls in limb girth | **No improvement in pain.** All were diagnosed only after surgery, so this group was selected for persistent symptoms |
@@ -155,9 +155,9 @@ in the leg responds. It is one person.
 **Pain follows different rules from size.** After bariatric surgery a systematic
 review of 51 patients found large weight loss without consistent relief (Pajaziti Q
 et al., *Clin Obes* 2026, doi:10.1111/cob.70062, PMID 41432544, *abstract*). In a
-randomised diet trial, pain fell by 1.1 points more on low-carbohydrate food, with
-no link to weight lost
-([details](../knowledge-base/09-treatments.md#93-diet-and-nutrition)). In a
+randomised diet trial, pain fell by about one point more on a low-carbohydrate diet than on a low-fat one.
+Pain relief did not track weight lost, but the low-carbohydrate group also lost more, so weight
+is not excluded as part of the reason ([details](diet-in-lipedema.md)). In a
 nine-woman pilot, pain came back when the diet changed although the weight stayed
 off (Sørlie V et al., *Obes Sci Pract* 2022, doi:10.1002/osp4.580, PMID 35949278,
 *abstract*).
@@ -192,7 +192,7 @@ control women.
 - **The GLP-1 receptor is close to undetectable** in all four groups: typically one
   to three reads per sample, and none in 11 of 36 samples. In GTEx, a public survey
   of 54 tissue types, under-skin leg fat has 0.07 units against 4.7 in pancreas.
-- **The GIP receptor is present**, in lipedema and control fat alike. In a single-cell atlas its
+- **RNA for the GIP receptor is present**, in lipedema and control fat alike. In a single-cell atlas its
   signal is highest in **pericytes**, cells that wrap small blood vessels, and low in fat
   cells themselves.
 - **The little GLP-1 receptor there is** sits mostly in lymphatic vessel cells in that atlas.
@@ -237,7 +237,8 @@ study of under-skin fat on semaglutide or tirzepatide**, though we searched only
   (Look M et al., *Diabetes Obes Metab* 2025, doi:10.1111/dom.16275, PMID 39996356, *abstract*).
 - Reports of less pain are consistent across countries, clinics and drugs.
 - In two small reports symptoms eased without weight falling.
-- Tirzepatide's second target, the GIP receptor, is present in the affected tissue.
+- RNA for tirzepatide's second target, the GIP receptor, is present in the affected tissue.
+  Whether the receptor protein is there and working has not been tested.
 - Less weight on painful legs and joints could help even if the lipedema is unchanged.
 
 **Why they might not, or not in the way hoped**
@@ -253,7 +254,10 @@ on low and 2.0 kg on standard doses over 12 weeks in Frederichi, and 6–12% of
 muscle in the four women on tirzepatide in Kędzierska-Kapuza, who were also dieting.
 That matters in a condition where
 [leg strength is already reduced](../knowledge-base/18-musculoskeletal-and-physical-function.md#182-strength-endurance-and-walking-capacity).
-Nausea and other gut side effects were common. In people without lipedema,
+Side effects, mostly nausea and diarrhoea, were reported by 8 of 13 women in
+Kameh Khosh (six had nausea) and 16 of 49 in Pinto da Costa Viana, described as mild or moderate. Patton reported mild
+nausea in one of five, Kędzierska-Kapuza reported none in four, and Frederichi did not
+report on them. None of these studies was designed to measure safety. In people without lipedema,
 two-thirds of the lost weight returned within a year of stopping semaglutide and its lifestyle
 programme (Wilding JPH et al., *Diabetes Obes Metab* 2022, doi:10.1111/dom.14725,
 PMID 35441470, *abstract*).
@@ -317,5 +321,6 @@ should talk to their own clinician. Useful things to raise:
 
 **Related pages:** [treatments](../knowledge-base/09-treatments.md),
 [why current treatments help](why-current-treatments-help.md),
+[diet in lipedema](diet-in-lipedema.md),
 [metabolic profile](../knowledge-base/06-comorbidities-and-metabolic-phenotype.md),
 [trials](../knowledge-base/10-clinical-trials.md).

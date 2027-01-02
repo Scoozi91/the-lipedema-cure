@@ -4,8 +4,8 @@
 > **lymph-sparing liposuction**, which in the 2026 LIPLEG randomised trial reduced leg pain by
 > ≥2 points in **68%** of patients versus **8%** on conservative therapy (OR 26.2). That 8% figure is
 > the most damning datum in the field — it is the measured benefit of the care pathway that most
-> patients worldwide are offered. Diet reduces pain **independently of weight loss**, which is a real
-> and under-appreciated finding. Bariatric surgery does not help the lipedema component.
+> patients worldwide are offered. A low-carbohydrate diet reduced pain by about
+> **one point out of ten** more than a low-fat diet in one unblinded eight-week trial. Bariatric surgery does not help the lipedema component.
 > **No drug has ever been shown to work**, and the Delphi consensus says so explicitly (93.2%
 > agreement). There has never been a randomised placebo-controlled drug trial in lipedema.
 
@@ -129,6 +129,9 @@ straightforward risk-mitigation steps, and only the first two are consistently i
 
 ## 9.3 Diet and nutrition
 
+> **Full page: [diet-in-lipedema](../findings/diet-in-lipedema.md)**, including whether the legs respond to weight loss.
+> Corrected from it on 2 January 2027.
+
 ### The key randomised result
 
 **Lundanes J, Sandnes F, Gjeilo KH et al., *Obesity* 2024, doi:10.1002/oby.24026, PMID 38627016.**
@@ -138,11 +141,15 @@ and isocaloric, which is what makes it interpretable]**
 - Greater weight loss: **−2.8 kg**
 - Greater pain reduction: **−1.1 points, p=0.009**
 - **No association between pain change and weight loss.**
+- Average pain did **not** differ significantly (0.6 points, p=0.143), the trial was unblinded, and its
+  registration called 2 points clinically interesting.
 
-That last point is the finding. **Carbohydrate restriction reduced lipedema pain by a mechanism
-that is not weight loss.** Candidate mechanisms — ketone-mediated analgesia, reduced glycocalyx/
+~~That last point is the finding. **Carbohydrate restriction reduced lipedema pain by a mechanism
+that is not weight loss.**~~ *(Withdrawn: the low-carbohydrate arm also lost 2.8 kg more, so the missing
+correlation makes weight loss an unlikely full explanation without excluding it.)* Candidate mechanisms — ketone-mediated analgesia, reduced glycocalyx/
 sodium-binding glycosaminoglycan load, reduced insulin-driven renal sodium retention, altered
-adipocyte osmotic load — are all testable and none has been tested. Given the independent sodium-MRI
+adipocyte osmotic load — are testable. Insulin, inflammation and ketone levels have since been checked in
+the same trial and none tracked pain; sodium has not been tested. Given the independent sodium-MRI
 evidence ([03 §3.4](03-pathophysiology.md#34-extracellular-matrix-fibrosis-and-tissue-sodium)),
 **the sodium hypothesis is the obvious one to test first**, and it would unify two of the field's
 strongest findings.
@@ -151,27 +158,27 @@ Secondary analyses from the same trial:
 
 | Outcome | Result | PMID |
 |---|---|---|
-| SAT area and calf circumference | Reduced | 39574523 |
-| Cytokines: MIP-1β, TNF-α, hsCRP | **Reduced in the LCD arm only** | 40125475 |
-| Ghrelin | Altered | 39566600 |
+| Calf SAT area and circumference (MRI, **n=13**) | Fell in the LCD arm only; **no significant difference between diets** | 39574523 |
+| Cytokines: MIP-1β, TNF-α, hsCRP | Fell in the LCD arm only, but **no significant difference between diets**, and no association with pain | 40125475 |
+| Ghrelin | Lower after meals on LCD; fasting unchanged | 39566600 |
 | Fatty acid profile | Altered | 41808123 |
 | Hedonic hunger | Reduced | 41479665 |
-| Glucose/insulin dynamics | Reported | corpus |
+| Glucose/insulin dynamics | Improved on both, some measures more on LCD; no association with pain | 42812451 |
 
 ### Other dietary evidence
 
 | Study | Finding | Strength |
 |---|---|---|
-| Ketogenic diet meta-analysis, 7 studies | Benefit reported on pain and volume | Amato ACM et al., *Nutrients* 2024, doi:10.3390/nu16193276, PMID 39408242 **[L3]** |
-| LIPODIET pilot | Feasibility | Sørlie V et al., *Obes Sci Pract* 2022, doi:10.1002/osp4.580, PMID 35949278 **[L4]** |
-| 7-month LCHF, n=113 (52 completers) | **12.9% weight loss; pain 4.6 → 3.0** | Jeziorek M, Chachaj A, Sowicz M et al., *J Obes* 2023, doi:10.1155/2023/5826630, PMID 38026822 **[L4]** — note 54% attrition |
+| Ketogenic diet meta-analysis, 7 studies | Before-and-after benefit on pain and weight. Its "329 women" includes women without lipedema and women on comparison diets | Amato ACM et al., *Nutrients* 2024, doi:10.3390/nu16193276, PMID 39408242 **[L3]** |
+| LIPODIET pilot | n=9, uncontrolled: pain fell 2.3 points, then returned on an ordinary diet while the weight stayed off | Sørlie V et al., *Obes Sci Pract* 2022, doi:10.1002/osp4.580, PMID 35949278 **[L4]** |
+| 7-month LCHF, n=113 (52 completers) | **12.9% weight loss; pain 4.6 → 3.0** | Jeziorek M, Chachaj A, Sowicz M et al., *J Obes* 2023, doi:10.1155/2023/5826630, PMID 38026822 **[L4]** — note 54% attrition, and that the 113 include 57 women without lipedema |
 | Dietary systematic review, 9 studies / 269 women | Weight loss consistent; **clinical efficacy unclear** | de Oliveira J et al., *Maturitas* 2025, doi:10.1016/j.maturitas.2025.108716, PMID 40939491 **[L3]** |
 | Nutrition scoping review | **No evidence-based nutritional treatment or supplement is effective** | Atabilen Pınar B et al., *Nutr Rev* 2026, doi:10.1093/nutrit/nuaf203, PMID 41288228 **[L3]** |
 | Selenium deficiency in 47.5% | Supplementation untested | Pfister C, Dawczynski H, Schingale FJ, *Nutrients* 2020, doi:10.3390/nu12051211, PMID 32344864 **[L3]** |
 
 **Honest summary:** low-carbohydrate/ketogenic eating has the best evidence of any non-surgical
-approach, the effect on pain is modest (~1 point) but real and randomised, and adherence is poor.
-The mechanism is the interesting part.
+approach. The effect on pain is modest (~1 point) and randomised, but unblinded and shown only to eight
+weeks.
 
 ---
 
@@ -183,8 +190,12 @@ The mechanism is the interesting part.
   doi:10.1016/j.soard.2021.12.027, PMID 35144895. **[L3]**
 - Confirmed by systematic reviews: PMID 41432544, PMID 40588696. **[L3]**
 
-This is exactly what the metabolic phenotype predicts: weight loss removes leg fat in the same
-proportion as elsewhere and does not change fibrosis or inflammation
+**The legs do shrink:** thigh volume fell 33% in 31 women with lipedema and 37% in 14 comparison patients
+(Fink JM et al., *Visc Med* 2021, doi:10.1159/000511044, PMID 34250078). **[L3]** The pain evidence is mostly from women
+diagnosed *because* symptoms persisted after surgery, so it shows that this happens, not how often.
+
+Both fit the metabolic phenotype: weight loss removes leg fat in about the same
+proportion as elsewhere and has not been seen to change fibrosis or inflammation
 ([06 §6.1](06-comorbidities-and-metabolic-phenotype.md#61-the-metabolic-paradox-quantified)).
 Bariatric surgery remains appropriate for coexisting obesity; it is not a lipedema treatment, and
 patients are frequently told otherwise.
@@ -245,7 +256,7 @@ base is thin. LIPLEG puts its 12-month pain-response rate, after run-in failure,
 | **Advanced pneumatic compression device (APCD)** | RCT: Herbst KL, Zelaya C, Sommerville M et al., *Life* 2025, doi:10.3390/life15050725, PMID 40430153 | **[L2]** |
 | **Intermittent pneumatic compression** | Proof-in-principle: Wright T, Scarfino CD, O'Malley EM, *Phlebology* 2023, doi:10.1177/02683555221145779, PMID 36519532 | **[L4]** |
 | **Manual lymphatic drainage** | **Reduced tissue sodium AND pain together on quantitative MRI**: Nöll E, Henkel A, Cornely ME, Dinnendahl R et al., *Front Cell Dev Biol* 2026, doi:10.3389/fcell.2026.1808579, PMID 42909292 | **[L4]** — mechanistically the most interesting conservative result, because it links a therapy to an objective biomarker and a symptom simultaneously |
-| **Compression garments** | Universal in guidelines; almost no controlled data on the lipedema-specific effect | **[L5]** |
+| **Compression garments** | Universal in guidelines. Two small randomised trials against no garments, 30 women in all: less heaviness and swelling, no significant change in pain in the larger, no change in leg volume (Czerwińska M et al., *Life* 2024, doi:10.3390/life14111346, PMID 39598145; *Int J Environ Res Public Health* 2023, doi:10.3390/ijerph20020914, PMID 36673666) | **[L2]** small |
 | **Extracorporeal shockwave therapy (ESWT)** | RCT: **no superiority over CDT** (Türköz MD et al., 2026) | **[L2]** negative |
 | **TECAR therapy** | RCT (PMID 41717523) | **[L2]** |
 | **Exercise** | Systematic review: **6 studies, 115 women in total** (Lanzi S et al., *Vasa* 2026, doi:10.1024/0301-1526/a001250, PMID 41243294) | **[L3]** — the entire exercise evidence base is 115 women |
@@ -256,8 +267,11 @@ base is thin. LIPLEG puts its 12-month pain-response rate, after run-in failure,
 Biol* 2022, doi:10.1089/lrb.2021.0039, PMID 34748408 — five women with stage 1–2 lipedema, nine
 visits of multimodal physical therapy (manual therapy, compression, exercise, education) over six
 weeks, with ²³Na MRI before and after: pain VAS Cohen's d **−2.5**, leg skin sodium d **−1.2**, SAT
-sodium d **−0.9**. **[L4]** — n=5 and single-arm, but a different group, protocol and timescale from
-Nöll, moving the same biomarker in the same direction.
+sodium d **−0.9**. **[L4]** — n=5 and single-arm, and neither sodium change is significant (p = 0.059
+and 0.12), but a different group, protocol and timescale from Nöll, in the same direction.
+
+**Compression has its own page**: what is shown in lipedema, what is borrowed from lymphedema, and
+whether anyone has measured the fat — [findings/compression-therapy.md](../findings/compression-therapy.md).
 
 **The MLD/sodium result deserves emphasis.** If manual lymphatic drainage works by shifting
 interstitial sodium rather than lymph, then (a) the mechanism of conservative therapy has been

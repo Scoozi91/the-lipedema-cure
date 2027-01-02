@@ -1,0 +1,10 @@
+study,pmid,n,measure,before,after,percent_change
+Cifarelli 2025,39652636,9,body weight (kg),108.2,98.3,-9.1
+Cifarelli 2025,39652636,9,total fat (kg),56.1,49.1,-12.5
+Cifarelli 2025,39652636,9,leg fat (kg),22.8,20.4,-10.5
+Cifarelli 2025,39652636,9,thigh subcutaneous fat (cm3),1660,1401,-15.6
+Cifarelli 2025,39652636,9,abdominal subcutaneous fat (cm3),3364,2960,-12.0
+De Girolamo 2026,41767202,1,body weight (kg),68.1,60.7,-10.9
+De Girolamo 2026,41767202,1,total fat (kg),24.8,18.5,-25.4
+De Girolamo 2026,41767202,1,leg fat (kg),11.1,8.3,-25.2
+De Girolamo 2026,41767202,1,trunk fat (kg),10.5,7.5,-28.6

@@ -184,17 +184,27 @@ through in place rather than deleted.
 - **Why does conservative therapy help, when it helps?** Only one mechanism
   connects any conservative therapy to a measured abnormality in lipedema tissue:
   **sodium.** Manual lymphatic drainage (n=15) and multimodal physical therapy
-  (n=5) both lowered skin and subcutaneous sodium on ²³Na MRI while pain fell, and
+  (n=5, not significant) both went with lower skin and subcutaneous sodium on ²³Na MRI while pain fell, and
   the sodium store is kept by **macrophages** via TonEBP→VEGF-C — a direct link
   between the field's two best-replicated tissue findings that **nobody has tested
-  in lipedema.** Meanwhile **no** conservative-therapy study in lipedema has ever
-  measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
+  in lipedema.** Meanwhile the only
+  biopsies ever taken around a conservative therapy (weight loss by diet, 7–8 women) showed
+  macrophages and most fibrosis genes unchanged. PubMed has **zero**
   records on lipedema and hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
 - **Do GLP-1 drugs such as semaglutide and tirzepatide help?** **Nobody knows yet.**
   People with lipedema lose weight and some leg fat on them and report less pain, but
   no treatment study has had a control group, and nobody has tested whether they change the tissue.
   → [findings/glp1-drugs-and-lipedema.md](findings/glp1-drugs-and-lipedema.md)
+- **Does compression treat the fat or the symptoms?** The symptoms, as far as anyone has
+  shown. Seven small randomised trials in lipedema, 202 women, support relief of
+  heaviness and swelling. Six studies have looked at the fat around compression or
+  drainage, and none shows a loss that holds up against a comparison group.
+  → [findings/compression-therapy.md](findings/compression-therapy.md)
+- **Does diet help?** Lipedema legs do shrink with weight loss, about as much as other
+  women's, but stay disproportionate. A low-carbohydrate diet eased pain by about one point
+  out of ten more than a low-fat diet in one eight-week trial. No diet has been shown to change
+  the tissue. → [findings/diet-in-lipedema.md](findings/diet-in-lipedema.md)
 - **Do vibration plates help?** Two small randomised trials in lipedema, neither with a sham or
   untreated group. One reported less pain but no volume reduction. Nothing shows they remove
   lipedema fat. *(Corrected 2 January 2027: we had said there were no studies.)*

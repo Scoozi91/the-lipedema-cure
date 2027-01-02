@@ -204,9 +204,15 @@ Everything below is either anecdotal, uncontrolled, or borrowed.
 |---|---|---|---|
 | Patton L, Reverdito V, Bellucci A et al., *Clin Pract* 2025, doi:10.3390/clinpract15070128, PMID 40710038 | **Exenatide case series, n=5** | Reported benefit | **[L4]** |
 | Srinivasan A, Kartt J, Daftuar F et al., *Obes Pillars* 2026, doi:10.1016/j.obpill.2026.100316, PMID 42656629 | **Patient survey, n=2,719** | Current GLP-1/GIP users reported better PROMIS-10 (GPH 42.3 vs 39.1; GMH 44.9 vs 40.8) and lower symptom severity | **[ANEC]** — self-selected survey; users differ systematically from non-users |
-| Tirzepatide dosing retrospective, n=100 | Retrospective | Dosing patterns | **[L4]** |
+| Frederichi de Souza P et al., *Cureus* 2026, doi:10.7759/cureus.116779, PMID 42921232 | Retrospective, n=100, two tirzepatide schedules, no untreated group | Weight −8.2 and −9.7 kg at 12 weeks; thigh, waist and arm all smaller | **[L4]** |
+| Pinto da Costa Viana D et al., *Metabol Open* 2026, doi:10.1016/j.metop.2026.100518, PMID 42991981 | Uncontrolled cohort, n=49, tirzepatide | Symptoms −74%, not associated with weight lost; every patient improved | **[L4]** |
+| Kameh Khosh M et al., *Obes Sci Pract* 2026, doi:10.1002/osp4.70207, PMID 43075257 | Retrospective interviews, n=13 | BMI fell; less leg pain reported; limb size not measured | **[L4]** |
+| Kędzierska-Kapuza K et al., *J Clin Med* 2026, doi:10.3390/jcm15218643, PMID 43030785 | Case series, n=5, four on tirzepatide plus diet and exercise | Legs slimmer in all five, including the one on no drug | **[L4]** |
 | Viana DPDC, Invitti AL, Schor E, *Int J Mol Sci* 2025, doi:10.3390/ijms262110741, PMID 41226777 | Mechanistic rationale review | — | **[L5]** |
 | Mohseni Y, Vazirnia A, Minokadeh A, Amron DM et al., *Dermatol Surg* 2026, doi:10.1097/DSS.0000000000005172, PMID 42210892 | **Systematic review** | **13 publications found, 2 on lipedema, 1 with patient data** | **[L3]** |
+
+**In depth: [GLP-1 and GLP-1/GIP drugs in lipedema](../findings/glp1-drugs-and-lipedema.md)**, including whether
+affected fat has ever been measured separately (not adequately) and whether the receptors are in the tissue.
 
 A survey of 2,719 patients is the largest pharmacological dataset in lipedema, and it is a survey.
 **A randomised placebo-controlled trial of a GLP-1/GIP agonist in lipedema, with pain and

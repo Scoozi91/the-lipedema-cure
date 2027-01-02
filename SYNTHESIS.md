@@ -189,7 +189,9 @@ In 86 years, three drug trials have ever been registered for lipedema or its clo
 relative Dercum's disease. **No pharmacological agent has been shown effective.**
 The pharmacological signals that exist are: a 2,852-respondent survey of GLP-1 and
 GLP-1/GIP receptor agonist use with self-reported outcomes (Srinivasan 2026 [16]),
-a five-patient exenatide case series (Patton 2025 [17]), and a two-week
+a five-patient exenatide case series (Patton 2025 [17]), four uncontrolled
+treatment series of 5 to 100 women published in late 2026
+([reviewed here](findings/glp1-drugs-and-lipedema.md)) **[C‑22]**, and a two-week
 open-label sodium cromoglycate study reporting reduced histamine metabolites
 (Bonetti 2023 [18]). Narrative reviews propose GLP-1 and tirzepatide as
 disease-modifying on mechanistic grounds (Mohseni 2026 [19], Viana 2025 [20]), but
@@ -1531,6 +1533,7 @@ in its own row rather than edited away.
 | **C‑19** | 1 Jan 2027 | §1 | Addition | Twelfth analysis: the Santella 2026 methylation signature against normal body-site differences. Partly body site, mostly unresolved, and at AKT1 the controls are the unusual group | [`findings/methylation-body-site.md`](findings/methylation-body-site.md) |
 | **C‑20** | 1 Jan 2027 | §3.7, §5.1 | Addition and factual fix | The leg-against-abdomen comparison is now a tested package that will not report a lipedema number without its control number. It adds a second whole-tissue control set, GSE306796, eight women described as healthy, who reproduce the GSE274137 depot effect at r = 0.83. Two studies, so it can weaken a lipedema claim and not establish one. Recomputing the printed numbers also found GREB1 in control women misrounded: +1.24 → **+1.23** | [`tools/control-contrast`](tools/control-contrast/), [`data-processed/control-contrast`](data-processed/control-contrast/) |
 | **C‑21** | 1 Jan 2027 | §1, §5.2 | Factual fix | The PRJNA940039 analysis behind C‑16 and C‑19 counted more than 600 alternate-assembly copies of genes as separate genes. Counted once each, 19,487 genes are tested, not 20,027; the thigh-abdomen interaction gives p = 0.12, not 0.11; and control women reproduce the depot effect at r = 0.73, not 0.72. In the methylation replication, the composition-adjusted thigh agreement falls from 58% to 53%. **No verdict changed** | [`methods/whole-tissue-control`](methods/whole-tissue-control/#correction-1-january-2027) |
+| **C‑22** | 2 Jan 2027 | §2.3 | Addition | The list of drug signals omitted four 2026 treatment series of GLP-1 or GLP-1/GIP drugs in lipedema. None has an untreated or placebo group, so the conclusion that no drug has been shown effective is unchanged. A new page reviews them. Writing it also corrected [chapter 06](knowledge-base/06-comorbidities-and-metabolic-phenotype.md#61-the-metabolic-paradox-quantified), which credited the Cifarelli weight-loss arm with a control group it did not have | PMIDs 42921232, 42991981, 43030785, 43075257 and 39652636; [`findings/glp1-drugs-and-lipedema.md`](findings/glp1-drugs-and-lipedema.md) |
 
 ### 11.2 On names, and what was verified
 

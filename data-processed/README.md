@@ -16,6 +16,7 @@ running the corresponding script; nothing here is hand-edited.
 | [`repurposing/`](repurposing/) | Every compound × phenotype score, per-signature detail, and the shortlist annotated with trial counts | [`methods/repurposing`](../methods/repurposing/) |
 | [`sodium-handling/`](sodium-handling/) | The pre-specified sodium/osmotic/GAG gene panel with depot statistics at both timepoints and the control cohort's effect for each gene | [`methods/sodium-handling`](../methods/sodium-handling/) |
 | [`thyroid/`](thyroid/) | Published thyroid prevalence per lipedema cohort with intervals, the two comparisons with counts, and the thyroid and hyaluronan gene panel | [`methods/thyroid`](../methods/thyroid/) |
+| [`incretin-receptors/`](incretin-receptors/) | GLP-1 and GIP receptor RNA in lipedema and control fat, by fat cell type, and in 54 GTEx tissues | [`methods/incretin-receptors`](../methods/incretin-receptors/) |
 | [`conservative-coverage/`](conservative-coverage/) | How many of the 810 corpus records name each conservative therapy in their title — a lower bound, used only to show which therapies are absent entirely | [`methods/conservative-coverage`](../methods/conservative-coverage/) |
 | [`coverage-audit/`](coverage-audit/) | Per-topic corpus counts against citations in this repository's own prose, with the snapshot taken before chapters 18–20 were written | [`methods/coverage-audit`](../methods/coverage-audit/) |
 

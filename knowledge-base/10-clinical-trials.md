@@ -98,7 +98,7 @@ In descending order of expected value:
 
 1. **A randomised placebo-controlled GLP-1/GIP receptor agonist trial.** Licensed drugs, already
    widely used off-label in this exact population, the only pharmacology with any human signal
-   ([09 §9.5](09-treatments.md#95-pharmacological-treatments)), and a 2,719-patient survey is
+   ([in depth](../findings/glp1-drugs-and-lipedema.md)), and a 2,719-patient survey is
    currently standing in for evidence. Primary endpoint: pain; mechanistic endpoints: ²³Na MRI,
    QST, thigh SAT volume.
 

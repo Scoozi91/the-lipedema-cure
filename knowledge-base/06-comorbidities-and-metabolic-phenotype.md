@@ -27,12 +27,16 @@ And the weight-loss arm, which is the most clinically consequential result in th
 
 - **9% diet-induced weight loss improved insulin sensitivity** — but
 - **did NOT change inflammation or fibrosis markers**, and
-- **leg fat accounted for ~33% of fat lost, the same proportion as in obesity controls.**
+- **leg fat accounted for ~33% of fat lost**, ~~the same proportion as in obesity controls~~ close to the
+  ~30% the same group had seen earlier in women with obesity. *(Corrected 2 January 2027: this arm had nine
+  women with lipedema and **no control group**, as the paper says.)*
 
 Read that last point carefully. **Weight loss does not preferentially remove lipedema fat.** It
-removes fat in the same distribution as in anyone else. The disproportion persists. This is the
+removes fat in the same distribution as in anyone else. The disproportion persists. ~~This is the
 mechanistic explanation for the universal patient report that dieting shrinks the upper body and
-leaves the legs.
+leaves the legs.~~ *(Corrected 2 January 2027: leg fat fell by about 10–15%, as abdominal fat did. The legs
+do shrink; they stay disproportionate. See
+[GLP-1 drugs §4](../findings/glp1-drugs-and-lipedema.md#4-does-lipedema-fat-respond-to-weight-loss-at-all).)*
 
 ---
 

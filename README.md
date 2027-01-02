@@ -192,6 +192,10 @@ through in place rather than deleted.
   macrophages and most fibrosis genes unchanged. PubMed has **zero**
   records on lipedema and hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
+- **Do GLP-1 drugs such as semaglutide and tirzepatide help?** **Nobody knows yet.**
+  People with lipedema lose weight and some leg fat on them and report less pain, but
+  no treatment study has had a control group, and nobody has tested whether they change the tissue.
+  → [findings/glp1-drugs-and-lipedema.md](findings/glp1-drugs-and-lipedema.md)
 - **Does compression treat the fat or the symptoms?** The symptoms, as far as anyone has
   shown. Seven small randomised trials in lipedema, 202 women, support relief of
   heaviness and swelling. Seven studies have looked at the fat around compression or

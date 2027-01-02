@@ -1,17 +1,17 @@
 topic,corpus_records,cited_in_prose,fraction_cited,regex
 "imaging: MRI, including sodium MRI",7,1,0.143,\bmri\b|magnetic resonance|sodium imag
-"body composition: DXA, bioimpedance",18,3,0.167,\bdxa\b|dexa|bioimped|bioelectric|body composition
-liposuction and surgery,122,23,0.189,liposuction|lipectom|surg|operat
+liposuction and surgery,122,24,0.197,liposuction|lipectom|surg|operat
 Dercum / adiposis dolorosa,15,3,0.2,dercum|dolorosa|adiposis
 imaging: lymphoscintigraphy / lymphography,18,4,0.222,lymphoscintigraph|lymphograph|indocyanine|near-infrared
 pain mechanism and sensory testing,13,3,0.231,nocicept|neuropath|sensory|hyperalges|allodyn|sensitiz|sensitis|pain mechanism|painDETECT
+"body composition: DXA, bioimpedance",18,5,0.278,\bdxa\b|dexa|bioimped|bioelectric|body composition
 men and boys,7,2,0.286,\bmale|\bmen\b|\bboys\b
 imaging: ultrasound,27,8,0.296,ultraso|sonograph|elastograph
 "depression, anxiety, mental health",13,4,0.308,depress|anxiet|mental health|psycholog|psychiatr|eating disorder
 "healthcare access, awareness, delay",29,9,0.31,awareness|misdiagnos|diagnostic delay|access|referral|health care|healthcare|self-management|self management
 "joints, knee, arthritis, arthroplasty",8,3,0.375,\bknee|joint|arthriti|arthroplast|chondromalac|orthop
 other lipomatoses and lipodystrophy,7,3,0.429,lipomatos|lipodystroph|lipoma\b|lipomas\b
-quality of life instruments,51,22,0.431,quality of life|\bqol\b|health-related|questionnaire|patient-reported|patient reported
+quality of life instruments,51,23,0.451,quality of life|\bqol\b|health-related|questionnaire|patient-reported|patient reported
 adipose stem and progenitor cells,8,4,0.5,stem cell|progenitor|preadipocyt|stromal vascular|\bascs?\b
 conservative therapy and compression,39,21,0.538,compress|decongest|lymphatic drainage|physiotherap|rehabilit
 physical function and capacity,7,4,0.571,physical function|physical capacit|physical activit|functional scale|walk

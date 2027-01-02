@@ -21,8 +21,8 @@ another depot or a dish.
 | Claim | Verdict |
 |---|---|
 | A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Reported twice, and weaker than it looks.** MLD (n=15, PMID 42909292) and multimodal physical therapy (n=5, PMID 34748408) both reported lower skin and SAT sodium on ²³Na MRI while pain fell — but the fall in the second was not significant (p = 0.059 and 0.12), and the MLD change (2.9 mmol/L) is **smaller than the only published reproducibility limit** for skin sodium (3.82 mmol/L). Examined in full in [the-sodium-observation](the-sodium-observation.md) |
-| A conservative therapy has been shown to reduce fibrosis or collagen in lipedema | **No.** Not once. No conservative-therapy study in lipedema has ever taken a biopsy |
-| A conservative therapy has been shown to change macrophage phenotype in lipedema | **No.** Not once, by any route |
+| A conservative therapy has been shown to reduce fibrosis or collagen in lipedema | **No.** The one study with biopsies before and after, of 9% diet-induced weight loss (n=8), found most collagen and matrix genes unchanged (PMID 39652636). No study of compression, drainage or exercise has taken a biopsy *(corrected 2 January 2027)* |
+| A conservative therapy has been shown to change macrophage phenotype in lipedema | **No.** Unchanged after diet-induced weight loss (n=7, PMID 39652636); never measured around any other conservative therapy |
 | Compression's benefit in lipedema rests on randomised evidence | **Partly.** Seven small randomised trials, 202 women, mostly unblinded; only two (30 women) compare garments with none. Examined in full in [compression-therapy](compression-therapy.md). *(Corrected 2 January 2027: this row said three trials)* |
 | Manual lymphatic drainage adds to compression | **Not in lymphedema, where it has been tested properly** (PMID 42700942, 36209432, 43055979). Untested as a separable component in lipedema |
 | Whole-body vibration (vibration plates) has been studied in lipedema | ~~No. Zero records.~~ **Corrected 2 January 2027: yes, in two small randomised trials**, neither with a sham or untreated group. See [whole-body-vibration](whole-body-vibration.md) |
@@ -234,14 +234,17 @@ consensus statement, and should be read as one.
 ### 2.4 Diet
 
 Covered in full at
-[09 §9.3](../knowledge-base/09-treatments.md#93-diet-and-nutrition). The single
+**[diet-in-lipedema](diet-in-lipedema.md)**. The single
 fact that belongs on this page: in the only properly randomised **isocaloric**
 dietary trial (Lundanes J et al., *Obesity* 2024, doi:10.1002/oby.24026,
 PMID 38627016, n=70), low-carbohydrate eating reduced pain by 1.1 points more
 than control (p = 0.009) **with no association between pain change and weight
-loss**. **[L1]**
+loss**. **[L1]** The low-carbohydrate arm also lost 2.8 kg more and nobody was
+blinded, so this does not prove the effect is independent of weight.
 
-Three candidate mechanisms are testable and untested:
+Three candidate mechanisms. The trial's own follow-up analyses found that neither
+insulin measures, blood inflammation markers nor ketone levels tracked pain; the
+sodium step in the first has not been tested:
 
 1. **Insulin-driven renal sodium retention.** Carbohydrate restriction lowers
    insulin, insulin promotes distal tubular sodium reabsorption, and the disease

@@ -292,7 +292,7 @@ a clinician who can examine the person:
 - **It does not claim compression cannot affect fat.** It says no study has shown that it
   does, and the studies are short and small.
 - **It does not rank garments, pumps and therapists.** No trial allows that.
-- **Diet is not covered here.** Mechanism across all conservative therapies is in
+- **Diet is not covered here.** It has [its own page](diet-in-lipedema.md). Mechanism across all conservative therapies is in
   [why-current-treatments-help](why-current-treatments-help.md), and sodium in
   [the-sodium-observation](the-sodium-observation.md).
 

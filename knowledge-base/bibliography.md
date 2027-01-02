@@ -5,7 +5,7 @@ generated directly from `literature/pubmed-corpus.json` — the corrected PubMed
 fetch — by `methods/bibliography/build_bibliography.py`, never typed from memory. The "Cited in"
 column lists the chapters that use each reference.
 
-**195 references** cited across the knowledge base, drawn from a corpus of
+**196 references** cited across the knowledge base, drawn from a corpus of
 810 indexed lipedema papers.
 
 To regenerate after editing any chapter:
@@ -352,6 +352,8 @@ python3 -I methods/bibliography/build_bibliography.py
   <sub>Cited in: 09-treatments</sub>
 - Bertlich M, Jakob M, Bertlich I et al. Lipedema in a male patient: report of a rare case - management and review of the literature. *GMS Interdiscip Plast Reconstr Surg DGPW* 2021. doi:10.3205/iprs000161. PMID 34660173.  
   <sub>Cited in: 02-epidemiology</sub>
+- Fink JM, Schreiner L, Marjanovic G et al. Leg Volume in Patients with Lipoedema following Bariatric Surgery. *Visc Med* 2021. doi:10.1159/000511044. PMID 34250078.  
+  <sub>Cited in: 09-treatments</sub>
 - Herbst KL, Kahn LA, Iker E et al. Standard of care for lipedema in the United States. *Phlebology* 2021. doi:10.1177/02683555211015887. PMID 34049453.  
   <sub>Cited in: 01-definition-diagnosis-staging</sub>
 - Katzer K, Hill JL, McIver KB et al. Lipedema and the Potential Role of Estrogen in Excessive Adipose Tissue Accumulation. *Int J Mol Sci* 2021. doi:10.3390/ijms222111720. PMID 34769153.  

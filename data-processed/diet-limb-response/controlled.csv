@@ -1,0 +1,7 @@
+study,pmid,measure,unit,lipedema_change,lipedema_sd,lipedema_n,comparison_change,comparison_sd,comparison_n,difference,ci_low,ci_high
+Di Renzo 2021,33504026,"leg fat, DXA",%,-8.76,7.2,14,-6.9,6.23,15,-1.86,-7.02,3.30
+Di Renzo 2021,33504026,"arm fat, DXA",%,-6.66,10.61,14,-7.79,15.12,15,1.13,-8.80,11.06
+Di Renzo 2021,33504026,"trunk fat, DXA",%,-0.81,10.17,14,-13.77,12.44,15,12.96,4.32,21.60
+Di Renzo 2021,33504026,"total fat, DXA",%,-3.1,5.65,14,-9.94,8.86,15,6.84,1.18,12.50
+Jeziorek 2023,38026822,"left thigh, tape",cm,-5.9,3.1,28,-5.9,2.2,24,0.00,-1.48,1.48
+Jeziorek 2023,38026822,"right thigh, tape",cm,-5.9,3.3,28,-5.9,2.4,24,0.00,-1.59,1.59

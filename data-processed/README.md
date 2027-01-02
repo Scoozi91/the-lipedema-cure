@@ -18,6 +18,7 @@ running the corresponding script; nothing here is hand-edited.
 | [`thyroid/`](thyroid/) | Published thyroid prevalence per lipedema cohort with intervals, the two comparisons with counts, and the thyroid and hyaluronan gene panel | [`methods/thyroid`](../methods/thyroid/) |
 | [`compression/`](compression/) | Symptoms and fat depth in the Herbst 2025 pump trial, pump against no pump, with intervals | [`methods/compression`](../methods/compression/) |
 | [`conservative-coverage/`](conservative-coverage/) | How many of the 810 corpus records name each conservative therapy in their title — a lower bound, used only to show which therapies are absent entirely | [`methods/conservative-coverage`](../methods/conservative-coverage/) |
+| [`diet-limb-response/`](diet-limb-response/) | Leg, arm, trunk and total changes with weight loss in women with and without lipedema, from published tables, with intervals on the differences | [`methods/diet-limb-response`](../methods/diet-limb-response/) |
 | [`coverage-audit/`](coverage-audit/) | Per-topic corpus counts against citations in this repository's own prose, with the snapshot taken before chapters 18–20 were written | [`methods/coverage-audit`](../methods/coverage-audit/) |
 
 ## Reading these honestly

@@ -8,8 +8,8 @@ and how much any diet can realistically do.
 **Short answer.**
 
 - **Lipedema legs do get smaller when women lose weight.** In the studies that
-  measured legs in women with and without lipedema, both groups' legs shrank by
-  about the same amount. The common statement that lipedema fat does not respond
+  measured legs in women with and without lipedema, both groups' legs shrank, with
+  no significant difference between them. The common statement that lipedema fat does not respond
   to weight loss is not supported by the studies that measured it.
 - **They usually stay out of proportion.** Fat comes off the legs and the rest of the
   body at a similar rate, so a body that started out disproportionate ends up smaller
@@ -30,7 +30,7 @@ and how much any diet can realistically do.
 
 | Claim you may have heard | What the evidence says |
 |---|---|
-| "Lipedema fat doesn't respond to dieting" | **Not supported.** Leg fat or leg volume fell in every study below with at least 14 women with lipedema, and matched the comparison group wherever there was one |
+| "Lipedema fat doesn't respond to dieting" | **Not supported.** Leg fat or leg volume fell in every study below with at least 14 women with lipedema, and was not significantly different from the comparison group wherever there was one |
 | "Dieting slims the top half and leaves the legs" | **Half right.** The legs shrink too, but the disproportion remains |
 | "Keto reduces lipedema pain" | **Modestly, over 8 weeks**, in one unblinded randomised trial. Not tested against a comparison diet for longer |
 | "It works by lowering inflammation" | **Not supported so far.** In the randomised trial, inflammation markers did not differ between diets and did not track pain |
@@ -63,9 +63,12 @@ published averages
 ([script](../methods/diet-limb-response/limb_response.py),
 [table](../data-processed/diet-limb-response/controlled.csv)).
 
-Three studies, three methods, and no sign that lipedema legs lag behind. They are
-small, though, and a real difference could still be hiding in them. Di Renzo's interval
-allows lipedema legs to have lost up to 3.3 percentage points less. None of the three
+Three studies, three methods, and no significant difference in any of them. That is not
+proof that the legs respond equally. The studies are small, and a real difference could
+still be hiding in them. Di Renzo's interval allows lipedema legs to have lost up to 3.3
+percentage points less. Fink leans that way: the lipedema group lost slightly less thigh
+volume although it lost more weight (34.2%, against 28.8%), and its comparison group was
+heavier to begin with (BMI 55.2, against 48.5). None of the three
 was randomised. Fewer than half of Jeziorek's participants finished (52 of 113), and
 Fink's comparison group had lymphedema of the lower leg, so it was not a healthy one.
 
@@ -96,9 +99,10 @@ A leg-versus-belly comparison made only in patients can mistake normal anatomy f
 disease, [as this repository has learned on itself](control-tests-and-retractions.md).
 Two studies give the ordinary pattern:
 
-- In 60 men and women with upper-body obesity, losing weight by diet alone reduced
-  fat under the skin of the abdomen and the lower body **to a similar degree**
-  (Janssen & Ross 1999, PMID 10557024).
+- In a trial of 60 men and women with upper-body obesity, split between diet alone, diet with
+  aerobic exercise and diet with resistance exercise, the **diet-alone group** lost fat under the skin
+  of the abdomen and the lower body **to a similar degree**. With exercise added, the abdomen generally
+  lost more (Janssen & Ross 1999, PMID 10557024, abstract).
 - In 23 normal-weight adults, 15 of them men, who were overfed and then underfed, **lower-body
   fat was slower to return to where it started** than upper-body fat (Singh 2012, PMID 22760561).
 
@@ -213,7 +217,7 @@ supplement (PMID 41288228).
 |---|---|
 | **Mediterranean-style** | Di Renzo 2021, above: legs shrank as in women without lipedema, pain scale unchanged. Also a 10-person case series (PMID 41406420) |
 | **"Anti-inflammatory" eating** | Two surveys comparing what women already eat. Both link more inflammatory diets with higher inflammation in the blood. On **pain they disagree**: one finds a link (86 women, PMID 42453672), the other does not (60 women, PMID 41310256). Surveys cannot show that the diet came first **[L3]** |
-| **Gluten-free** | No diet study. In 95 women at one clinic, 47% carried a gene variant linked to coeliac disease (PMID 37431427). Many healthy people carry it, and it does not show that avoiding gluten helps |
+| **Gluten-free** | No diet study. In 95 women at one clinic, **61%** carried at least one of the two gene variants linked to coeliac disease, HLA-DQ2 (47%) or HLA-DQ8 (22%). The authors report that as higher than in the general population, but they had no matched comparison group (PMID 37431427). Many healthy people carry these variants, and carrying one does not show that avoiding gluten helps |
 | **Low-salt** | Never tested, although it is one of the better-reasoned ideas: see [the sodium page](the-sodium-observation.md) |
 | **Fasting, dairy-free, plant-based** | We found no published trial (PubMed, 2 January 2027). One small study of vegan ketogenic meal replacements is registered as completed ([NCT07041684](https://clinicaltrials.gov/study/NCT07041684)) |
 

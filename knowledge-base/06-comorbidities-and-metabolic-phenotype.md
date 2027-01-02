@@ -36,7 +36,7 @@ removes leg fat and other fat at a similar rate (leg fat −11%, total fat −12
 and the disproportion persists. ~~This is the mechanistic explanation for the universal patient report
 that dieting shrinks the upper body and leaves the legs.~~ *(Withdrawn 2 January 2027: it contradicts
 the numbers above it. Every study that measured legs in women with and without lipedema found them
-shrinking by similar amounts; see [diet-in-lipedema](../findings/diet-in-lipedema.md).)*
+shrinking, with no significant difference between groups; see [diet-in-lipedema](../findings/diet-in-lipedema.md).)*
 
 ---
 

@@ -266,18 +266,17 @@ cheapest unperformed experiment in the field.
 > **Corrected 2 January 2027. This section said there was no lipedema evidence at all, and that was wrong.**
 > A 2012 randomised thesis tested a vibration platform in 50 people with lipedema, and the
 > Schneider trial below used a vibration table, not a local device. The full
-> account is in **[whole-body-vibration.md](whole-body-vibration.md)**, which replaces the "In lipedema"
-> list below. The list is kept as first written.
+> account is in **[whole-body-vibration.md](whole-body-vibration.md)**. Two lines in the list below that
+> said "zero records" have been removed.
 
 This needs saying plainly, because vibration plates are widely recommended in
 patient communities and sold for exactly this indication.
 
 **In lipedema:**
 
-- **Zero** of the 810 records in our PubMed corpus have "vibrat*" in the title
+- **Two small randomised trials**: the 2012 thesis, which PubMed does not index, and Schneider 2020.
+  One of the 810 titles in our PubMed corpus names the therapy
   ([`therapy_title_counts.csv`](../data-processed/conservative-coverage/therapy_title_counts.csv)).
-- PubMed returns **zero** records for whole-body vibration and lipedema
-  (`whole body vibration AND lipedema`, queried 2026-12-31).
 - `(lipedema OR lipoedema)[tiab] AND vibration` returns **8** records. Six are
   liposuction papers or reviews where the word is incidental; one is the
   quantitative sensory testing study where *vibration detection threshold* is a
@@ -299,7 +298,7 @@ patient communities and sold for exactly this indication.
 |---|---|---|
 | Reduces fat mass | Gou P et al., *Int J Obes* 2025, doi:10.1038/s41366-025-01894-3, PMID 40847071 — 20 RCTs, 585 participants | **No.** No significant effect on body mass, BMI, fat mass, fat-free mass or body-fat percentage. A 2019 meta-analysis found a 0.76 kg fat-mass difference the authors themselves called clinically insignificant (PMID 31789296) |
 | Relieves chronic musculoskeletal pain | Dong Y et al., *Arch Phys Med Rehabil* 2019, PMID 31004565 — 16 RCTs | **Modestly, and not better than conventional treatment.** SMD −0.67 medium-term, −0.31 long-term; no benefit over traditional treatment |
-| Helps fibromyalgia | Cochrane: Bidonde J et al. 2017, CD011755, PMID 28950401 (4 studies, 150 women, **very low** quality for every outcome); Chang PC et al., *Sci Rep* 2025, PMID 40998936 (7 RCTs: FIQ SMD −0.37, 6-minute walk SMD 1.65) | **Uncertain.** Cochrane could not determine superiority; the newer meta-analysis is positive and small |
+| Helps fibromyalgia | Cochrane: Bidonde J et al. 2017, CD011755, PMID 28950401 (4 studies, 150 women, **very low** quality for every outcome); Chang PC et al., *Sci Rep* 2025, PMID 40998936 (7 RCTs: FIQ SMD −0.37, 6-minute walk SMD 1.65) | **Uncertain.** Cochrane could not determine superiority; the newer meta-analysis is positive and small. Its −0.37 is for overall impact of the illness (FIQ), not pain |
 | Moves lymph | Stewart JM et al., *Am J Physiol Regul Integr Comp Physiol* 2005, PMID 15472009 — 18 women without lipedema | ~~No evidence~~ **Indirect only** (corrected 2 January 2027). Foot vibration raised the leg's swelling threshold; lymph flow was inferred, not imaged |
 | Has anti-inflammatory tissue effects | Yu JC et al., *Int J Mol Sci* 2019, PMID 31247969 — murine omental macrophage polarisation (note: this paper carries a 2026 erratum); Moreira-Marconi E et al. 2022, PMID 36429572 — 4 RCTs, mixed populations | **[L5]/[L4].** A mouse result and a four-trial review in other diseases |
 | Is an exercise mimetic | McGee-Lawrence ME et al., *Endocrinology* 2017, doi:10.1210/en.2016-1250, PMID 28323991 — db/db mice, 3 months | **In mice.** WBV matched treadmill exercise for glucose tolerance, insulin resistance, **visceral adipocyte hypertrophy** and hepatic lipid |

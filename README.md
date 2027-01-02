@@ -189,13 +189,17 @@ through in place rather than deleted.
   between the field's two best-replicated tissue findings that **nobody has tested
   in lipedema.** Meanwhile **no** conservative-therapy study in lipedema has ever
   measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
-  records on whole-body vibration in lipedema and **zero** on hyaluronan.
+  records on lipedema and hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
 - **Does compression treat the fat or the symptoms?** The symptoms, as far as anyone has
   shown. Seven small randomised trials in lipedema, 202 women, support relief of
   heaviness and swelling. Six studies have looked at the fat around compression or
   drainage, and none shows a loss that holds up against a comparison group.
   → [findings/compression-therapy.md](findings/compression-therapy.md)
+- **Do vibration plates help?** Two small randomised trials in lipedema, neither with a sham or
+  untreated group. One reported less pain but no volume reduction. Nothing shows they remove
+  lipedema fat. *(Corrected 2 January 2027: we had said there were no studies.)*
+  → [findings/whole-body-vibration.md](findings/whole-body-vibration.md)
 - **Is the sodium result solid?** The case–control elevation is — three cohorts,
   regional (calf yes, forearm no, brain no), correlated with stage at ρ = 0.82.
   **The therapy effect is not yet**: the published MLD change is **2.9 mmol/L**

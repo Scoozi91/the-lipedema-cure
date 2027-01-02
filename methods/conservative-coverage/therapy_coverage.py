@@ -29,7 +29,7 @@ OUT_DIR = os.environ.get(
 
 # Keyword -> regular expression matched case-insensitively against the title.
 TERMS = [
-    ("whole-body vibration / vibration plate", r"vibrat"),
+    ("whole-body vibration / vibration plate", r"vibrat|vibroth"),
     ("compression (garment, bandage, pneumatic)", r"compress"),
     ("manual lymphatic drainage / decongestive therapy", r"lymphatic drainage|lymph drainage|decongest"),
     ("exercise / training / physical activity / aquatic", r"exercis|training|physical activity|aquatic"),

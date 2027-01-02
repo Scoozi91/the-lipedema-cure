@@ -11,11 +11,19 @@ from .errors import DepotLabelError
 from .stats import cpm
 
 LOW_DEPTH = 0.5          # a library below this share of its cohort's median is flagged
+MALE_PRESENT = 5.0       # CPM of RPS4Y1. In the shipped data no woman's sample reaches 1
+XIST_PRESENT = 1.0       # CPM of XIST. In the shipped data every woman's sample is above 30
 
 
 def blood(counts: pd.DataFrame) -> pd.Series:
-    """log2(CPM + 1) of the three adult haemoglobin genes: how much blood is in the sample."""
+    """log2(CPM + 1) of the three adult haemoglobin genes: how much blood is in the sample.
+
+    Missing, not zero, when the table lacks all three or has no reads of them in any library: even clean fat holds some
+    blood, so that means they were removed.
+    """
     use = [g for g in (genes.HBB, genes.HBA1, genes.HBA2) if g in counts.index]
+    if counts.reindex(use).to_numpy().sum() == 0:
+        return pd.Series(np.nan, counts.columns)
     return np.log2(cpm(counts).reindex(use).sum(axis=0) + 1)
 
 
@@ -36,7 +44,7 @@ def library_checks(cohort: Cohort, arm: str) -> pd.DataFrame:
     flags = pd.Series("", index=out.index)
     median = out["million_counts"].median()
     flags[out["million_counts"] < LOW_DEPTH * median] += f"low depth (cohort median {median:.1f}M); "
-    flags[(out["RPS4Y1_cpm"] > 10) & (out["XIST_cpm"] < 1)] += "expresses male genes; "
+    flags[out["RPS4Y1_cpm"] > MALE_PRESENT] += "expresses male genes; "
     for subject in label_failures(cohort, arm):
         flags[out["subject"] == subject] += "positional genes disagree with the depot labels; "
     out["warnings"] = flags.str.removesuffix("; ")

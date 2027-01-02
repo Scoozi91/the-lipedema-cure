@@ -37,33 +37,33 @@
     "min_control_libraries": 3,
     "max_relabellings": 10000
   },
-  "genes_tested": 14297,
-  "genes_untestable": 751,
+  "genes_tested": 14275,
+  "genes_untestable": 773,
   "genes_fdr": {
-    "lipedema": 1292,
+    "lipedema": 1290,
     "control": 89,
     "difference": 14,
     "difference_adjusted": 267
   },
   "answers": {
     "supported": 0,
-    "not_supported": 10067,
-    "undecided": 4230,
-    "not_checked": 751
+    "not_supported": 10049,
+    "undecided": 4226,
+    "not_checked": 773
   },
   "verdicts": {
     "candidate": 0,
     "differs_but_gated": 14,
     "in_controls_too": 852,
-    "not_established": 2779,
-    "no_difference_detected": 10652
+    "not_established": 2775,
+    "no_difference_detected": 10634
   },
   "agreement_over_lipedema_significant_genes": {
-    "genes": 1292,
-    "r": 0.7233834820257949,
-    "same_direction": 0.7894736842105263
+    "genes": 1290,
+    "r": 0.7238482781302613,
+    "same_direction": 0.7891472868217054
   },
-  "median_half_width_of_difference_ci": 0.31616675619384105,
+  "median_half_width_of_difference_ci": 0.3158661346559939,
   "label_failures": [],
   "checks": {
     "ok": 10,

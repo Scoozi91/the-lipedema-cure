@@ -51,10 +51,10 @@ UNTESTABLE = "Not measurable in the control arm. The lipedema value is withheld.
 GATES = {
     "same_study": "the arms come from different studies, so study and diagnosis cannot be separated",
     "same_material": "the arms are different materials, so cell content and diagnosis cannot be separated",
-    "composition": "does not pass FDR after allowing for estimated cell composition",
+    "composition": "does not pass FDR after allowing for estimated cell composition, or that could not be done",
     "one_woman": "p is not below 0.05 when one particular woman is left out",
     "contamination": "does not pass FDR after allowing for blood or a recorded contaminant",
-    "contaminant_unmeasured": "one group is known to hold a contaminant that nobody has measured in the other, so it could not be "
+    "contaminant_unmeasured": "blood, or a contaminant known to be in one group, was not measured in both, so it could not be "
                               "allowed for",
 }
 _SHOWN = ("log2FC", "ci_low", "ci_high", "p", "fdr")
@@ -69,8 +69,8 @@ class Settings:
     min_cpm: float = 1.0
     min_pairs: int = 3
     min_control_libraries: int = 3
-    """Across studies, a gene needs ``min_cpm`` in this many control libraries. It is lenient on
-    purpose: a noisy control number has a wide interval, but a missing one hides the gene."""
+    """A gene needs ``min_cpm`` in this many of the control libraries compared, or its lipedema value is withheld. It is
+    lenient on purpose: a noisy control number has a wide interval, but a missing one hides the gene."""
     max_relabellings: int = 10_000
     """Every relabelling is tried when there are no more than this many; otherwise this many random ones."""
 
@@ -158,7 +158,8 @@ class DepotContrast:
             return GeneResult(symbol, g, self.name, "untestable", self.untestable.loc[g].to_dict())
         case = self.summary["lipedema"]["dataset"]
         if g in self._counted:
-            why = f"Too little of it was found in the lipedema samples of {case} to compare (the filter is in docs/METHODS.md)."
+            which = "samples" if self.summary["design"] == "one study" else "lipedema samples"
+            why = f"Too little of it was found in the {which} of {case} to compare (the filter is in docs/METHODS.md)."
             fix = "Deeper sequencing, or a dataset in which it is expressed. It may simply not be active in this tissue."
         else:
             why = f"The count table of {case} does not list this gene, so nothing is known about it there."
@@ -249,6 +250,9 @@ def run(case: str | os.PathLike | Cohort, control: str | os.PathLike | Cohort | 
                                    len(case_pairs), settings.min_cpm)
         level_ctrl = stats.log_cpm(control.counts[control.samples.index[control.samples["arm"] == "control"]],
                                    settings.min_control_libraries, settings.min_cpm)
+    # A gene needs a control reading of its own. Lipedema libraries, or women left out of the comparison, cannot supply it.
+    found = (level_ctrl[ctrl_leg + ctrl_abd] > np.log2(settings.min_cpm + 1)).sum(axis=1)
+    level_ctrl = level_ctrl[found >= settings.min_control_libraries]
     shared = level_case.index.intersection(level_ctrl.index)
     d_case = level_case.loc[shared, case_leg].to_numpy() - level_case.loc[shared, case_abd].to_numpy()
     d_ctrl = level_ctrl.loc[shared, ctrl_leg].to_numpy() - level_ctrl.loc[shared, ctrl_abd].to_numpy()
@@ -260,7 +264,8 @@ def run(case: str | os.PathLike | Cohort, control: str | os.PathLike | Cohort | 
     result_case, result_ctrl = stats.one_arm(d_case), stats.one_arm(d_ctrl)
     _put(table, "lipedema", result_case)
     _put(table, "control", result_ctrl)
-    _put(table, "difference", stats.two_arms(d, is_case))
+    result_difference = stats.two_arms(d, is_case)
+    _put(table, "difference", result_difference)
 
     # Composition: only tissue is a mixture, so only tissue arms can be corrected.
     tissue = [c.dataset.material == "whole_tissue" for c in (case, control)]
@@ -287,14 +292,14 @@ def run(case: str | os.PathLike | Cohort, control: str | os.PathLike | Cohort | 
     table["worst_leave_one_out_p"] = (stats.worst_leave_one_out_p(d, is_case)
                                       if min(len(case_pairs), len(ctrl_pairs)) > 2 else np.nan)
 
-    nuisance = _nuisance_shifts(case, control, (case_leg, case_abd), (ctrl_leg, ctrl_abd))
+    nuisance, unmeasured = _nuisance_shifts(case, control, (case_leg, case_abd), (ctrl_leg, ctrl_abd))
     worst = np.zeros(len(table))
     for values in nuisance.values():
         worst = np.maximum(worst, stats.fdr(stats.two_arms(d, is_case, values[:, None])["p"]))
     table["worst_contaminant_adjusted_fdr"] = worst if nuisance else np.nan
 
-    one_sided = set(case.dataset.covariates) ^ set(control.dataset.covariates)
-    _judge(table, same_study, case.dataset.material == control.dataset.material, settings, bool(one_sided))
+    unmeasured |= set(case.dataset.covariates) ^ set(control.dataset.covariates)
+    _judge(table, same_study, case.dataset.material == control.dataset.material, settings, bool(unmeasured))
 
     only_case = level_case.index.difference(level_ctrl.index)
     untestable = pd.DataFrame({
@@ -311,7 +316,8 @@ def run(case: str | os.PathLike | Cohort, control: str | os.PathLike | Cohort | 
     libraries = pd.concat([qc.library_checks(case, "lipedema"), qc.library_checks(control, "control")])
     half_width = float((table["difference_ci_high"] - table["difference_ci_low"]).median() / 2)
     done = [*checks.of_arm(case, "lipedema"), *checks.of_arm(control, "control"),
-            *checks.of_pair(case, control, half_width, len(untestable), len(table))]
+            *checks.of_pair(case, control, half_width, float(result_difference["df"].iloc[0]),
+                             len(untestable), len(table))]
     name = (f"{case.dataset.id} lipedema v control" if same_study
             else f"{case.dataset.id} lipedema v {control.dataset.id} control")
     if exclude:
@@ -331,8 +337,9 @@ def _without(cohort: Cohort, subjects: tuple[str, ...]) -> Cohort:
     return Cohort(replace(cohort.dataset, samples=keep), cohort.counts[keep.index])
 
 
-def _nuisance_shifts(case: Cohort, control: Cohort, case_libs, ctrl_libs) -> dict[str, np.ndarray]:
-    """Leg-minus-abdomen shift in blood, and in each contaminant both sample sheets record."""
+def _nuisance_shifts(case: Cohort, control: Cohort, case_libs, ctrl_libs) -> tuple[dict[str, np.ndarray], set[str]]:
+    """Leg-minus-abdomen shift in blood and in each contaminant both sample sheets record, and the names of any that
+    could not be measured in every library compared."""
     def shift(a: pd.Series, b: pd.Series) -> np.ndarray:
         return np.concatenate([a[case_libs[0]].to_numpy() - a[case_libs[1]].to_numpy(),
                                b[ctrl_libs[0]].to_numpy() - b[ctrl_libs[1]].to_numpy()])
@@ -340,7 +347,8 @@ def _nuisance_shifts(case: Cohort, control: Cohort, case_libs, ctrl_libs) -> dic
     for name in case.dataset.covariates:
         if name in control.dataset.covariates:
             out[name] = shift(*(np.log2(c.samples[name].astype(float) + 1) for c in (case, control)))
-    return {k: v for k, v in out.items() if np.ptp(v) > 0}
+    missing = {k for k, v in out.items() if np.isnan(v).any()}
+    return {k: v for k, v in out.items() if k not in missing and np.ptp(v) > 0}, missing
 
 
 def _judge(table: pd.DataFrame, same_study: bool, same_material: bool, settings: Settings,
@@ -352,7 +360,8 @@ def _judge(table: pd.DataFrame, same_study: bool, same_material: bool, settings:
         "same_material": not same_material,
         "composition": ~(table["difference_adjusted_fdr"] < settings.fdr),   # NaN counts as failed
         "one_woman": ~(table["worst_leave_one_out_p"] < settings.p),
-        "contamination": ~(table["worst_contaminant_adjusted_fdr"] < settings.fdr),
+        # NaN means nothing was there to allow for, or nothing was measured; the next gate tells those apart.
+        "contamination": table["worst_contaminant_adjusted_fdr"] >= settings.fdr,
         "contaminant_unmeasured": contaminant_unmeasured,
     }, index=table.index)[list(GATES)]
     present = table["lipedema_p"] < settings.p
@@ -363,7 +372,9 @@ def _judge(table: pd.DataFrame, same_study: bool, same_material: bool, settings:
     names = np.array(list(GATES))
     table["failed_gates"] = [";".join(names[row]) if hit else ""
                              for row, hit in zip(failed.to_numpy(), differs & failed.any(axis=1), strict=True)]
-    explained = (table["verdict"] == "differs_but_gated") & failed[list(_EXPLAINED)].any(axis=1) & same_material
+    reasons = failed[list(_EXPLAINED)].copy()
+    reasons["composition"] &= table["difference_adjusted_fdr"].notna()      # "could not be done" explains nothing
+    explained = (table["verdict"] == "differs_but_gated") & reasons.any(axis=1) & same_material
     table["answer"] = table["verdict"].map(_ANSWER).fillna("undecided").mask(explained, "not_supported")
     hint = (table["answer"] == "not_supported") & ~differs & (table["difference_p"] < settings.p)
     table["answer"] = table["answer"].mask(hint, "undecided")       # not significant after correction is not the same as equal

@@ -67,6 +67,11 @@ One pair, UA0469, failed the label check by a hair (HOXC10 −0.04). The case-co
 tests (T1, T2, T4, T5, T6) were repeated without it and no verdict changed. Doing so did bring 21 genes to FDR < 0.10, **and
 those genes are what exposed the contamination in §3.**
 
+Of the 19,487 genes tested on this page, 834 were barely found in the control women (above 1 count per million in fewer
+than 3 of their 12 samples). The [control-contrast package](../tools/control-contrast/) withholds those, and the answer is the same: 253 genes at p < 0.01 against 156 expected,
+p = 0.16, and none at FDR < 0.05
+([report](../data-processed/control-contrast/PRJNA940039_v_PRJNA940039/report.md)).
+
 ### Eight more control women, added later
 
 *Post hoc, 1 January 2027.* A second whole-tissue control set turned up after this page was written:

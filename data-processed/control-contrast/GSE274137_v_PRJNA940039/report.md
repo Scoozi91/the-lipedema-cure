@@ -3,7 +3,7 @@
 - **Lipedema arm:** GSE274137, 9 women, whole adipose tissue, femoral v abdomen
 - **Control arm:** PRJNA940039, 6 women, whole adipose tissue, thigh v abdomen; recorded as controls in a lipedema study
 - **Design:** two studies
-- **Genes:** 14,297 tested in both arms, 751 that could not be checked, named with no value given
+- **Genes:** 14,275 tested in both arms, 773 that could not be checked, named with no value given
 - **Checks:** INCOMPLETE: 10 checks fine, 5 found a problem, 5 could not be done
 
 ## Is the question answered?
@@ -11,9 +11,9 @@
 | Answer | Genes | Meaning |
 |---|---|---|
 | **supported** | 0 | Checked, and the data support a difference between women with and without lipedema. It still needs repeating. |
-| **not supported** | 10,067 | Checked, and the data do not support one. Small differences are not excluded. |
-| **undecided** | 4,230 | Checked, but these data cannot settle it. |
-| **not checked** | 751 | Could not be checked. |
+| **not supported** | 10,049 | Checked, and the data do not support one. Small differences are not excluded. |
+| **undecided** | 4,226 | Checked, but these data cannot settle it. |
+| **not checked** | 773 | Could not be checked. |
 
 ## Problems found
 
@@ -23,7 +23,7 @@
 | Both sites sampled (PRJNA940039, control women) | 1 of 7 women have only one site and are left out: UA0627. | Nothing can replace the missing sample. Ask the authors whether it exists. |
 | Both groups from one study | Lipedema women are from GSE274137 and controls from PRJNA940039. A difference between them could come from the laboratory, the method or the recruitment as easily as from lipedema, so no gene can be called a candidate. | Use a dataset that holds both groups, or sequence control women alongside the lipedema group. |
 | Same sampling site on the leg | Recorded as femoral in lipedema and thigh in controls. Genes differ from one part of the leg to another. | Use controls sampled at the same site, or ask the authors whether the two descriptions mean the same place. |
-| Enough women | With 9 and 6 women, a search of every gene would usually miss any difference smaller than about 1.7-fold. Finding nothing does not show that nothing is there. | Roughly 13 women in each group would be needed to find a 1.5-fold difference, if they vary as much as these do. |
+| Enough women | With 9 and 6 women, a search of every gene would usually miss any difference smaller than about 1.9-fold. Finding nothing does not show that nothing is there. | Roughly 18 women in each group would be needed to find a 1.5-fold difference, if they vary as much as these do. |
 
 ## What could not be checked
 
@@ -33,16 +33,16 @@
 | Groups matched on BMI | BMI is missing. GSE274137 (lipedema): recorded for 0 of 9 women; PRJNA940039 (control): recorded for 0 of 6 women. | Ask the authors for it and add a column named bmi to the sample sheet. |
 | Blood in the samples | Blood content can be measured, but between two studies a difference cannot be told from a difference in laboratory method. | Use a dataset that holds both groups. |
 | Other contaminants | PRJNA940039 is known to contain mouse_pairs_per_500k, and nobody has measured it in GSE274137. Genes of the contaminant will look different between the groups. | Measure it in GSE274137 too, or filter it from the raw reads of both. |
-| Every gene has a control value | 751 of 15,048 genes cannot be measured in the controls. They are named in untestable.csv, each with its reason, and their lipedema value is withheld. | Look these genes up against another control dataset; for some it is the material that lacks them. |
+| Every gene has a control value | 773 of 15,048 genes cannot be measured in the controls. They are named in untestable.csv, each with its reason, and their lipedema value is withheld. | Look these genes up against another control dataset; for some it is the material that lacks them. |
 
 ## Checked and fine
 
 - Both sites sampled (GSE274137, lipedema women): All 9 women have a leg and an abdominal sample.
 - Leg and abdomen labels (GSE274137, lipedema women): Position-marking genes agree with the labels of every woman.
-- Samples are from women (GSE274137, lipedema women): No sample expresses male genes.
+- Samples are from women (GSE274137, lipedema women): Every sample expresses the female gene XIST, and none expresses male genes.
 - Leg and abdomen labels (PRJNA940039, control women): Position-marking genes agree with the labels of every woman.
 - Sequencing depth (PRJNA940039, control women): No library is below half its group's median.
-- Samples are from women (PRJNA940039, control women): No sample expresses male genes.
+- Samples are from women (PRJNA940039, control women): Every sample expresses the female gene XIST, and none expresses male genes.
 - Controls examined for lipedema (PRJNA940039): The source records them as controls in a lipedema study.
 - Control women present: 6 control women from PRJNA940039 are compared with 9 women with lipedema.
 - Same kind of material: Both are whole adipose tissue.
@@ -52,7 +52,7 @@
 
 | Genes at FDR < 0.05 | Count |
 |---|---|
-| Leg-abdomen difference, lipedema | 1292 |
+| Leg-abdomen difference, lipedema | 1290 |
 | Leg-abdomen difference, control | 89 |
 | Difference between the two | 14 |
 | The same, composition-adjusted | 267 |
@@ -62,11 +62,11 @@
 | `candidate` | 0 | The lipedema and control differences differ, and the gene passed every gate. A lead to replicate, not a finding. |
 | `differs_but_gated` | 14 | The two differences differ statistically, but at least one gate failed. See failed_gates. |
 | `in_controls_too` | 852 | Women in the control arm show a leg-versus-abdomen difference in the same direction (p < 0.05). |
-| `not_established` | 2,779 | Present in the lipedema arm and not significant in controls, but the difference between the two does not pass correction for the number of genes tested. This does not establish a lipedema effect. |
-| `no_difference_detected` | 10,652 | No leg-versus-abdomen difference was detected in the lipedema arm. |
-| `untestable` | 751 | Not measurable in the control arm. The lipedema value is withheld. |
+| `not_established` | 2,775 | Present in the lipedema arm and not significant in controls, but the difference between the two does not pass correction for the number of genes tested. This does not establish a lipedema effect. |
+| `no_difference_detected` | 10,634 | No leg-versus-abdomen difference was detected in the lipedema arm. |
+| `untestable` | 773 | Not measurable in the control arm. The lipedema value is withheld. |
 
-Over the 1,292 genes that differ between leg and abdomen in lipedema, the control arm gives r = 0.723, and 78.9% point the same way.
+Over the 1,290 genes that differ between leg and abdomen in lipedema, the control arm gives r = 0.724, and 78.9% point the same way.
 
 The 95% interval around a gene's difference has a median half-width of 0.32 log2. Effects smaller than that are not excluded.
 
@@ -98,10 +98,10 @@ The 95% interval around a gene's difference has a median half-width of 0.32 log2
 
 - `same_study`: the arms come from different studies, so study and diagnosis cannot be separated
 - `same_material`: the arms are different materials, so cell content and diagnosis cannot be separated
-- `composition`: does not pass FDR after allowing for estimated cell composition
+- `composition`: does not pass FDR after allowing for estimated cell composition, or that could not be done
 - `one_woman`: p is not below 0.05 when one particular woman is left out
 - `contamination`: does not pass FDR after allowing for blood or a recorded contaminant
-- `contaminant_unmeasured`: one group is known to hold a contaminant that nobody has measured in the other, so it could not be allowed for
+- `contaminant_unmeasured`: blood, or a contaminant known to be in one group, was not measured in both, so it could not be allowed for
 
 ## What to know about these data
 

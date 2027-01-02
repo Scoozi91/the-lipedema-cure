@@ -16,7 +16,7 @@ from dataclasses import asdict, dataclass
 import numpy as np
 import pandas as pd
 
-from . import genes, qc
+from . import genes, qc, stats
 from .datasets import MATERIALS, Cohort
 
 STATES = {"ok": "Checked, fine", "problem": "Checked, problem found", "not_checked": "Could not be checked"}
@@ -102,9 +102,12 @@ def of_arm(cohort: Cohort, arm: str) -> list[Check]:
                          "Use a count table that includes every annotated gene."))
     elif len(male := libraries.loc[libraries["warnings"].str.contains("male genes"), "subject"]):
         out.append(Check(name, "problem", f"Samples from {', '.join(sorted(set(male)))} express male genes.",
-                         "Ask the authors whether samples were swapped, and run again with --exclude."))
+                         "Ask the authors whether samples were swapped or mixed, and run again with --exclude."))
+    elif len(neither := libraries.loc[~(libraries["XIST_cpm"] >= qc.XIST_PRESENT), "subject"]):
+        out.append(Check(name, "not_checked", f"Samples from {', '.join(sorted(set(neither)))} show neither the female gene XIST nor "
+                         "the male gene RPS4Y1.", "Ask the authors to confirm the sex of these samples, or whether the genes were removed."))
     else:
-        out.append(Check(name, "ok", "No sample expresses male genes."))
+        out.append(Check(name, "ok", "Every sample expresses the female gene XIST, and none expresses male genes."))
 
     if arm == "control":
         name = f"Controls examined for lipedema ({data.id})"
@@ -116,8 +119,9 @@ def of_arm(cohort: Cohort, arm: str) -> list[Check]:
     return out
 
 
-def of_pair(case: Cohort, control: Cohort, half_width: float, untestable: int, tested: int) -> list[Check]:
-    """The checks that need both arms. ``half_width`` is the median 95% half-width of a gene's difference."""
+def of_pair(case: Cohort, control: Cohort, half_width: float, df: float, untestable: int, tested: int) -> list[Check]:
+    """The checks that need both arms. ``half_width`` is the median 95% half-width of a gene's difference, on
+    ``df`` degrees of freedom."""
     a, b = case.dataset, control.dataset
     same_study = a.id == b.id
     out = [Check("Control women present", "ok", f"{len(b.pairs('control'))} control women from {b.id} are compared with "
@@ -140,7 +144,7 @@ def of_pair(case: Cohort, control: Cohort, half_width: float, untestable: int, t
     for column, (limit, unit) in MATCHED.items():
         out.append(_matched(case, control, column, limit, unit))
 
-    finds = half_width * 2.4        # from a 95% half-width to what is found 80% of the time at p < 0.0001
+    finds = stats.detectable(half_width, df)        # 80% of the time, at p < 0.0001
     n = [len(a.pairs("lipedema")), len(b.pairs("control"))]
     need = int(np.ceil(2 / ((1 / n[0] + 1 / n[1]) * (WORTH_FINDING / finds) ** 2)))
     add("Enough women", finds <= WORTH_FINDING, f"For a typical gene, a search of every gene would usually find a {2 ** finds:.1f}-fold difference.",
@@ -192,8 +196,14 @@ def _contamination(case: Cohort, control: Cohort, same_study: bool) -> list[Chec
         out, found = [], qc.arm_imbalance(case, control)
         for measure, rows in found.groupby("measure", sort=False):
             bad = rows[rows["p"] < 0.05]
-            name = "Blood in the samples" if measure.startswith("blood") else f"Recorded contaminant: {measure}"
-            if len(bad):
+            is_blood = measure.startswith("blood")
+            name = "Blood in the samples" if is_blood else f"Recorded contaminant: {measure}"
+            if rows["log2_ratio_lipedema_to_control"].isna().any():
+                out.append(Check(name, "not_checked", "The haemoglobin genes are missing from the count table, or have no reads in any "
+                                 "sample, so blood content is unknown." if is_blood else "It is not recorded for every sample.",
+                                 "Use a count table that still includes HBB, HBA1 and HBA2." if is_blood else
+                                 f"Measure it in every sample and complete the {measure} column of the sample sheet."))
+            elif len(bad):
                 text = "; ".join(f"{2 ** abs(r.log2_ratio_lipedema_to_control):.1f} times as much in the "
                                  f"{'lipedema' if r.log2_ratio_lipedema_to_control > 0 else 'control'} {r.depot} samples "
                                  f"(p = {r.p:.2g})" for r in bad.itertuples())

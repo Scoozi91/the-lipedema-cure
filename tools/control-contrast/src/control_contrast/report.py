@@ -86,7 +86,7 @@ def markdown(result: DepotContrast) -> str:
                        ("difference_adjusted", "The same, composition-adjusted")):
         value = s["genes_fdr"][key]
         if key == "difference_adjusted" and result.table["difference_adjusted_p"].isna().all():
-            value = "not possible: the arms are different materials"
+            value = "not possible: it needs whole tissue in both groups"
         lines.append(f"| {label} | {value} |")
     lines += ["", "| Verdict | Genes | Meaning |", "|---|---|---|"]
     lines += [f"| `{v}` | {n:,} | {VERDICTS[v]} |" for v, n in s["verdicts"].items()]

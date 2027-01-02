@@ -11,7 +11,7 @@ import math
 
 import numpy as np
 import pandas as pd
-from scipy import special, stats
+from scipy import optimize, special, stats
 
 
 def cpm(counts: pd.DataFrame) -> pd.DataFrame:
@@ -80,7 +80,7 @@ def variance_prior(s2: np.ndarray, df: int) -> tuple[float, float]:
 def moderated_t(y: np.ndarray, design: np.ndarray, coefficient: int = 0) -> pd.DataFrame:
     """Empirical-Bayes t-test of one coefficient, for every row of ``y`` (genes x samples).
 
-    Returns ``log2FC``, its 95% interval, ``t`` and two-sided ``p``.
+    Returns ``log2FC``, its 95% interval, ``t``, two-sided ``p`` and the degrees of freedom.
     """
     n, k = design.shape
     if n - k < 1:
@@ -97,7 +97,7 @@ def moderated_t(y: np.ndarray, design: np.ndarray, coefficient: int = 0) -> pd.D
     t = b / se
     half = stats.t.isf(0.025, df_total) * se
     return pd.DataFrame({"log2FC": b, "ci_low": b - half, "ci_high": b + half,
-                         "t": t, "p": 2 * stats.t.sf(np.abs(t), df_total)})
+                         "t": t, "p": 2 * stats.t.sf(np.abs(t), df_total), "df": df_total})
 
 
 def one_arm(d: np.ndarray, covariates: np.ndarray | None = None) -> pd.DataFrame:
@@ -118,6 +118,14 @@ def worst_leave_one_out_p(d: np.ndarray, is_case: np.ndarray) -> np.ndarray:
     """The largest p each gene gives when any one woman is removed."""
     return np.max([two_arms(np.delete(d, i, axis=1), np.delete(is_case, i))["p"].to_numpy()
                    for i in range(len(is_case))], axis=0)
+
+
+def detectable(half_width: float, df: float, alpha: float = 1e-4, power: float = 0.8) -> float:
+    """The difference found with this ``power`` at p < ``alpha``, given the half-width of its 95% interval."""
+    df = min(df, 1000.0)
+    cut = stats.t.isf(alpha / 2, df)
+    size = optimize.brentq(lambda ncp: stats.nct.sf(cut, df, ncp) - power, 0, 10 * cut)
+    return float(half_width * size / stats.t.isf(0.025, df))
 
 
 def fdr(p) -> np.ndarray:

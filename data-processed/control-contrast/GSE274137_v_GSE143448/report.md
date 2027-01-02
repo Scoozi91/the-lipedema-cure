@@ -24,7 +24,7 @@
 | Both groups from one study | Lipedema women are from GSE274137 and controls from GSE143448. A difference between them could come from the laboratory, the method or the recruitment as easily as from lipedema, so no gene can be called a candidate. | Use a dataset that holds both groups, or sequence control women alongside the lipedema group. |
 | Same kind of material | Lipedema is whole adipose tissue; the controls are isolated fat cells. Genes of cell types that only one of them contains will look different for that reason alone. | Use controls made from the same material. |
 | Same sampling site on the leg | Recorded as femoral in lipedema and gluteofemoral in controls. Genes differ from one part of the leg to another. | Use controls sampled at the same site, or ask the authors whether the two descriptions mean the same place. |
-| Enough women | With 9 and 10 women, a search of every gene would usually miss any difference smaller than about 1.5-fold. Finding nothing does not show that nothing is there. | Roughly 10 women in each group would be needed to find a 1.5-fold difference, if they vary as much as these do. |
+| Enough women | With 9 and 10 women, a search of every gene would usually miss any difference smaller than about 1.6-fold. Finding nothing does not show that nothing is there. | Roughly 13 women in each group would be needed to find a 1.5-fold difference, if they vary as much as these do. |
 
 ## What could not be checked
 
@@ -42,10 +42,10 @@
 
 - Both sites sampled (GSE274137, lipedema women): All 9 women have a leg and an abdominal sample.
 - Leg and abdomen labels (GSE274137, lipedema women): Position-marking genes agree with the labels of every woman.
-- Samples are from women (GSE274137, lipedema women): No sample expresses male genes.
+- Samples are from women (GSE274137, lipedema women): Every sample expresses the female gene XIST, and none expresses male genes.
 - Both sites sampled (GSE143448, control women): All 10 women have a leg and an abdominal sample.
 - Sequencing depth (GSE143448, control women): No library is below half its group's median.
-- Samples are from women (GSE143448, control women): No sample expresses male genes.
+- Samples are from women (GSE143448, control women): Every sample expresses the female gene XIST, and none expresses male genes.
 - Control women present: 10 control women from GSE143448 are compared with 9 women with lipedema.
 
 ## Results
@@ -55,7 +55,7 @@
 | Leg-abdomen difference, lipedema | 1298 |
 | Leg-abdomen difference, control | 938 |
 | Difference between the two | 1 |
-| The same, composition-adjusted | not possible: the arms are different materials |
+| The same, composition-adjusted | not possible: it needs whole tissue in both groups |
 
 | Verdict | Genes | Meaning |
 |---|---|---|
@@ -87,10 +87,10 @@ The 95% interval around a gene's difference has a median half-width of 0.25 log2
 
 - `same_study`: the arms come from different studies, so study and diagnosis cannot be separated
 - `same_material`: the arms are different materials, so cell content and diagnosis cannot be separated
-- `composition`: does not pass FDR after allowing for estimated cell composition
+- `composition`: does not pass FDR after allowing for estimated cell composition, or that could not be done
 - `one_woman`: p is not below 0.05 when one particular woman is left out
 - `contamination`: does not pass FDR after allowing for blood or a recorded contaminant
-- `contaminant_unmeasured`: one group is known to hold a contaminant that nobody has measured in the other, so it could not be allowed for
+- `contaminant_unmeasured`: blood, or a contaminant known to be in one group, was not measured in both, so it could not be allowed for
 
 ## What to know about these data
 

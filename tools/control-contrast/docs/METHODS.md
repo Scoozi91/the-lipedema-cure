@@ -27,14 +27,19 @@ fat are different tissues in everyone.
    - *Labels.* In everyone, leg fat has less HOXA5 and more HOXC10 than abdominal fat. If that fails in more than half of
      an arm's women, the run stops. If it fails in fewer, those women are named in a warning and kept.
    - *Depth.* A library with under half its cohort's median count is named in a warning.
-   - *Sex.* A library expressing male genes is named.
+   - *Sex.* A library with RPS4Y1 above 5 CPM is named as expressing male genes. One with neither RPS4Y1 nor XIST (above 1 CPM)
+     cannot be checked.
    - *Contamination.* Blood (haemoglobin genes), and any contaminant recorded in the sample sheet, is compared between the
-     arms when they come from one study.
+     arms when they come from one study. If the haemoglobin genes are missing from the table or have no reads at all, blood
+     is unknown, not zero.
 5. **Normalise** (`stats.log_cpm`). TMM library-size factors, then log2(CPM + 1). Arms from one study are normalised
    together. Arms from different studies are normalised apart, and only their within-woman differences meet.
-6. **Filter genes.** One study: above 1 CPM in at least as many libraries as the smaller arm has women. Two studies: above
-   1 CPM in at least as many lipedema libraries as there are lipedema women, and in at least 3 control libraries. A gene
-   that passes in the lipedema arm only is `untestable`: it is named, and its lipedema value is withheld.
+6. **Filter genes.** First, a gene must be active at all. One study: above 1 CPM in at least as many libraries as the smaller
+   arm has women. Two studies: above 1 CPM in at least as many lipedema libraries as there are lipedema women. Then the
+   controls must supply a reading of their own: above 1 CPM in at least 3 of the control libraries being compared. A gene that
+   passes the first step only is `untestable`: it is named, and its lipedema value is withheld. That includes any gene that is
+   silent in control women and active in lipedema, so `untestable.csv` is worth reading. The reverse, a gene active in controls
+   and silent in lipedema, is tested when both arms come from one study.
 7. **Test** (`stats.moderated_t`). Each woman contributes one number per gene, her leg minus her abdomen. The three
    quantities above are tested with limma's moderated t-test. False discovery rate by Benjamini-Hochberg over the genes
    tested.
@@ -67,7 +72,7 @@ Rules are applied in this order.
 | `composition` | `difference` no longer has FDR < 0.05 once composition is allowed for, or that could not be done |
 | `one_woman` | Leaving out some one woman gives p ≥ 0.05 |
 | `contamination` | `difference` no longer has FDR < 0.05 once blood, or a recorded contaminant, is allowed for |
-| `contaminant_unmeasured` | A contaminant is recorded for one arm and was never measured in the other |
+| `contaminant_unmeasured` | A contaminant is recorded for one arm and was never measured in the other, or blood could not be measured |
 
 Each verdict belongs to one of four answers:
 
@@ -94,8 +99,8 @@ fix. They inform the reader and do not change a verdict; the gates do that. Thre
 
 - **Matched on age or BMI**: the arms' means are within 5 years, or 3 kg/m². If even one woman's value is missing, the check is
   `not_checked`.
-- **Enough women**: a search of every gene would usually find a 1.5-fold difference in a typical gene. This is
-  approximated as 2.4 times the median half-width of the 95% interval, which corresponds to 80% power at p < 0.0001. The
+- **Enough women**: a search of every gene would usually find a 1.5-fold difference in a typical gene. This taken
+  as 80% power at p < 0.0001, worked out from the median half-width of the 95% interval with the noncentral t distribution. The
   number of women suggested in the fix comes from the same approximation and is rough.
 - **Blood and recorded contaminants**: p < 0.05 between the arms, within one study.
 
@@ -118,6 +123,7 @@ fix. They inform the reader and do not change a verdict; the gates do that. Thre
 | It does not invent one | Same file: simulated cohorts with no difference, with a shift in cell mix, with a contaminant, and with one aberrant woman |
 | It refuses what it should | [`test_refusals.py`](../tests/test_refusals.py) |
 | Fine, wrong and could-not-check are never merged | [`test_checks.py`](../tests/test_checks.py) |
+| Errors found by review stay fixed | [`test_review_findings.py`](../tests/test_review_findings.py) |
 | It would have caught our own errors | [`test_past_mistakes.py`](../tests/test_past_mistakes.py) and [`test_prose.py`](../tests/test_prose.py), on the real data and the real text |
 | The published numbers come from the public data | [`test_published.py`](../tests/test_published.py), and `reproduce --check` on Linux, macOS and Windows |
 

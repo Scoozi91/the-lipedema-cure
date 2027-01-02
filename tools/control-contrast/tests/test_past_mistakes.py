@@ -126,8 +126,9 @@ def test_no_shipped_comparison_has_a_candidate():
 def test_copies_of_a_gene_counted_as_separate_genes():
     """RefSeq names copies on alternate assemblies HLA-A_1, HLA-A_2 and so on. Counting by name split one gene's
     reads over several rows, and 20,027 "genes" were tested where there are 19,487."""
-    table = run("PRJNA940039").table
-    assert len(table) == 19487
+    result = run("PRJNA940039")
+    table = result.table
+    assert len(table) + len(result.untestable) == 19487
     assert table.index.is_unique and table["symbol"].is_unique
     for symbol in ("HLA-A", "HLA-DRB1", "B2M", "PRRC2A"):
         assert sum(table["symbol"].str.fullmatch(symbol + r"(_\d+)?")) == 1, symbol

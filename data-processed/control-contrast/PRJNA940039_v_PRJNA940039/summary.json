@@ -40,47 +40,47 @@
     "min_control_libraries": 3,
     "max_relabellings": 10000
   },
-  "genes_tested": 19487,
-  "genes_untestable": 0,
+  "genes_tested": 18653,
+  "genes_untestable": 834,
   "genes_fdr": {
-    "lipedema": 928,
-    "control": 56,
+    "lipedema": 859,
+    "control": 58,
     "difference": 0,
-    "difference_adjusted": 26
+    "difference_adjusted": 20
   },
   "answers": {
     "supported": 0,
-    "not_supported": 15553,
-    "undecided": 3934,
-    "not_checked": 0
+    "not_supported": 14860,
+    "undecided": 3793,
+    "not_checked": 834
   },
   "verdicts": {
     "candidate": 0,
     "differs_but_gated": 0,
-    "in_controls_too": 1189,
-    "not_established": 3352,
-    "no_difference_detected": 14946
+    "in_controls_too": 1174,
+    "not_established": 3241,
+    "no_difference_detected": 14238
   },
   "agreement_over_lipedema_significant_genes": {
-    "genes": 928,
-    "r": 0.8265062587447995,
-    "same_direction": 0.9331896551724138
+    "genes": 859,
+    "r": 0.8347696049131262,
+    "same_direction": 0.9336437718277066
   },
-  "median_half_width_of_difference_ci": 0.4640952912652918,
+  "median_half_width_of_difference_ci": 0.45360846503985974,
   "label_failures": [
     "UA0469"
   ],
   "whole_transcriptome_test": {
-    "genes_p01": 288,
-    "null_median": 166.0,
-    "p": 0.12307692307692308,
+    "genes_p01": 253,
+    "null_median": 156.0,
+    "p": 0.15784215784215785,
     "relabellings": 5005,
     "exhaustive": true
   },
   "checks": {
-    "ok": 12,
+    "ok": 11,
     "problem": 6,
-    "not_checked": 2
+    "not_checked": 3
   },
   "complete": false
 }

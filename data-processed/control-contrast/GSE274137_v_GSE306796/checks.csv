@@ -2,11 +2,11 @@ check,state,why,fix
 "Both sites sampled (GSE274137, lipedema women)",ok,All 9 women have a leg and an abdominal sample.,
 "Leg and abdomen labels (GSE274137, lipedema women)",ok,Position-marking genes agree with the labels of every woman.,
 "Sequencing depth (GSE274137, lipedema women)",problem,"2 libraries have under half the usual number of reads, from LIP-11, LIP-12.","Run again without these women using --exclude, or ask the authors for deeper sequencing."
-"Samples are from women (GSE274137, lipedema women)",ok,No sample expresses male genes.,
+"Samples are from women (GSE274137, lipedema women)",ok,"Every sample expresses the female gene XIST, and none expresses male genes.",
 "Both sites sampled (GSE306796, control women)",ok,All 8 women have a leg and an abdominal sample.,
 "Leg and abdomen labels (GSE306796, control women)",ok,Position-marking genes agree with the labels of every woman.,
 "Sequencing depth (GSE306796, control women)",ok,No library is below half its group's median.,
-"Samples are from women (GSE306796, control women)",ok,No sample expresses male genes.,
+"Samples are from women (GSE306796, control women)",ok,"Every sample expresses the female gene XIST, and none expresses male genes.",
 Controls examined for lipedema (GSE306796),not_checked,"The public record does not say whether anyone looked. Lipedema is often undiagnosed, and a woman who has it among the controls would hide real differences.","Ask the authors whether participants were examined. If they were, set control_basis to ""diagnosis""."
 Control women present,ok,8 control women from GSE306796 are compared with 9 women with lipedema.,
 Both groups from one study,problem,"Lipedema women are from GSE274137 and controls from GSE306796. A difference between them could come from the laboratory, the method or the recruitment as easily as from lipedema, so no gene can be called a candidate.","Use a dataset that holds both groups, or sequence control women alongside the lipedema group."
@@ -14,7 +14,7 @@ Same kind of material,ok,Both are whole adipose tissue.,
 Same sampling site on the leg,problem,Recorded as femoral in lipedema and anterior thigh in controls. Genes differ from one part of the leg to another.,"Use controls sampled at the same site, or ask the authors whether the two descriptions mean the same place."
 Groups matched on age,not_checked,Age is missing. GSE274137 (lipedema): recorded for 0 of 9 women.,Ask the authors for it and add a column named age to the sample sheet.
 Groups matched on BMI,not_checked,BMI is missing. GSE274137 (lipedema): recorded for 0 of 9 women.,Ask the authors for it and add a column named bmi to the sample sheet.
-Enough women,ok,"For a typical gene, a search of every gene would usually find a 1.5-fold difference.",
+Enough women,problem,"With 9 and 8 women, a search of every gene would usually miss any difference smaller than about 1.6-fold. Finding nothing does not show that nothing is there.","Roughly 11 women in each group would be needed to find a 1.5-fold difference, if they vary as much as these do."
 Blood in the samples,not_checked,"Blood content can be measured, but between two studies a difference cannot be told from a difference in laboratory method.",Use a dataset that holds both groups.
 Other contaminants,not_checked,No measurement of RNA from other species or tissues is recorded for both groups. One public lipedema dataset turned out to contain mouse RNA.,Scan the raw reads for other species and add the amounts as a column named in covariates.
 Cell composition allowed for,ok,"Estimated in both groups, and the comparison is repeated allowing for it. The shares are estimates, not cell counts.",

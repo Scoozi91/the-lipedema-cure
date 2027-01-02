@@ -62,8 +62,8 @@
   "median_half_width_of_difference_ci": 0.22662952720538848,
   "label_failures": [],
   "checks": {
-    "ok": 11,
-    "problem": 3,
+    "ok": 10,
+    "problem": 4,
     "not_checked": 6
   },
   "complete": false

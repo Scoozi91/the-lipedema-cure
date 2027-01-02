@@ -37,10 +37,10 @@ uv run --project tools/control-contrast --locked --no-dev control-contrast repro
 
 | Lipedema arm | Control arm | Women | Genes tested | Agreement with controls, r | Same direction | Genes whose difference passes FDR | Candidates | Checks: fine / problem / could not be done |
 |---|---|---|---|---|---|---|---|---|
-| PRJNA940039 | PRJNA940039 (whole adipose tissue) | 9 v 6 | 19,487 | 0.83 | 93% | 0 | 0 | 12 / 6 / 2 |
+| PRJNA940039 | PRJNA940039 (whole adipose tissue) | 9 v 6 | 18,653 | 0.83 | 93% | 0 | 0 | 11 / 6 / 3 |
 | PRJNA940039 | GSE306796 (whole adipose tissue) | 9 v 8 | 14,244 | 0.74 | 88% | 50 | 0 | 9 / 5 / 6 |
-| GSE274137 | GSE306796 (whole adipose tissue) | 9 v 8 | 14,021 | 0.83 | 92% | 4 | 0 | 11 / 3 / 6 |
-| GSE274137 | PRJNA940039 (whole adipose tissue) | 9 v 6 | 14,297 | 0.72 | 79% | 14 | 0 | 10 / 5 / 5 |
+| GSE274137 | GSE306796 (whole adipose tissue) | 9 v 8 | 14,021 | 0.83 | 92% | 4 | 0 | 10 / 4 / 6 |
+| GSE274137 | PRJNA940039 (whole adipose tissue) | 9 v 6 | 14,275 | 0.72 | 79% | 14 | 0 | 10 / 5 / 5 |
 | GSE274137 | GSE143448 (isolated fat cells) | 9 v 10 | 14,203 | 0.87 | 95% | 1 | 0 | 7 / 6 / 7 |
 | GSE274137 | GSE193812 (cultured adipose stem cells) | 9 v 4 | 14,002 | 0.90 | 95% | 0 | 0 | 6 / 7 / 7 |
 
@@ -158,12 +158,14 @@ recomputed, and a claim in text that has no control value.
 In particular:
 
 - **It cannot show that lipedema has no effect.** The one single-study comparison has 9 women with lipedema and 6 without.
-  The 95% interval for a typical gene reaches about 0.46 log2 either side of the estimate, and a search of every gene would
-  usually miss a difference smaller than about 2.2-fold.
+  The 95% interval for a typical gene reaches about 0.45 log2 either side of the estimate, and a search of every gene would
+  usually miss a difference smaller than about 2.5-fold.
   "No candidate" means none was detected.
 - **It cannot know whether the control women were free of lipedema.** Only PRJNA940039 records its controls as controls in a
   lipedema study. The records of GSE306796, GSE143448 and GSE193812 do not say that anyone looked. Lipedema often goes
   undiagnosed, and an undiagnosed woman among the controls would hide real differences.
+- **It cannot judge a gene that is active only in lipedema.** A gene barely found in the control women has no control number, so it
+  is withheld, even if the reason is that lipedema switched it on. Such genes are listed in `untestable.csv`.
 - **It cannot tell cause from consequence**, or say anything about protein, pain, swelling or treatment. It reads RNA.
 - **It cannot detect a wrong public record** unless the error shows in the genes it checks.
 
@@ -204,6 +206,16 @@ Each of these was made, or nearly made, in this repository, and each is now a
 | Shallow libraries nobody had noticed | Flagged in every report |
 | A gene discussed with no control value | `untestable`, with the value withheld |
 | A claim retracted at the top of a page but left standing in the middle | The `lint` command, tested on those passages |
+
+A review before release found four more, in this package itself. They are
+[tests](tests/test_review_findings.py) too:
+
+| What happened | What stops it now |
+|---|---|
+| In a single study, lipedema samples alone could carry a gene past the filter, so 834 genes were tested with almost no control reading | The control women must supply their own reading, or the gene is withheld |
+| With the blood genes missing from the table, blood was reported as fine | `Could not be checked`, and no gene can be a candidate |
+| A sample with both male and female genes passed the sex check | Any sample with male genes is named, and one with neither is `could not be checked` |
+| The smallest difference the data could show was put at 2.2-fold | It is worked out with the exact distribution: about 2.5-fold |
 
 ## Citing it
 

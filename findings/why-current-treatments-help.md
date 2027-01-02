@@ -24,8 +24,8 @@ another depot or a dish.
 | A conservative therapy has been shown to change macrophage phenotype in lipedema | **No.** Unchanged after diet-induced weight loss (n=7, PMID 39652636); never measured around any other conservative therapy |
 | Compression's benefit in lipedema rests on randomised evidence | **Partly.** Three small randomised trials, all with exercise or compression in both arms; the largest effect comes from an industry-linked device trial |
 | Manual lymphatic drainage adds to compression | **Not in lymphedema, where it has been tested properly** (PMID 42700942, 36209432, 43055979). Untested as a separable component in lipedema |
-| Whole-body vibration (vibration plates) has been studied in lipedema | **No.** Zero records in our 810-paper corpus; zero on PubMed for whole-body vibration and lipedema |
-| Localised vibration has been studied in lipedema | **Once.** One 30-patient randomised pragmatic trial, single author, effect sizes d = 1.1–3.2, never replicated (PMID 29847188). Treat the size of that effect as a warning, not a result |
+| Whole-body vibration (vibration plates) has been studied in lipedema | ~~No. Zero records.~~ **Corrected 2 January 2027: yes, in two small randomised trials**, neither with a sham or untreated group. See [whole-body-vibration](whole-body-vibration.md) |
+| Localised vibration has been studied in lipedema | ~~Once~~ **None found.** The trial we listed here (PMID 29847188) used a vibration table and is counted in the row above |
 | The hyaluronan story connects to any therapy | **There is no hyaluronan story.** PubMed returns **zero** records for lipedema and hyaluronan. Nothing to connect |
 
 New code: [`methods/conservative-coverage/`](../methods/conservative-coverage/).
@@ -254,7 +254,13 @@ hypertension it is the one intervention shown to lower skin sodium (§3.1). For 
 disease whose strongest imaging–symptom correlation is tissue sodium, this is the
 cheapest unperformed experiment in the field.
 
-### 2.5 Whole-body vibration — a popular therapy with no lipedema evidence at all
+### 2.5 Whole-body vibration — a popular therapy with very little lipedema evidence
+
+> **Corrected 2 January 2027. This section said there was no lipedema evidence at all, and that was wrong.**
+> A 2012 randomised thesis tested a vibration platform in 50 people with lipedema, and the
+> Schneider trial below used a vibration table, not a local device. The full
+> account is in **[whole-body-vibration.md](whole-body-vibration.md)**, which replaces the "In lipedema"
+> list below. The list is kept as first written.
 
 This needs saying plainly, because vibration plates are widely recommended in
 patient communities and sold for exactly this indication.
@@ -287,7 +293,7 @@ patient communities and sold for exactly this indication.
 | Reduces fat mass | Gou P et al., *Int J Obes* 2025, doi:10.1038/s41366-025-01894-3, PMID 40847071 — 20 RCTs, 585 participants | **No.** No significant effect on body mass, BMI, fat mass, fat-free mass or body-fat percentage. A 2019 meta-analysis found a 0.76 kg fat-mass difference the authors themselves called clinically insignificant (PMID 31789296) |
 | Relieves chronic musculoskeletal pain | Dong Y et al., *Arch Phys Med Rehabil* 2019, PMID 31004565 — 16 RCTs | **Modestly, and not better than conventional treatment.** SMD −0.67 medium-term, −0.31 long-term; no benefit over traditional treatment |
 | Helps fibromyalgia | Cochrane: Bidonde J et al. 2017, CD011755, PMID 28950401 (4 studies, 150 women, **very low** quality for every outcome); Chang PC et al., *Sci Rep* 2025, PMID 40998936 (7 RCTs: FIQ SMD −0.37, 6-minute walk SMD 1.65) | **Uncertain.** Cochrane could not determine superiority; the newer meta-analysis is positive and small |
-| Moves lymph | — | **No evidence.** `whole body vibration AND (lymph OR lymphatic)` returns **five** records on PubMed, none about limb lymphatics in humans (they are meningeal lymphatics in rats, decompression bubbles, and three mid-20th-century animal studies) |
+| Moves lymph | Stewart JM et al., *Am J Physiol Regul Integr Comp Physiol* 2005, PMID 15472009 — 18 women without lipedema | ~~No evidence~~ **Indirect only** (corrected 2 January 2027). Foot vibration raised the leg's swelling threshold; lymph flow was inferred, not imaged |
 | Has anti-inflammatory tissue effects | Yu JC et al., *Int J Mol Sci* 2019, PMID 31247969 — murine omental macrophage polarisation (note: this paper carries a 2026 erratum); Moreira-Marconi E et al. 2022, PMID 36429572 — 4 RCTs, mixed populations | **[L5]/[L4].** A mouse result and a four-trial review in other diseases |
 | Is an exercise mimetic | McGee-Lawrence ME et al., *Endocrinology* 2017, doi:10.1210/en.2016-1250, PMID 28323991 — db/db mice, 3 months | **In mice.** WBV matched treadmill exercise for glucose tolerance, insulin resistance, **visceral adipocyte hypertrophy** and hepatic lipid |
 | Increases limb blood flow | Sañudo B et al., *Eur J Appl Physiol* 2013, PMID 23657766 — 12-week RCT, n=40, type 2 diabetes | **Yes, modestly.** Femoral artery blood flow and velocities increased vs control |
@@ -535,9 +541,9 @@ reflects a fibre abnormality rather than a loading state.
   tissue change reported above is measured over hours to weeks and is compatible
   with fluid and electrolyte redistribution.
 - **It does not claim vibration plates help, or that they do not.** It claims
-  there is no evidence either way in lipedema beyond one unreplicated 30-patient
-  trial of *localised* vibrotherapy, and that the mechanistic case is borrowed
-  entirely from other tissues.
+  the lipedema evidence is two small, unreplicated trials without a sham
+  ([whole-body-vibration](whole-body-vibration.md), corrected 2 January 2027), and that
+  the mechanistic case is borrowed from other tissues.
 - **It does not resolve the 8% problem.** LIPLEG's conservative arm remains the
   only randomised estimate of the care most patients receive, and the therapies
   on this page are what that arm consisted of.
@@ -572,7 +578,7 @@ python3 -I methods/conservative-coverage/therapy_coverage.py
 | Kinesio taping | 2 | 0.2% |
 | Low-level laser | 1 | 0.1% |
 | Massage (named as such) | 1 | 0.1% |
-| **Whole-body vibration / vibration plate** | **0** | **0%** |
+| Whole-body vibration / vibration plate | 1 (was 0: the pattern missed "vibrotherapy") | 0.1% |
 | **Sauna / hyperthermia / cryotherapy** | **0** | **0%** |
 | **Dry brushing** | **0** | **0%** |
 | **Rebounding / trampoline** | **0** | **0%** |

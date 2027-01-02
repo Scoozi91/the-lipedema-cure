@@ -1,5 +1,5 @@
 therapy,regex,records_with_keyword_in_title,share_of_corpus_pct,example_pmids
-whole-body vibration / vibration plate,vibrat,0,0.0,
+whole-body vibration / vibration plate,vibrat|vibroth,1,0.12,29847188
 "compression (garment, bandage, pneumatic)",compress,24,2.96,12822730;18581957;22716023;25334082;27169339;29951853;31166780;32271105
 manual lymphatic drainage / decongestive therapy,lymphatic drainage|lymph drainage|decongest,12,1.48,18581957;19306662;29847188;33124947;33297826;33798399;33900827;34717741
 exercise / training / physical activity / aquatic,exercis|training|physical activity|aquatic,16,1.98,33297826;34748408;37416684;37629361;38394133;38958868;39063608;39598145

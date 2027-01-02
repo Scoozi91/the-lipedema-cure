@@ -190,12 +190,16 @@ through in place rather than deleted.
   in lipedema.** Meanwhile the only
   biopsies ever taken around a conservative therapy (weight loss by diet, 7–8 women) showed
   macrophages and most fibrosis genes unchanged. PubMed has **zero**
-  records on whole-body vibration in lipedema and **zero** on hyaluronan.
+  records on lipedema and hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
 - **Does diet help?** Lipedema legs do shrink with weight loss, about as much as other
   women's, but stay disproportionate. A low-carbohydrate diet eased pain by about one point
   out of ten more than a low-fat diet in one eight-week trial. No diet has been shown to change
   the tissue. → [findings/diet-in-lipedema.md](findings/diet-in-lipedema.md)
+- **Do vibration plates help?** Two small randomised trials in lipedema, neither with a sham or
+  untreated group. One reported less pain but no volume reduction. Nothing shows they remove
+  lipedema fat. *(Corrected 2 January 2027: we had said there were no studies.)*
+  → [findings/whole-body-vibration.md](findings/whole-body-vibration.md)
 - **Is the sodium result solid?** The case–control elevation is — three cohorts,
   regional (calf yes, forearm no, brain no), correlated with stage at ρ = 0.82.
   **The therapy effect is not yet**: the published MLD change is **2.9 mmol/L**

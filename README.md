@@ -189,12 +189,16 @@ through in place rather than deleted.
   between the field's two best-replicated tissue findings that **nobody has tested
   in lipedema.** Meanwhile **no** conservative-therapy study in lipedema has ever
   measured fibrosis, **no** study has measured macrophages, PubMed has **zero**
-  records on whole-body vibration in lipedema and **zero** on hyaluronan.
+  records on lipedema and hyaluronan.
   → [findings/why-current-treatments-help.md](findings/why-current-treatments-help.md)
 - **Do GLP-1 drugs such as semaglutide and tirzepatide help?** **Nobody knows yet.**
   People with lipedema lose weight and some leg fat on them and report less pain, but
   no treatment study has had a control group, and nobody has tested whether they change the tissue.
   → [findings/glp1-drugs-and-lipedema.md](findings/glp1-drugs-and-lipedema.md)
+- **Do vibration plates help?** Two small randomised trials in lipedema, neither with a sham or
+  untreated group. One reported less pain but no volume reduction. Nothing shows they remove
+  lipedema fat. *(Corrected 2 January 2027: we had said there were no studies.)*
+  → [findings/whole-body-vibration.md](findings/whole-body-vibration.md)
 - **Is the sodium result solid?** The case–control elevation is — three cohorts,
   regional (calf yes, forearm no, brain no), correlated with stage at ρ = 0.82.
   **The therapy effect is not yet**: the published MLD change is **2.9 mmol/L**

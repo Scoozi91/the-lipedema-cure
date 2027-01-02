@@ -89,7 +89,7 @@ conclusion.
 | Study | Disease | Change in skin sodium | Measurement limit | Clears it? |
 |---|---|---|---|---|
 | Nöll 2026, PMID 42909292, one 1-hour MLD session, n=15 | Lipedema | 17.7 → 14.8 = **−2.9 mmol/L** (p = 0.001) | 3.82 mmol/L RPC (Taylor, same tissue, different site) | **No** |
-| Donahue 2022, PMID 34748408, 6 weeks multimodal PT, n=5 | Lipedema | Skin **d = −1.2**, SAT **d = −0.9** (effect sizes only; mmol/L change not reported in the abstract) | — | **Cannot be checked** |
+| Donahue 2022, PMID 34748408, 6 weeks multimodal PT, n=5 | Lipedema | Skin 14.2 → 13.0 = **−1.2 mmol/L** (p = 0.059); SAT 10.5 → 9.7 (p = 0.12) *(corrected 2 January 2027 from the full text; we had said this could not be checked)* | 3.82 mmol/L RPC (Taylor; same institution) | **No**, and not significant |
 | Taylor 2026, PMID 41883042, ≥5 CDT sessions over 9.2 ± 5.6 weeks, n=11 | **Lymphedema** | **−4.32 mmol/L** (p = 0.027) | **3.82 mmol/L**, measured in this study's own controls | **Yes, by design** |
 
 Three caveats, in both directions:
@@ -111,8 +111,8 @@ Three caveats, in both directions:
 
 **Conclusion of this section.** "Conservative therapy lowers tissue sodium in
 lipedema" is currently supported by one effect below the method's published
-reproducibility limit, one five-patient single-arm study reporting only effect
-sizes, and one properly designed result in a different disease. That is a
+reproducibility limit, one five-patient single-arm study whose changes are not
+significant, and one properly designed result in a different disease. That is a
 hypothesis worth a trial. It is not an established fact, and
 [why-current-treatments-help](why-current-treatments-help.md) now says so.
 

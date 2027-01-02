@@ -10,19 +10,20 @@ molecular findings this repository has already assembled** — interstitial
 fibrosis, raised tissue sodium, macrophage enrichment, matrix glycosaminoglycans?
 
 **Verdict in one line: exactly one mechanism connects a conservative therapy to a
-measured tissue abnormality in lipedema, and it is sodium.** Two independent
-imaging studies show that hands-on therapy moves skin and subcutaneous tissue
-sodium in the same session or course in which pain falls. Nothing else in
+measured tissue abnormality in lipedema, and it is sodium.** One
+imaging study shows that hands-on therapy moves skin and subcutaneous tissue
+sodium in the same session in which pain falls; a second, in five women, points the same
+way without reaching significance. Nothing else in
 conservative care has been shown to change anything measurable inside lipedema
 tissue. Everything else on this page is mechanism imported from another disease,
 another depot or a dish.
 
 | Claim | Verdict |
 |---|---|
-| A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Reported twice, and weaker than it looks.** MLD (n=15, PMID 42909292) and multimodal physical therapy (n=5, PMID 34748408) both lowered skin and SAT sodium on ²³Na MRI while pain fell — but the MLD change (2.9 mmol/L) is **smaller than the only published reproducibility limit** for skin sodium (3.82 mmol/L). Examined in full in [the-sodium-observation](the-sodium-observation.md) |
+| A conservative therapy has been shown to change a measured tissue abnormality in lipedema | **Reported twice, and weaker than it looks.** MLD (n=15, PMID 42909292) and multimodal physical therapy (n=5, PMID 34748408) both reported lower skin and SAT sodium on ²³Na MRI while pain fell — but the fall in the second was not significant (p = 0.059 and 0.12), and the MLD change (2.9 mmol/L) is **smaller than the only published reproducibility limit** for skin sodium (3.82 mmol/L). Examined in full in [the-sodium-observation](the-sodium-observation.md) |
 | A conservative therapy has been shown to reduce fibrosis or collagen in lipedema | **No.** The one study with biopsies before and after, of 9% diet-induced weight loss (n=8), found most collagen and matrix genes unchanged (PMID 39652636). No study of compression, drainage or exercise has taken a biopsy *(corrected 2 January 2027)* |
 | A conservative therapy has been shown to change macrophage phenotype in lipedema | **No.** Unchanged after diet-induced weight loss (n=7, PMID 39652636); never measured around any other conservative therapy |
-| Compression's benefit in lipedema rests on randomised evidence | **Partly.** Three small randomised trials, all with exercise or compression in both arms; the largest effect comes from an industry-linked device trial |
+| Compression's benefit in lipedema rests on randomised evidence | **Partly.** Seven small randomised trials, 202 women, mostly unblinded; only two (30 women) compare garments with none. Examined in full in [compression-therapy](compression-therapy.md). *(Corrected 2 January 2027: this row said three trials)* |
 | Manual lymphatic drainage adds to compression | **Not in lymphedema, where it has been tested properly** (PMID 42700942, 36209432, 43055979). Untested as a separable component in lipedema |
 | Whole-body vibration (vibration plates) has been studied in lipedema | ~~No. Zero records.~~ **Corrected 2 January 2027: yes, in two small randomised trials**, neither with a sham or untreated group. See [whole-body-vibration](whole-body-vibration.md) |
 | Localised vibration has been studied in lipedema | ~~Once~~ **None found.** The trial we listed here (PMID 29847188) used a vibration table and is counted in the row above |
@@ -75,12 +76,16 @@ memory.
 
 ### 2.1 Compression — garments, bandaging, pneumatic devices
 
+> **This section has its own page**, with every randomised trial, what has been measured
+> in the fat itself, and what is borrowed from lymphedema:
+> **[compression-therapy.md](compression-therapy.md)**.
+
 **What the evidence is.**
 
 | Study | Design | Result | Strength |
 |---|---|---|---|
 | Atan T, Bahar-Özdemir Y, *Lymphat Res Biol* 2021, doi:10.1089/lrb.2020.0019, PMID 33297826 | RCT, n=33 severe lipedema, 6 weeks; CDT+exercise vs IPC+exercise vs exercise alone | All three arms improved. **CDT+exercise beat exercise alone on limb volume, pain and SF-36 physical function** | **[L2]** small |
-| Herbst KL, Zelaya C, Sommerville M et al., *Life* 2025, doi:10.3390/life15050725, PMID 40430153 | RCT, n=46, 30 days; advanced pneumatic compression device vs no device, all on 20–30 mmHg leggings | Leg volume, extracellular **and intracellular** fluid, ultrasound SAT depth at thigh/knee/calf, tenderness and 87.5% of SF-36 domains improved in the device arm | **[L2]** — **the first author is a paid contractor to the device manufacturer, declared** |
+| Herbst KL, Zelaya C, Sommerville M et al., *Life* 2025, doi:10.3390/life15050725, PMID 40430153 | RCT, n=46, 30 days; advanced pneumatic compression device vs no device, all on 20–30 mmHg leggings | Left-leg volume (3D imaging only), extracellular **and intracellular** fluid, ultrasound SAT depth at thigh/knee/calf, tenderness and 87.5% of SF-36 domains improved within the device arm. **Compared between arms, symptoms differ and SAT depth does not** ([our calculation](compression-therapy.md#the-largest-pump-trial-with-its-two-groups-actually-compared)) | **[L2]** — **the first author is a paid contractor to the device manufacturer, declared** |
 | Wright T, Scarfino CD, O'Malley EM, *Phlebology* 2023, doi:10.1177/02683555221145779, PMID 36519532 | Randomised proof-in-principle, industry-sponsored; pneumatic device + conservative care vs conservative care | Both arms improved; more improvement in circumference, bioimpedance and pain with the device | **[L4]** |
 | Mendoza E, *Phlebology* 2026, doi:10.1177/02683555261503900, PMID 42960549 | Retrospective, 90 women already on garments **and** MLD, 10–14 days of home IPC | Pain 6.5 → 3.8 (mean reduction 2.7 points, p<0.001); no patient worsened; independent of stage | **[L4]** — uncontrolled, questionnaires supplied with a company device trial |
 | Szolnoky G et al., *Lymphology* 2008, PMID 18581957 | Randomised pilot, n=24, 5 days; CDT vs CDT+IPC | Both reduced leg volume; **IPC added nothing** | **[L4]** |
@@ -89,8 +94,8 @@ memory.
 
 **What it adds up to.** Compression is the one conservative modality with
 repeated randomised support in lipedema, the effect is on pain, swelling and
-limb volume rather than on disease, and **two of the three positive randomised
-results carry a declared device-industry interest**. The 2026 scoping review of
+limb volume rather than on disease, and **both randomised trials of a pump on top of
+garments were paid for by the pump's maker, one wholly and one in part**. The 2026 scoping review of
 physiotherapy in lipedema (Rotili BC et al., *Phlebology* 2026,
 doi:10.1177/02683555261500186, PMID 42893453) found **15 records in total** and
 concluded explicitly that its own findings should be read as a map of the
@@ -145,7 +150,9 @@ doi:10.1089/lrb.2021.0039, PMID 34748408. Five women, stage 1–2 lipedema, **ni
 visits of multimodal physical therapy over six weeks** (manual therapy,
 compression, exercise, education), with ²³Na and water MRI before and after.
 Pain VAS improved with Cohen's d = **−2.5**, patient-specific function d = 4.4,
-**leg skin sodium d = −1.2 and SAT sodium d = −0.9.** **[L4]** Five patients,
+**leg skin sodium d = −1.2 and SAT sodium d = −0.9.** **[L4]** *(Corrected 2 January
+2027 from the full text: neither sodium change is statistically significant — skin 14.2 to
+13.0 mmol/L, p = 0.059; SAT 10.5 to 9.7, p = 0.12.)* Five patients,
 single arm, no control — but it is a *different* group, a *different* therapy
 protocol, a *different* timescale, and the sodium moves in the same direction.
 
@@ -398,7 +405,7 @@ TonEBP/NFAT5 or the macrophage–VEGF-C axis in lipedema tissue.
 | Intervention | Effect on tissue sodium | Evidence |
 |---|---|---|
 | Manual lymphatic drainage, one session | Skin sodium 17.7 → 14.8 mmol/L | PMID 42909292, lipedema, n=15 **[L4]** |
-| Multimodal physical therapy, 6 weeks | Skin sodium d = −1.2, SAT sodium d = −0.9 | PMID 34748408, lipedema, n=5 **[L4]** |
+| Multimodal physical therapy, 6 weeks | Skin sodium −1.2 mmol/L (p = 0.059), SAT −0.8 (p = 0.12); neither significant | PMID 34748408, lipedema, n=5 **[L4]** |
 | **Dietary sodium restriction, 8 weeks** | **Skin sodium fell vs placebo; diuretics did not lower it** | Alsouqi A, Crescenzi R, Ikizler TA et al., *J Am Heart Assoc* 2022, doi:10.1161/JAHA.121.022723, PMID 35435017 — double-blind RCT, n=54 completers, early hypertension **[L1, wrong disease]** |
 | Salt loading, 7 days | Skin Na⁺:K⁺ rose (2.91 → 3.12, p = 0.01); plasma VEGF-C unchanged | Selvarajah V et al., *Hypertension* 2017, doi:10.1161/HYPERTENSIONAHA.117.10003, PMID 28974570 **[L1, wrong disease]** |
 | Sodium restriction in animals | Lymphatic capillary density and size **regress**, reversibly | He L, McCluskey LP, *J Histochem Cytochem* 2018, doi:10.1369/0022155417749173, PMID 29268631 **[L5]** |
@@ -419,8 +426,13 @@ stage-dependent fibrosis is one of the few things the 2026 reviews agree on
 (Gohlke S, Schulz TJ et al., *Front Cell Dev Biol* 2026,
 doi:10.3389/fcell.2026.1893552, PMID 42889398).
 
-**No conservative-therapy study in lipedema has ever measured it.** Not collagen,
-not elastography, not biopsy, not stiffness. The nearest evidence in either
+**No conservative-therapy study in lipedema has measured collagen or taken a biopsy.**
+*(Corrected 2 January 2027: this said nobody had measured stiffness either. Two small
+shockwave studies did, and disagree. Shockwave with injections and taping reported
+softer tissue in 15 women, uncontrolled (Michelini S et al., Lymphology 2023,
+PMID 38019876); shockwave alone changed nothing in 12 women, each with one untreated leg
+(Novo Rigueiro et al., Phlebology 2026, PMID 42109195). Nobody has measured it around
+compression.)* The nearest evidence in either
 direction:
 
 - **For:** compression bandaging reduced *tissue stiffness* (SkinFibroMeter) with

@@ -5,7 +5,7 @@ generated directly from `literature/pubmed-corpus.json` — the corrected PubMed
 fetch — by `methods/bibliography/build_bibliography.py`, never typed from memory. The "Cited in"
 column lists the chapters that use each reference.
 
-**194 references** cited across the knowledge base, drawn from a corpus of
+**196 references** cited across the knowledge base, drawn from a corpus of
 810 indexed lipedema papers.
 
 To regenerate after editing any chapter:
@@ -215,6 +215,8 @@ python3 -I methods/bibliography/build_bibliography.py
   <sub>Cited in: 01-definition-diagnosis-staging, 09-treatments</sub>
 - Cagliyan Turk A, Erden E, Eker Buyuksireci D et al. Prevalence of Fibromyalgia Syndrome in Women with Lipedema and Its Effect on Anxiety, Depression, and Quality of Life. *Lymphat Res Biol* 2024. doi:10.1089/lrb.2023.0038. PMID 38127646.  
   <sub>Cited in: 06-comorbidities-and-metabolic-phenotype</sub>
+- Czerwińska M, Gruszecki M, Rumiński J et al. Evaluation of the Effectiveness of Compression Therapy Combined with Exercises Versus Exercises Only Among Lipedema Patients Using Various Outcome Measures. *Life (Basel)* 2024. doi:10.3390/life14111346. PMID 39598145.  
+  <sub>Cited in: 09-treatments</sub>
 - Dahlberg J, Nylander E, Persson M et al. An uncertain uphill battle - experiences and consequences of living with lipedema. *Int J Qual Stud Health Well-being* 2024. doi:10.1080/17482631.2023.2300152. PMID 38159285.  
   <sub>Cited in: 20-patient-experience-and-access</sub>
 - Damstra RJ, Gordon K, Bertsch T et al. Letter to the Editor re: Proposed Framework for Research Case Definitions of Lipedema, by Keith et al. (doi: 10.1089/lrb.2023.0062). *Lymphat Res Biol* 2024. doi:10.1089/lrb.2024.0062. PMID 39431927.  
@@ -276,6 +278,8 @@ python3 -I methods/bibliography/build_bibliography.py
   <sub>Cited in: 20-patient-experience-and-access</sub>
 - Clarke C, Kirby JN, Smidt T et al. Stages of lipoedema: experiences of physical and mental health and health care. *Qual Life Res* 2023. doi:10.1007/s11136-022-03216-w. PMID 35972618.  
   <sub>Cited in: 20-patient-experience-and-access</sub>
+- Czerwińska M, Teodorczyk J, Spychała D et al. The Usefulness of the Application of Compression Therapy among Lipedema Patients-Pilot Study. *Int J Environ Res Public Health* 2023. doi:10.3390/ijerph20020914. PMID 36673666.  
+  <sub>Cited in: 09-treatments</sub>
 - Dancey A, Pacifico M, Kanapathy M et al. Summary document on safety and recommendations on liposuction for lipoedema: Joint British association of aesthetic plastic surgeons (BAAPS)/British association of plastic reconstructive and aesthetic surgeons (BAPRAS) expert liposuction group. *J Plast Reconstr Aesthet Surg* 2023. doi:10.1016/j.bjps.2022.12.004. PMID 36638756.  
   <sub>Cited in: 01-definition-diagnosis-staging, 09-treatments</sub>
 - Ernst AM, Steiner M, Kainz V et al. Lipedema: The Use of Cultured Adipocytes for Identification of Diagnostic Markers. *Plast Reconstr Surg* 2023. doi:10.1097/PRS.0000000000010392. PMID 36912938.  
